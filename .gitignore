@@ -64,3 +64,25 @@ serviceAccountKey.json
 # --- Third-party installs and large datasets ---
 apache-cassandra*/
 athlete_events.csv
+
+# --- Logs / caches / temp artifacts ---
+*.log
+*.tmp
+*.temp
+*.bak
+*~
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+.coverage
+htmlcov/
+.next/
+.parcel-cache/
+.eslintcache
+npm-debug.log*
+yarn-error.log*
+.gradle/
+out/
+*.egg-info/
