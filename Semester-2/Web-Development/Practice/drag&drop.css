@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.drag-container {
+    display: flex;
+    gap: 20px;
+}
+
+.draggable {
+    width: 100px;
+    height: 100px;
+    background-color: #3498db;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: grab;
+    border-radius: 5px;
+}
+
+.droppable {
+    width: 200px;
+    height: 200px;
+    background-color: #ecf0f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed #95a5a6;
+    border-radius: 5px;
+}
+
+.droppable.hovered {
+    background-color: #bdc3c7;
+}

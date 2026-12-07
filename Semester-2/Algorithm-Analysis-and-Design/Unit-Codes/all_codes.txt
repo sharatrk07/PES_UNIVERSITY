@@ -1,0 +1,44 @@
+SELECTION SORT:
+
+for i<-0 to n-2 do
+    min <- i
+    for j<- i+1 to n-1 do
+        if A[j] < A[min]
+            min <- j
+    swap A[i] and A[min]
+
+
+
+BUBBLE SORT:
+
+for i<-0 to n-2 do
+    for j<-0 to n-2 do
+        if A[j+1] < A[j]
+            swap A[j+1] and A[j]
+
+
+
+BINARY SEARCH:
+
+l<- 0, h<-n-1
+while l <= h do
+    m = (l+h)/2
+    if k = a[m]     return m
+    else if k < a[m]    h<- m-1
+    else l<- m+1
+
+return -1
+
+
+INSERTION SORT:
+
+for i <- 1 to n-1 do
+    v <- A[i]
+    j <- i - 1
+
+    while A[j] > v and j >= 0 do
+        A[j+1] <- A[j]
+        j <- j - 1
+A[j+1] <- v
+
+

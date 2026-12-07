@@ -1,0 +1,26 @@
+.card {
+  padding: 10px 10px;
+  margin: 0px 10px;
+  background-color: blanchedalmond;
+  text-align: center;
+}
+.summary {
+  font-size: 14px;
+}
+
+.container {
+  padding: 20px 30px;
+  background-color: antiquewhite;
+}
+
+.more-products {
+  display: flex;
+}
+
+.btn {
+  min-width: 160px;
+  margin-top: 10px;
+  padding: 10px 0px;
+  background-color: blue;
+  border: none;
+}

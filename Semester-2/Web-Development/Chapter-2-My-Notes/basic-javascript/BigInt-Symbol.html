@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>JavScript Bigint</h2>
+<p>A BigInt can not have decimals.</p>
+<p id="demo"></p>
+<p>You cannot perform math between a BigInt type and a Number type.</p>
+<script>
+let x = BigInt("123456789012345678901234567890");
+document.getElementById("demo").innerHTML = x; 
+</script>
+
+<h2>Symbol data type is used to create objects which will always be unique</h2>
+<script>
+	let sym = Symbol("Hello from JS")
+console.log(typeof(sym));
+console.log(sym);
+
+</script>
+</body>
+</html>

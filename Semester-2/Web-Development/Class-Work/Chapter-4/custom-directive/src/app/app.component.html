@@ -1,0 +1,33 @@
+<p appCustomStyle> This is a custom 1 style directive</p>
+
+<p [ngStyle] = "{'color': 'yellow', 'font-size': '14px'}">
+  Lorem ipsum dolor sit amet consectetur, adipisicing elit. Et asperiores, quibusdam amet alias perspiciatis voluptatem recusandae eius nesciunt tempora, illum repellat, debitis veniam? Beatae tempore sunt aliquam, dignissimos exercitationem repellat rerum perspiciatis.
+</p>
+
+<p [ngClass]="{'blue': true, 'yellow': false}">
+  Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga mollitia sunt repellat error excepturi inventore, ducimus quam dicta enim et.
+</p>
+
+<div class="container">
+  <h2>New in Phones</h2>
+  <div class="more-products">
+    <app-product>
+      <h4 class="title">New in iPhone</h4>
+      <button class="btn">Show more</button>
+    </app-product>
+    <app-product>
+      <h4 class="title">New in Samsung</h4>
+      <button class="btn">Show more</button>
+    </app-product>
+    <app-product>
+      <h4 class="title">New in OnePlus</h4>
+      <button class="btn">Show more</button>
+    </app-product>
+    <app-product>
+      <h4 class="title">New in MI</h4>
+      <button class="btn">Show more</button>
+    </app-product>
+  </div>
+</div>
+
+<app-child [uname] = "username"> <h1>{{username}}</h1> </app-child>

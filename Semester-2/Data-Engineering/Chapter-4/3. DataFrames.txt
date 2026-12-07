@@ -1,0 +1,41 @@
+Df = spark.read.csv(“employee.csv”, header = True, inferSchema = True)
+
+
+Data = [(“Tony”, 1),(“Starc”, 2)]
+Df = spark.createDataFrame(data, [“name”, “ID”])
+
+Rdd = sc.parallelize([(“Tony”, 1), (“Starc”, 2)])
+
+Df = rdd.toDF([“Name”,”ID”])
+
+Df.show()
+
+Df.printSchema()
+
+Df.select(“name”, “department”).show()
+
+df.filter(df[“Salary”] > 40000).show()
+
+df.groupBy(”department”).count().show()
+
+df.withColumn(“Bonus”, df[“Salary”] * 0.10).show()
+
+df.drop(”ID”).show()
+
+df.describe().show()
+
+Df.createOrReplaceTempView(“employees”)
+spark.sql(“select * from employees where Salary > 40000”).show();
+
+spark.sql(“select Name, Department from employees”).show()
+
+From pyspark.sql.functions import avg
+df.select(avg(“Salary”)).show()
+
+From pyspark.sql.functions import sum
+df.select(sum(“Salary”)).show()
+
+From pyspark.sql.functions import min, max
+df.select(min(“Salary”), max(“Salary”)).show()
+
+df.distinct.show()

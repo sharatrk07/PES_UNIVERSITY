@@ -1,0 +1,41 @@
+RIP
+
+Distance-Vector Protocol: Uses hop count for routing.
+Max Hop Count: 15 hops limit.
+Periodic Updates: Sent every 30 seconds.
+Count to Infinity Problem: Can cause slow convergence.
+UDP Port 520: RIP uses UDP.
+Versions: RIP v1 (classful), RIP v2 (classless).
+Triggered Updates: Only on network changes.
+Neighbor Connectivity: RIP relies on neighbors to exchange routing tables.
+
+
+OSPF
+
+Area-Based: Supports multiple areas.
+Cost Metric: Path selection based on cost.
+Fast Convergence: Faster than RIP.
+Multicast Updates: Uses 224.0.0.5/6.
+Authentication: Supports secure routing.
+Hierarchy: Backbone area (Area 0).
+
+BGP 
+
+BGP (Border Gateway Protocol):
+Used for routing between autonomous systems (AS).
+BGP exchanges routing information via TCP (Port 179).
+Uses path attributes to select the best route.
+EBGP (External BGP):
+Operates between different autonomous systems (AS).
+Neighboring routers are directly connected.
+Routes learned via EBGP are shared with all IBGP peers.
+IBGP (Internal BGP):
+Operates within the same autonomous system (AS).
+Routes learned via IBGP are not shared with other IBGP peers (needs full mesh or route reflectors).
+Maintains the path information without altering next-hop.
+
+
+SDN
+
+In SDN (Software-Defined Networking), the control plane is separated from the data plane, with a centralized controller managing the network. The controller uses southbound APIs to communicate with devices, sending flow rules for traffic forwarding. Applications interact with the controller via northbound APIs to request services. The controller dynamically adjusts configurations in real-time based on network conditions, ensuring flexible routing and resource allocation. Continuous monitoring allows for timely updates and management.
+

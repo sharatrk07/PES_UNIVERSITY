@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.profile-photo {
+    background-color: #e6f7ff;
+    padding: 10px;
+    text-align: center;
+}
+
+.profile-info, .education, .certifications, .skills, .projects, .hobbies {
+    background-color: #f0f0f0;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.skills-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.skills-table, .skills-table th, .skills-table td {
+    border: 1px solid #ddd;
+}
+
+.skills-table th, .skills-table td {
+    padding: 8px;
+    text-align: left;
+}

@@ -1,0 +1,28 @@
+<div class="user-container"><br>
+    <h1>Register User</h1>
+  
+    <form (ngSubmit)="onSubmit(userForm)" #userForm="ngForm">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" required [(ngModel)]="user.username" name="username" #username="ngModel">
+        <div *ngIf="username.invalid && username.touched" class="error">Username is required</div>
+      </div>
+  
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" required [(ngModel)]="user.email" name="email" #email="ngModel">
+        <div *ngIf="email.invalid && email.touched" class="error">A valid email is required</div>
+      </div>
+  
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" required [(ngModel)]="user.password" name="password" #password="ngModel">
+        <div *ngIf="password.invalid && password.touched" class="error">Password is required</div>
+      </div>
+  
+      <button type="submit" [disabled]="userForm.invalid">Register</button>
+    </form>
+  
+    <p *ngIf="submitted" class="success-message">User successfully registered!</p>
+  </div>
+  

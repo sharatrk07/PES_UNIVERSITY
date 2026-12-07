@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Container</title>
+    <style>
+        .custom-display-container {
+            position: relative;
+            width: 100%;
+            height: 500px; /* Set the height for demonstration */
+            background-color: lightgray; /* Set a background color for better visibility */
+        }
+        .custom-display-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .custom-display-topleft {
+            position: absolute;
+            top: 0;
+            left: 0;
+            padding: 8px;
+        }
+        .custom-display-topright {
+            position: absolute;
+            top: 0;
+            right: 0;
+            padding: 8px;
+        }
+        .custom-display-bottomleft {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            padding: 8px;
+        }
+        .custom-display-bottomright {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            padding: 8px;
+        }
+        .custom-display-left {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            transform: translateY(-50%);
+            padding: 8px;
+        }
+        .custom-display-right {
+            position: absolute;
+            top: 50%;
+            right: 0;
+            transform: translateY(-50%);
+            padding: 8px;
+        }
+        .custom-display-middle {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            padding: 8px;
+        }
+        .custom-display-topmiddle {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 8px;
+        }
+        .custom-display-bottommiddle {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="custom-display-container">
+    <img src="FUnny Robot.jpg" alt="Funny Robot">
+    <div class="custom-display-topleft">Top Left</div>
+    <div class="custom-display-topright">Top Right</div>
+    <div class="custom-display-bottomleft">Bottom Left</div>
+    <div class="custom-display-bottomright">Bottom Right</div>
+    <div class="custom-display-left">Left</div>
+    <div class="custom-display-right">Right</div>
+    <div class="custom-display-middle">Middle</div>
+    <div class="custom-display-topmiddle">Top Middle</div>
+    <div class="custom-display-bottommiddle">Bottom Middle</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,272 @@
+BUBBLE SORT:
+
+Example 1: [9, 3, 5, 2, 4]
+Pass 1: [3, 5, 2, 4, 9] (3 swaps)
+Pass 2: [3, 2, 4, 5, 9] (2 swaps)
+Pass 3: [2, 3, 4, 5, 9] (1 swap)
+Total passes: 3
+Total swaps: 6
+
+Example 2: [7, 6, 8, 3, 5]
+Pass 1: [6, 7, 3, 5, 8] (3 swaps)
+Pass 2: [6, 3, 5, 7, 8] (2 swaps)
+Pass 3: [3, 5, 6, 7, 8] (1 swap)
+Total passes: 3
+Total swaps: 6
+
+Example 3: [4, 2, 9, 1, 6]
+Pass 1: [2, 4, 1, 6, 9] (3 swaps)
+Pass 2: [2, 1, 4, 6, 9] (1 swap)
+Pass 3: [1, 2, 4, 6, 9] (1 swap)
+Total passes: 3
+Total swaps: 5
+
+Example 4: [5, 1, 3, 4, 2]
+Pass 1: [1, 3, 4, 2, 5] (3 swaps)
+Pass 2: [1, 3, 2, 4, 5] (2 swaps)
+Pass 3: [1, 2, 3, 4, 5] (1 swap)
+Total passes: 3
+Total swaps: 6
+
+Example 5: [8, 5, 3, 7, 4]
+Pass 1: [5, 3, 7, 4, 8] (3 swaps)
+Pass 2: [3, 5, 4, 7, 8] (2 swaps)
+Pass 3: [3, 4, 5, 7, 8] (1 swap)
+Total passes: 3
+Total swaps: 6
+
+
+
+SELECTION SORT:
+
+Example 1: [9, 3, 5, 2, 4]
+Pass 1: Select the smallest element (2) and swap with the first element.
+[2, 3, 5, 9, 4] (1 swap)
+Pass 2: No swap (smallest is already at the second position).
+[2, 3, 5, 9, 4] (0 swaps)
+Pass 3: Select the smallest element (4) and swap with the third element.
+[2, 3, 4, 9, 5] (1 swap)
+Pass 4: Select the smallest element (5) and swap with the fourth element.
+[2, 3, 4, 5, 9] (1 swap)
+Total swaps: 3
+
+Example 2: [7, 6, 8, 3, 5]
+Pass 1: Select the smallest element (3) and swap with the first element.
+[3, 6, 8, 7, 5] (1 swap)
+Pass 2: Select the smallest element (5) and swap with the second element.
+[3, 5, 8, 7, 6] (1 swap)
+Pass 3: Select the smallest element (6) and swap with the third element.
+[3, 5, 6, 7, 8] (1 swap)
+Pass 4: No swap needed.
+[3, 5, 6, 7, 8] (0 swaps)
+Total swaps: 3
+
+Example 3: [4, 2, 9, 1, 6]
+Pass 1: Select the smallest element (1) and swap with the first element.
+[1, 2, 9, 4, 6] (1 swap)
+Pass 2: No swap (smallest is already at the second position).
+[1, 2, 9, 4, 6] (0 swaps)
+Pass 3: Select the smallest element (4) and swap with the third element.
+[1, 2, 4, 9, 6] (1 swap)
+Pass 4: Select the smallest element (6) and swap with the fourth element.
+[1, 2, 4, 6, 9] (1 swap)
+Total swaps: 3
+
+Example 4: [5, 1, 3, 4, 2]
+Pass 1: Select the smallest element (1) and swap with the first element.
+[1, 5, 3, 4, 2] (1 swap)
+Pass 2: Select the smallest element (2) and swap with the second element.
+[1, 2, 3, 4, 5] (1 swap)
+Pass 3: No swap (smallest is already at the third position).
+[1, 2, 3, 4, 5] (0 swaps)
+Pass 4: No swap (smallest is already at the fourth position).
+[1, 2, 3, 4, 5] (0 swaps)
+Total swaps: 2
+
+Example 5: [8, 5, 3, 7, 4]
+Pass 1: Select the smallest element (3) and swap with the first element.
+[3, 5, 8, 7, 4] (1 swap)
+Pass 2: Select the smallest element (4) and swap with the second element.
+[3, 4, 8, 7, 5] (1 swap)
+Pass 3: Select the smallest element (5) and swap with the third element.
+[3, 4, 5, 7, 8] (1 swap)
+Pass 4: No swap (smallest is already at the fourth position).
+[3, 4, 5, 7, 8] (0 swaps)
+Total swaps: 3
+
+QUICK SORT
+
+Example 1:
+Array: [15, 9, 7, 12, 3, 10, 5, 8]
+Total Recursive Calls: 5
+Example 2:
+Array: [10, 4, 6, 2, 8]
+Total Recursive Calls: 3
+Example 3:
+Array: [20, 15, 5, 30, 25, 10]
+Total Recursive Calls: 4
+Example 4:
+Array: [8, 3, 1, 7, 5]
+Total Recursive Calls: 3
+Example 5:
+Array: [50, 40, 30, 20, 10]
+Total Recursive Calls: 4
+
+
+
+INSERTION SORT
+
+Example 1:
+Array: [4, 3, 2, 1]
+
+Pass 1: [3, 4, 2, 1] (1 swap)
+
+Pass 2: [2, 3, 4, 1] (1 swap)
+
+Pass 3: [1, 2, 3, 4] (1 swap)
+
+Total Passes: 3
+
+Total Swaps: 3
+
+Example 2:
+Array: [5, 1, 4, 2, 3]
+
+Pass 1: [1, 5, 4, 2, 3] (1 swap)
+
+Pass 2: [1, 4, 5, 2, 3] (1 swap)
+
+Pass 3: [1, 2, 4, 5, 3] (2 swaps)
+
+Pass 4: [1, 2, 3, 4, 5] (1 swap)
+
+Total Passes: 4
+
+Total Swaps: 5
+
+Example 3:
+Array: [8, 5, 3, 7, 6]
+
+Pass 1: [5, 8, 3, 7, 6] (1 swap)
+
+Pass 2: [3, 5, 8, 7, 6] (1 swap)
+
+Pass 3: [3, 5, 7, 8, 6] (1 swap)
+
+Pass 4: [3, 5, 6, 7, 8] (1 swap)
+
+Total Passes: 4
+
+Total Swaps: 4
+
+Example 4:
+Array: [9, 7, 5, 3, 1]
+
+Pass 1: [7, 9, 5, 3, 1] (1 swap)
+
+Pass 2: [5, 7, 9, 3, 1] (1 swap)
+
+Pass 3: [3, 5, 7, 9, 1] (1 swap)
+
+Pass 4: [1, 3, 5, 7, 9] (1 swap)
+
+Total Passes: 4
+
+Total Swaps: 4
+
+Example 5:
+Array: [10, 8, 6, 4, 2]
+
+Pass 1: [8, 10, 6, 4, 2] (1 swap)
+
+Pass 2: [6, 8, 10, 4, 2] (1 swap)
+
+Pass 3: [4, 6, 8, 10, 2] (1 swap)
+
+Pass 4: [2, 4, 6, 8, 10] (1 swap)
+
+Total Passes: 4
+
+Total Swaps: 4
+
+
+
+
+INTERPOLATION SEARCH
+
+Example 1:
+Array: [5, 15, 25, 35, 45, 55, 65, 75, 85]
+Search Key: 35
+Result: Found at index 3
+
+Example 2:
+Array: [100, 200, 300, 400, 500, 600, 700, 800, 900]
+Search Key: 700
+Result: Found at index 6
+
+Example 3:
+Array: [1, 4, 7, 10, 13, 16, 19, 22, 25]
+Search Key: 10
+Result: Found at index 3
+
+Example 4:
+Array: [10, 20, 30, 40, 50, 60, 70, 80, 90
+Search Key: 100
+Result: Not found
+
+Example 5:
+Array: [3, 6, 9, 12, 15, 18, 21, 24, 27, 30]
+Search Key: 18
+Result: Found at index 5
+
+
+
+
+
+FORD FULKERSON
+
+
+Vertices: S, A, B, T
+Edge capacities:
+S → A: 20
+S → B: 10
+A → B: 5
+A → T: 15
+B → T: 10
+Answer: Maximum Flow = 25
+
+Vertices: S, X, Y, Z, T
+Edge capacities:
+S → X: 8
+S → Y: 10
+X → Z: 5
+Y → Z: 10
+Z → T: 12
+Answer: Maximum Flow = 15
+
+Vertices: S, P, Q, R, T
+Edge capacities:
+S → P: 12
+S → Q: 8
+P → R: 10
+Q → R: 5
+R → T: 18
+Answer: Maximum Flow = 15
+
+Vertices: S, C, D, E, T
+Edge capacities:
+S → C: 6
+S → D: 9
+C → E: 8
+D → E: 4
+E → T: 10
+Answer: Maximum Flow = 10
+
+Vertices: S, U, V, W, T
+Edge capacities:
+S → U: 15
+S → V: 10
+U → W: 8
+V → W: 6
+W → T: 12
+Answer: Maximum Flow = 14

@@ -1,0 +1,27 @@
+CREATE TABLE students (
+  student_id INTEGER PRIMARY KEY,
+  name VARCHAR2(30),
+  age INTEGER
+);
+
+INSERT INTO students (student_id, name, age) VALUES (1, 'Alice', 20);
+INSERT INTO students (student_id, name, age) VALUES (2, 'Bob', 22);
+INSERT INTO students (student_id, name, age) VALUES (3, 'Charlie', 23);
+
+COMMIT;
+
+declare
+cursor c is select name, age from students;
+v_name students.name%type;
+v_age students.age%type;
+
+begin
+open c;
+  loop
+    fetch c into v_name, v_age;
+    exit when c%notfound;
+    dbms_output.put_line('name '||v_name||' age '||v_age);
+    end loop;
+close c;
+end;
+/

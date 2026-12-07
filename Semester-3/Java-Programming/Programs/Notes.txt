@@ -1,0 +1,146 @@
+DT:5/11/2024
+-------------
+java virtual machine area is a run time area that is used for execution of various program during runtime of a java application. The memory area of JVM is broadly divided into 5 parts:
+
+1)Method area: It will contain all the class level data such as run time, constructors and the code for method are stored here.
+	       The method area is created on VM start-up, and there is only one method area per JVM
+
+2)Heap Area: All the objects and their corresponding instance variables are stored here.
+	     The heap is created on VM start-up, and there is only one heap area per JVM.
+
+3)Stack: It is based on LIFO, it is used for static memory allocation, each executing thread in java has its own stack memory.
+	 Whenever a java method is called a new block is created in java stack memory to hold local own intermediate variables and references to other object in the
+	 As soon as the execution of method gets completed the block of memory become empty and used for next method.
+	The size of the stack memory is less as compare to the heap memory.
+
+	Some feature of stack:
+	a)The stack memory grows and shrink itself as the new method are added and remove to stack memory.
+	b)Stack memory gets automatically gets allocated and deallocated after the method complete execution
+	c)Access to the stack memory is fast then heap memory.
+	d)Whenever the stack memory gets full. 
+	e)Stack memory is thread safe as each thread has its own stack memory.
+
+4)Program Counter(PC): The main function of PC is to store currently executing instruction, it stores the address of thread responsible for executing current
+		       The size of the memory allocated to pc is very small.
+		       This area is implemented using languages other then java.
+
+5)Execution Engine: It is having interpreter, JIT compiler, Garbage collector
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+DT:6/11/2024
+------------
+
+1)Access Modifier: Private, protected, public and Default
+2)Modifier: Static, Abstract, Final, Synchronized, Volatile, Transient, Strictfp, native
+3)Data type: Integer, float, double, boolean, character, byte
+
+Basic method in scanner class:
+1)nextInt(): reads the next Integer
+2)nextDouble(): reads the next double
+3)nextLong(): reads the next long Integer
+4)nextFloat(): reads the next float
+5)nextLine(): reads string value 
+
+Instance variable memory allocation:
+-> Instancce variables are stored in the heap memory.
+-> The memory instance variable is allocated when an object of the class is 
+
+
+enum:
+->values()
+->valueof()
+->ordinal()
+
+
+->Difference between interface and abstract class:
+I: interface can contain only abstract method
+A: abstract class an have both
+I: supports multiple inheritence
+A: doesnot supports
+I: by defaults interface are abstract they are public, static and Final
+A: there are no 
+I: by default variable are public static Final
+A: we can have any kind of variables
+I: kekyword using interface
+A: kekyword using abstract
+I: if we know the requirement but we do not know the logic & implementation part.
+A: when we are clear with requirement and know some logic & implementation part.
+
+->Wrapper class are used to bridge up the gap b/w premitive data type and the object.
+	Autoboxing: Automatic conversion of primitive types to their corresponding wrapper class objects.
+		- Wrapper class can have null values whereas Primitive data types can’t have null values.
+		- In java hash map, arrays are all objects.
+		- Wrapper class provides or operates with objects to collection like array and hashmap 
+		- Wrapper class provides the technique for data conversion and processing of data
+		- Wrapper class provides or converts object to primitive data for deserialization process.
+	Unboxing: Automatic conversion of wrapper class objects to their corresponding prinitive types.
+
+Execution:
+-in java, an exception is an event that disrupts the normal flow of the program's instructions.
+-it is an object that encapsulates an error condition and can be used to signal the occurrence of an abnormal condition during program execution.
+-Exception can occure due to various reasons, such as invalid user input, file not found, network connection error or any unexpected behaviour.
+
+Why we need to handle exception?
+-Ensuring program stability
+-Providing meaning =ful error message
+-Faciliting debuggu=ing and maintainance
+
+Exception handeling in java....
+Keywords used:-
+->try:
+->catch:
+->finally:
+->throw:
+->throws:
+
+Types of exception:
+->checked exception:- exception that are checked at compile-time.
+->unexpected exception:- also known as runtime exception
+->errors:- They usually represent conditions that are beyond the control of the application.
+
+Difference between throw and throws:
+throw used to explicitly throw an exception
+throws used to de lare an exception
+
+checked exceptioncannot be propagated using throw only
+
+
+unchecked Exception:
+Exception and meaning
+ArithmeticException--- Arithmetic, such as division by zero
+
+innerclass:- a class which is define another class
+types of innerclass: member innerclass, static innerclass, local innerclass, anonymous innerclass
+member innerclass: here we can access Private
+static innerclass: when we want to acces static member of outer class; it cannot access instance variable.
+local innerclass: when we want to 
+Anonymous innerclass: when we dont want 
+
+Thread: A thread in java is a lightweight process that can run concurrently wiht other threads within a program.
+		Threads are essential for performing multiple tasks simultaneously, improving the performance and responsiveness of applications.
+
+program is a passive entity
+process is a active entity
+MultiTasking is achived due to threads.
+
+key method:----
+start(): begins the execution. calls the run function.
+run(): Contains the code that is executed by the thread
+sleep(long millis):
+joiN():
+interrupt():
+isAlive():
+steName(string name) and getName():
+setPriority(int oriority) and getPriority():
+
+
+An iteratar is an object that can be used to loop through collection like arraylist and ...
+
+Stack and Vector both are Synchronized.
+stack is a sub class of Vector
+stack is LIFO
+
+Garbage Collection:
+-->Marking--identifies which objects are still in use and which are not.
+-->Deletion(Sweeping)--Reclaims memory by removing objects that are no longer reachable.
+-->Compacion--Reorganizes the heap to reduce fragmentation by moving live ogject together.

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <div>
+        <h1>Travel form for our trip</h1>
+        <form action="form.php">Name: 
+            <input type="text"  placeholder="Enter your name">
+            <label for="section id-a"><input type="radio"  value="section A" name="section">Section A</label>
+
+            <label for="section id-b"><input type="radio"  value="section B" name="section">Section B</label>
+
+            <input type="checkbox" name="canteen" id="foodcanteen" class="red">
+            <label for="foodcanteen">want food canteen card</label><br><br>
+            <!-- label is used for, when we click on 'want food canteen card', the checkbox gets selected, without label it won't select like that. -->
+            <!-- it is possible only when "for" in label and "id" of input is same -->
+            <!-- In above line, foodcanteen is same in both keywords
+            It enhance user experience -->
+
+            <textarea name="explain" id="explain" cols="30" rows="10" placeholder="explain  why you want to join"></textarea>
+
+            <select name="car" id="car">Select your car
+                <option value="no-car">Select your car</option>
+                <option value="tesla">Volvo</option>
+                <option value="omni">Saab</option>
+            </select>
+        </form>
+    </div>
+</body>
+</html>

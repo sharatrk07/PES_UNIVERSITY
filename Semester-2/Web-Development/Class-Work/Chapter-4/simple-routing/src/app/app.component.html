@@ -1,0 +1,14 @@
+<div class="navbar">
+  <div class="logo">
+    <h1>My Website</h1>
+  </div>
+  <ul class="nav-links">
+    <li><a routerLink="/home" routerLinkActive="active">Home</a></li>
+    <li><a routerLink="/service" routerLinkActive="active">Services</a></li>
+    <li><a routerLink="/user" routerLinkActive="active">Users</a></li>
+    <li><a routerLink="/contact" routerLinkActive="active">Contact</a></li>
+  </ul>
+  <button class="menu-btn" (click)="toggleMenu()">&#9776;</button>
+</div>
+
+<router-outlet></router-outlet>

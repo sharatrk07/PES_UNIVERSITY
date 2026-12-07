@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Handling Examples</title>
+    <style>
+        .event-box {
+            width: 100px;
+            height: 100px;
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #000;
+        }
+    </style>
+</head>
+<body>
+    <h1>Event Handling Examples</h1>
+
+    <!-- Button Click -->
+    <button onclick="alert('Button Clicked!')">Click Me</button>
+
+    <!-- Mouse Events -->
+    <div onmousedown="console.log('Mouse Down Event')" class="event-box" style="background-color: lightblue;">
+        Mouse Down Here
+    </div>
+    <div onmouseup="console.log('Mouse Up Event')" class="event-box" style="background-color: lightcoral;">
+        Mouse Up Here
+    </div>
+    <div onmouseover="console.log('Mouse Over Event')" class="event-box">
+        Mouse Over Here
+    </div>
+    <div onmouseout="console.log('Mouse Out Event')" class="event-box">
+        Mouse Out Here
+    </div>
+    <div ondblclick="console.log('Div Double Clicked!')" class="event-box">
+        Double Click Me
+    </div>
+
+    <!-- Input Focus and Blur -->
+    <input type="text" onfocus="console.log('Input Focused!')" placeholder="Focus on me">
+    <input type="text" onblur="console.log('Input Lost Focus!')" placeholder="Blur me">
+    <input type="text" onkeypress="console.log('Key Pressed!')" placeholder="Press a key">
+    <input type="text" onkeydown="console.log('Key Down!')" placeholder="Key Down Event">
+    <input type="text" onkeyup="console.log('Key Up!')" placeholder="Key Up Event">
+    
+    <!-- Form Submission -->
+    <form onsubmit="event.preventDefault(); console.log('Form Submitted!');">
+        <input type="text" placeholder="Enter something" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    <!-- Scripts for Event Handling -->
+    <script>
+        window.onload = function() {
+            console.log('Page Loaded!');
+        };
+        window.onunload = function() {
+            console.log('Page Unloaded!');
+        };
+    </script>
+</body>
+</html>

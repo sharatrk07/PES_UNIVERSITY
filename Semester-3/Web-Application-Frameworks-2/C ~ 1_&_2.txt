@@ -1,0 +1,107 @@
+——————————————————————————————————————————————————————
+Introduction to ES6
+	ES6 Syntax: Variables, Literals, Operators, Keywords, Modules, Comments, Identifiers
+	Difference between var and let, const
+	default parameters 
+	rest parameters (…) 	(used for taking inputs)
+	Spread Operator (…) 	(used for taking outputs)
+	Object Literal
+	for…of loop
+	Octal and Binary Literals
+	Template Literals (``): Array and Object Destructuring
+	ES6 Modules
+	Arrow Functions
+	
+	ES6 Classes:
+		ES6 class declaration
+		Getters and Setters
+		Promises (Pending, Fulfilled, Rejected)
+		Map Object
+		Dynamic Typing
+	
+	ES6 Operators:
+		Miscellaneous (Negation) Operator
+		String Operator(+)
+		Conditional (Ternary) Operator
+		typeof Operator
+
+———————————————————————————
+
+Comparison of Web Frameworks
+	A Brief history of: Angular, Vue, React
+	Components
+	Node js
+	Benefits of Node js and React together
+
+———————————————————————————
+
+MERN Components
+	React: declarative, Component based, No Templates (JSX)
+	Node.js: Modules (require), Node.js and npm, Event driven
+	Express
+	MongoDB: Document Oriented
+	Tools and Libraries
+
+———————————————————————————
+157-175 not imp
+———————————————————————————
+
+JSX and React setup (babel - converts JSX into javascript)
+React: Imperative and Declarative programming
+npm ecosystem
+React JSX: Fragmentation
+
+———————————————————————————
+
+React Components
+Passing data to components: using properties and using children
+Dynamic composition of components
+
+
+——————————————————————————————————————————————————————
+
+lifting up state: inputName, displayName, App
+
+Stateless component in react: Greeting, App
+
+Passing Data from Child component to Parent Component: Parent, Child
+
+Event Handling: onClick() and onSubmit(), handleSubmit()
+
+React Async State Initialisation:
+	componentDidMount(), componentDidUpdate()
+	componentWillUnmount(), shouldComponentUpdate()
+
+Bootstrap
+	Modals: default, static, fullscreen, scrollable
+	Forms: Form, FormGroup, FormCheck, FormSelect
+
+——————————————————————————————————————————————————————
+
+defining Route Parameters: path=“/user/:id”
+
+Accessing Route Parameters: useParams()
+
+Accessing Query Strings: useSearchParams(), useLocationParams()
+
+Programmatic Navigation: useNavigate()
+
+Nested Routes: <Outlet />
+
+REST API: Action Based, Resource Based
+
+Express Methods: GET, POST, PUT, DELETE
+
+Handler Function: req, res, next
+
+Create API: 
+	RESTful APIs (GET, POST, PUT, DELETE)
+	GraphQL APIs (Apollo-server)
+
+——————————————————————————————————————————————————————
+
+Database, Collection (table), Document (row)
+
+MongoDB - Node.js Driver
+
+——————————————————————————————————————————————————————

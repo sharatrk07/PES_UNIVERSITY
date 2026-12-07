@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Universal Selector */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Type Selector */
+        h1 {
+            color: blue;
+        }
+
+        /* Class Selector */
+        .highlight {
+            background-color: yellow;
+        }
+
+        /* ID Selector */
+        #unique {
+            font-weight: bold;
+        }
+
+        /* Descendant Selector */
+        div p {
+            color: green;
+        }
+
+        /* Child Selector */
+        ul > li {
+            list-style-type: none;
+            color: red;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <h1>Different Types of CSS Selectors</h1>
+    <div>
+        <p>This paragraph is inside a div.</p>
+        <p class="highlight">This paragraph is highlighted.</p>
+    </div>
+    <h2>Heading 2</h2>
+    <p>This is a paragraph following Heading 2.</p>
+    <p>This is another paragraph following Heading 2.</p>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+    <input type="text" placeholder="Enter text here">
+    <input type="number" placeholder="Enter number here">
+    <p id="unique">This paragraph has a unique ID.</p>
+</body>
+</html>

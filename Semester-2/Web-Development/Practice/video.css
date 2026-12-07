@@ -1,0 +1,41 @@
+iframe{
+    border: 4px solid black;
+}
+
+h2{
+    text-align: center;
+    padding: 2px;
+}
+
+body{
+    align-content: center;
+}
+
+dialog{
+    border: 3px solid black;
+}
+
+form{
+    text-align: justify;
+    width: 210px;
+}
+
+.abc{
+    border: 2gpx solid black;
+}
+
+.button {
+    background-color: #5cee30;
+    border: 2px white;
+    color: black;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 16px;
+}
+.button:hover {
+    background-color: #24b93d;
+}

@@ -1,0 +1,86 @@
+—————————————————————————————————————————
+			CHAPTER ~ 3
+—————————————————————————————————————————
+
+Transactional Writes (exactly once without duplication)
+Idempotent / Self Writes: Features
+
+————————————————
+
+Apache Kafka
+	Components
+	Kafka - Flink connection
+
+	Kafka Consumer: (source): reads messages from Kafka
+		Functions:
+			set_start_from_earliest()
+			set_start_from_latest()
+			set_start_from_timestamp()
+
+	Kafka Producer: (sink): writes messages to Kafka
+
+————————————————
+
+Kafka Source and Sink Connection
+	Serialisation and Deserialisation
+	Send Data From Kafka
+	Write data to Kafka
+
+————————————————
+
+API to Kafka Python File
+Flink to Kafka
+
+————————————————
+
+Cassandra DB
+	Hierarchy: Cluster, Node
+	CRUD Operations: Create, Read, update, Delete, Insert
+
+	Overview and Setup
+	Querying Cassandra in python
+
+————————————————
+
+Using Cassandra as Sink 
+
+FileSink, Custom Source and Sink
+
+—————————————————————————————————————————
+			CHAPTER ~ 4
+—————————————————————————————————————————
+
+Deploying Flink Apps: 	(SYLK)
+	Local Deployment, Standalone Cluster, YARN, Kubernetes Cluster and Docker
+
+High Availability (HA) Setup: Checkpointing and Savepoints, Leader Election and JobManager
+
+Apache Hadoop: (3HP ~ ZYM)
+	HDFS, YARN, MapReduce, Hive and HBase, Pig, ZK
+
+————————————————
+
+Flink X Hadoop
+Flink X HDFS
+Starting HDFS
+Using YARN with Flink
+YARN X Flink
+
+————————————————
+
+FS Config for Flink: 		(LAABAGH)
+	Local FS, HDFS, Amazon S3, 
+	Azure object and Blob Storage, 
+	Google Cloud Storage, Alluxio
+
+————————————————
+
+Running Flink Jobs
+Flink UI ~ Key Metrics: Latency, Throughput, Watermark, Checkpoint, Operator Metrics
+
+Task Scheduling on Flink
+
+Monitoring Flink Clusters: 	(2C~RJ)
+	Cluster Health, Resource Utilization, Job Performance, Checkpointing
+
+—————————————————————————————————————————

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<body>
+<!--
+<p>Creating a JavaScript Object.</p>
+
+<p id="demo1"></p>
+
+<script>
+var person = {
+  firstName : "Sundar",
+  lastName  : "Pichai",
+  age       : 48,
+  eyeColor  : "black"
+};
+
+document.getElementById("demo1").innerHTML = person.firstName + " " + person.lastName;
+</script>
+-->
+<!--
+<p>Creating a JavaScript Object.</p>
+
+<p id="demo2"></p>
+
+<script>
+var person = {firstName:"Sundar", lastName:"Pichai", age:48, eyeColor:"black"};
+
+document.getElementById("demo2").innerHTML = person.firstName + " is " + person.age + " years old.";
+</script>
+
+
+<p id="demo3">Object</p>
+
+<script>
+var person = new Object();
+person.firstName = "Sundar";
+person.lastName = "Pichai";
+person.age = 48;
+person.eyeColor = "black"; 
+
+document.getElementById("demo3").innerHTML =
+person.firstName + " " + person.lastName + " is " + person["age"] + " years old.";
+</script>
+-->
+
+<p>JavaScript objects are mutable.</p>
+<p>Any changes to a copy of an object will also change the original.</p>
+
+<p id="demo4"></p>
+
+<script>
+var person = {firstName:"Sundar", lastName:"Pichai", age:48, eyeColor:"black"}
+
+var x = person;
+x.age = 10;
+x.firstName="Raman";
+document.getElementById("demo4").innerHTML =
+person.firstName + " is " +x.age + " years old.";
+</script>
+
+</body>
+</html>

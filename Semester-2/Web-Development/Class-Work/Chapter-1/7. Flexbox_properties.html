@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Example</title>
+    <style>
+        .container {
+            display: flex;               /* 1. Defining the flex container */
+            flex-direction: row;        /* 2. Direction of items */
+            flex-wrap:wrap;            /* 3. Allow items to wrap */
+            justify-content: center;     /* 4. Centering items */
+            align-items: center;         /* 5. Align items vertically */
+            height: 100vh;              /* Full viewport height */
+            background-color: #f0f0f0;  /* Light gray background */
+        }
+
+        .item {
+            background-color: #007BFF;  /* Blue background for items */
+            color: white;                /* White text */
+            margin: 10px;               /* Spacing between items */
+            padding: 20px;              /* Padding inside items */
+            flex: 1 1 200px;            /* Grow, shrink, basis */
+            text-align: center;          /* Center text */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item">Item 4</div>
+        <div class="item">Item 5</div>
+    </div>
+</body>
+</html>

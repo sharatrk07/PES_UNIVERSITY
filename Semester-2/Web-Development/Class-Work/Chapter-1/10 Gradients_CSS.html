@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Gradients Example</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Linear Gradient: transitions from red to blue horizontally */
+        .linear-gradient {
+            width: 300px;
+            height: 200px;
+            background: linear-gradient(to right, red, blue);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* Radial Gradient: circular gradient from yellow to green to blue */
+        .radial-gradient {
+            width: 300px;
+            height: 200px;
+            background: radial-gradient(circle at center, rgb(245, 245, 7), rgb(94, 235, 94), rgb(3, 139, 49));
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* Conic Gradient: transitions around a central point from red to yellow to green to blue */
+        .conic-gradient {
+            width: 300px;
+            height: 200px;
+            background: conic-gradient(red, rgb(248, 248, 10), rgb(5, 184, 239), rgb(241, 15, 196));
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Gradients Examples</h1>
+    <div class="linear-gradient">Linear Gradient</div> <!-- Linear Gradient -->
+    <div class="radial-gradient">Radial Gradient</div> <!-- Radial Gradient -->
+    <div class="conic-gradient">Conic Gradient</div> <!-- Conic Gradient -->
+</body>
+</html>

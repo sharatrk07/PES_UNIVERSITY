@@ -1,0 +1,101 @@
+<!-- 1 and 2 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.2;
+        }
+        header{
+            background-color:rgb(255,50,100);
+            color: blanchedalmond;
+            text-align: center;
+            padding: 0;
+        }
+        nav ul{
+            list-style: none;
+            padding: 0;
+            word-spacing: 100px;
+        }
+        nav ul li{
+            display: inline;
+            margin: right;
+        }
+        nav ul li a{
+            color: black;
+            text-decoration: none;
+
+        }
+        .content{
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+        }
+        article{
+            flex: 3px;
+            background: #f4f4;
+        }
+        aside{
+            flex: 1;
+            background: hsla(200, 100%, 50%, 0.8);
+            padding: 10px;
+            margin-left: 20px;
+        }
+        footer{
+            text-align: center;
+            background: rgba(150, 130, 20, 0.2);
+        }
+        @media(max-width:786px){
+            .content{
+                flex-direction: column;
+            }
+            aside{
+                margin-left: 0;
+                margin-top: 20px;
+            }
+        }
+        @media(max-width:480px){
+            nav ul li{
+                display: block;
+                margin-bottom: 10px;
+            }
+            header h1{
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Responsive web page</h1>
+        <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        </nav>
+    </header>
+    <section class="content">
+        <article>
+            <h2>Welcome to Responsive web page</h2>
+            <p>This layout adjust to different screen sizes</p>
+        </article>
+        <aside>
+            <h3>Side information</h3>
+            <p>This sidebar content will shift under the main on the smaller screen.</p>
+        </aside>
+    </section>
+    <footer>
+        <p>&copy; 2024 responsive web page</p>
+    </footer>
+</body>
+</html>

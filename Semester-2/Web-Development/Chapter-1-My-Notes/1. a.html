@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Example webpage with linked CSS file">
+    <title>HTML with Linked CSS</title>
+    <!-- Linking external CSS file -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to HTML Concepts Page</h1>
+        <nav>
+            <a href="#section1">Section 1</a>
+            <a href="#section2">Section 2</a>
+            <a href="#section3">Section 3</a>
+            <a href="#section4">Section 4</a>
+        </nav>
+    </header>
+
+    <section id="section1">
+        <h2>Section 1: Basic HTML Elements</h2>
+        <p>This section contains basic HTML elements such as paragraphs, links, and lists.</p>
+        <a href="https://example.com">External Link</a>
+        <ul>
+            <li>List item 1</li>
+            <li>List item 2</li>
+        </ul>
+    </section>
+
+    <section id="section2">
+        <h2>Section 2: Forms with Input Controls</h2>
+        <form action="submit.php" method="post">
+            <!-- Text Input -->
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name"><br>
+
+            <!-- Email Input -->
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"><br>
+
+            <!-- Password Input -->
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password"><br>
+
+            <!-- Date Input -->
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob"><br>
+
+            <!-- Radio Button -->
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label><br>
+
+            <!-- Checkbox -->
+            <label>Hobbies:</label>
+            <input type="checkbox" id="reading" name="hobby" value="reading">
+            <label for="reading">Reading</label>
+            <input type="checkbox" id="sports" name="hobby" value="sports">
+            <label for="sports">Sports</label><br>
+
+            <!-- Select Dropdown -->
+            <label for="country">Country:</label>
+            <select id="country" name="country">
+                <option value="usa">USA</option>
+                <option value="canada">Canada</option>
+                <option value="india">India</option>
+            </select><br>
+
+            <!-- Textarea -->
+            <label for="comments">Comments:</label>
+            <textarea id="comments" name="comments" rows="4" cols="50"></textarea><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <section id="section3">
+        <h2>Section 3: Table, Image, and Video</h2>
+        <!-- Image -->
+        <img src="image.jpg" alt="Sample Image" width="300"><br>
+
+        <!-- Video -->
+        <video width="320" height="240" controls>
+            <source src="sample-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video><br>
+
+        <!-- Table -->
+        <table border="1">
+            <tr>
+                <th>Header 1</th>
+                <th>Header 2</th>
+            </tr>
+            <tr>
+                <td>Data 1</td>
+                <td>Data 2</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="section4">
+        <h2>Section 4: Dialog Box</h2>
+        <button id="openDialog">Open Dialog</button>
+
+        <dialog id="dialogBox">
+            <p>This is a dialog box!</p>
+            <button id="closeDialog">Close</button>
+        </dialog>
+    </section>
+
+    <footer>
+        <p>© 2024 HTML Concepts Example. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Script to open and close dialog box
+        const dialog = document.getElementById('dialogBox');
+        const openDialogBtn = document.getElementById('openDialog');
+        const closeDialogBtn = document.getElementById('closeDialog');
+
+        openDialogBtn.addEventListener('click', () => {
+            dialog.showModal();
+        });
+
+        closeDialogBtn.addEventListener('click', () => {
+            dialog.close();
+        });
+    </script>
+</body>
+</html>

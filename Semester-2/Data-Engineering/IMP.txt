@@ -1,0 +1,363 @@
+CHAPTER~3
+
+a = LOAD ‘a.txt’ USING PigStorage(‘,’) AS (name: chararray, marks: int)
+DUMP a;
+
+EXPLAIN Student;
+ILLUSTRATE Student;
+DESCRIBE Student;
+
+FOREACH Student GENERATE name, marks;
+
+ORDER students BY marks ASC;
+
+FILTER students by marks > 60;
+
+—————————————————
+
+JOIN students BY subjects, subjects BY title;
+
+JOIN student by subject FULL OUTER, departments BY subject;
+
+JOIN students by subject LEFT OUTER, departments by subject;
+
+JOIN students by subject RIGHT OUTER, departments by subject;
+
+—————————————————
+
+FOREACH a GENERATE avg(student.marks);
+FOREACH a GENERATE count(student.marks);
+FOREACH a GENERATE sum(student.marks);
+FOREACH a GENERATE min(student.marks);
+FOREACH a GENERATE max(student.marks);
+FOREACH a GENERATE IsEmpty(student);
+FOREACH a GENERATE CONCAT(Student1, Student2);
+
+—————————————————
+
+@outputSchema(‘square_marks: int’)
+def squared_marks(marks):
+	return marks * marks
+
+REGISTER ‘a.py’ USING JYTHON AS myfuncs;
+b = FOREACH Student_data GENERATE srn, name, sub, myfuncs.squared_marks(marks) AS squared_marks;
+
+DUMP b;
+
+—————————————————
+@outputSchema(‘marks: int’)
+def passCheck(marks):
+	return True if marks >= 40 else return False
+
+REGISTER ‘a.py’ USING JYTHON AS myfuncs;
+b = FOREACH student_data GENERATE srn, name, marks, sub, myfuncs.passCheck(marks) AS Status;
+DUMP b;
+
+—————————————————
+@outputSchema(‘name: chararray’)
+def toUpper(name):
+	return name.upper()
+
+—————————————————
+@outputSchema(‘name_sub: chararray’)
+def name_sub(name, sub):
+	return name + ‘-’ + sub
+
+REGISTER ‘a.py’ USING JYTHON AS myfuncs;
+b = FOREACH student_data GENERATE srn, name, sub, marks, myfuncs.name_sub(name, sub) AS name_sub;
+DUMP b;
+
+—————————————————
+
+@outputSchema(‘grade: chararray’)
+def grade_cal(m):
+	d = {
+				’S’ : range(90, 100),
+				’A’ : range(80, 90),
+				’B’ : range(70, 80),
+				’C’ : range(60, 70),
+				’D’ : range(50, 60),
+				’E’ : range(40, 50),
+			}
+
+for g in d:
+	if m in d(g):
+		return g
+
+
+REGISTER ‘a.py’ USING JYTHON AS myfuncs;
+b = FOREACH Student_data GENERATE srn, name, sub, myfuncs.grade_cal(grade) AS grade;
+DUMP b;
+
+—————————————————————————————————————————
+CHAPTER~4
+
+sc = SparkContext(conf)
+r1 = sc.parallelize([1,2,3,4,5])
+
+t = sc.textFile(‘a.txt’)
+
+—————————————————
+BASIC ACTIONS
+
+rdd.collect()
+rdd.count()
+rdd.first()
+rdd.take(n)
+
+—————————————————
+RDD TRANSFORMATIONS:
+
+map(), filter(), flatmap(), union(), intersection(), sample(), repartition(), distinct()
+
+result = r1.map(lambda x: x ** 2)
+result.collect()
+
+rdd = sc.textFile(‘a.txt’)
+rdd1 = rdd.flatmap(lambda l: l.split(‘ ‘))
+rdd1.collect()
+result = rdd.filter(lambda x: x % 2 == 0)
+result.collect()
+
+result = r1.union(r2)
+result = r1.intersection(r2)
+
+r= sc.parallelize([1,2,3,4,5])
+r.sample(False, 0.1, 1).collect()
+
+r.distinct().collect()
+
+r= sc.parallelize(range(1, 11))
+rp = r.repartition(100)
+rp.collect()
+
+—————————————————
+RDD ACTIONS:
+
+collect(), count(), take(), reduce(), saveAsTextFile(), foreach()
+
+
+—————————————————
+KVP RDD FUNCTIONS:
+
+reduceByKey(), groupByKey(), mapValues(), flatMapValues(), sortByKey(), cogroup, subtractByKey()
+
+kvp = sc.parallelize([(‘a’, 1), (’b’, 2), (‘c’, 3), (a, 4)])
+kvp.collect()
+
+result = kvp.reduceByKey(lambda x, y: x+y)
+
+result = kvp.groupByKey().mapValues(list).collect()
+	[(‘a’, [1, 3]), (‘b’, [2])]
+
+kvp.keys().collect()
+[‘a’, ‘b’, ‘c’]
+
+kvp.values().collect()
+[1, 2, 3]
+
+result = kvp.mapValues(lambda x: x * 2).collect()
+
+result = kvp.flatMapValues(lambda x: range(x)).collect()
+
+result = kvp.sortByKey().collect()
+
+result = rdd1.cogroup(rdd2).collect()
+
+result = rdd1.subtractByKey(rdd2).collect()
+
+
+—————————————————
+RDD AGGREGATE FUNCTIONS
+
+reduce(), fold(), sum(), min(), max(), mean(), stdev(), variance()
+
+r1 = [1,2,3,4,5]
+
+r1.reduce(lambda x, y: x+y)
+
+r1.fold(0, lambda x, y: x+y)
+
+r1.sum()
+r1.min()
+r1.max()
+r1.mean()
+r1.stdev()
+r1.variance()
+
+—————————————————
+JOINS IN RDD:
+
+rdd1 = [(‘a’, 1), (‘b’, 2), (‘c’, 3)]
+rdd2 = [(‘a’, 4), (‘d’, 5), (‘e’, 6)]
+
+rdd1.join(rdd2)
+[(‘a’, (1,2)), (‘b’, (3,4))]
+
+rdd1.leftOuterJoin(rdd2)
+[(‘a’, (1, Some(3))), (‘b’, (2, Some(4))), (‘c’, (3, None))]
+
+rdd1.rightOuterJoin(rdd2)
+[(‘a’, (3, Some(1))), (‘b’, (4, Some(2))), (‘c’, (None, Some(3)))]
+
+rdd1.fullOuterJoin(rdd2)
+[(‘a’, (Some(3), Some(1))), (‘b’, (Some(2), Some(4))), (‘c’, (None, Some(3)))]
+
+—————————————————
+SPARK DATAFRAME:
+
+df = spark.read.csv(‘a.txt’)
+df.show()
+
+data = [(‘ABC’, 101), (‘DEF’, 103)]
+cols = [‘NAME’, ‘ID’]
+
+df1 = spark.createDataFrame(data, cols)
+
+//from RDD
+rdd = sc.parallelize(data)
+df2 = rdd.toDF(cols)
+df2.show()
+
+—————————————————
+MAJOR DATAFRAME FUNCTIONS:
+
+show(), printSchema(), select(), filter(), groupBy(), withColumn(), describe()
+
+df.show()
+df.printSchema()
+df.head(3)
+df.tail(3)
+df.take(4)
+
+new = df.select(‘Name’, ‘Department’)
+new.show()
+
+newdf = df.filter(df[‘department’] == ‘Research’)
+newdf = df.filter((df[‘Department’] == ‘Research’) & (df[‘Salary’] >= 45000))
+newdf.show()
+
+grp  = df.groupBy(‘Department’).count().show()
+
+newdf = df.sort(’Names’, ascending = False)
+
+df.agg({‘salary’ : ‘avg’}).show()
+df.agg({‘salary’ : ‘max’}).show()
+df.agg({‘salary’ : ‘min’}).show()
+df.agg({‘salary’ : ‘sum’}).show()
+df.agg({‘Salary’: ‘max’, ‘ID’: ‘min’})
+
+description = df.describe()
+
+newdf = df.withColumn(‘Bonus’, df[‘Salary’] * 0.1)
+
+newdf = df.withColumnRename(‘Salary’, ‘Basic’)
+
+data = [(‘a’, 1), (‘b’, 2)]
+cols = [‘NAME’, ‘ID’]
+
+df1 = spark.createDataFrame(data, cols)
+df1.show()
+
+df1.drop(‘ID’).show()
+df1.distinct().show()
+
+from pyspark.sql.functions import *
+
+df.select(avg(df[‘Salary’])).show()
+df.select(min(df[‘Salary’])).show()
+df.select(max(df[‘Salary’])).show()
+df.select(sum(df[‘Salary’])).show()
+df.select(stdev(df[‘Salary’])).show()
+df.select(count(df[‘Salary’])).show()
+
+—————————————————
+SPARK SQL:
+
+1. DQL COMMANDS
+1.1: SELECT
+
+from pyspark.sql.functions import *
+
+spark.sql(‘SELECT * from emp’).show()
+
+spark.sql(SELECT * emp where department=‘Management’ or department=‘Research’).show()
+
+spark.sql(SELECT Name, Salary from Employee where department=‘Research’ or department=‘Management’).show()
+
+newdf = df.filter((df[‘department’] == ‘Management’) | (df[‘department’] == ‘Research’)).show()
+
+—————————————————
+2. DDL COMMANDS:
+2.1 CREATE
+
+spark.sql(‘CREATE TABLE emp(Name string, ID int, Department string, Salary int)’)
+
+//Load DataFrame
+df = spark.read.csv(‘a.csv’)
+df.show()
+
+df.write.saveAsTable(‘emp_df’)
+spark.sql(’SHOW Tables’).show()
+
+2.2 ALTER
+
+spark.sql(‘ALTER TABLE emp RENAME COLUMN Salary TO Basic’)
+
+spark.sql(‘ALTER TABLE emp ADD COLUMNS (Bonus_INT)’)
+
+spark.sql(‘DESCRIBE emp’).show()
+
+sparks.sql(‘UPDATE emp SET Bonus=50000’)
+
+spark.sql(‘SELECT * FROM emp’).show()
+
+spark.sql(‘ALTER TABLE emp DROP COLUMN Bonus’)
+
+spark.sql(‘DESCRIBE emp’).show()
+
+newdf = df.withRenamed(‘Salary’,’Basic’)
+
+2.3 DROP
+newdf = df.drop(‘ID’)
+newdf.show()
+
+
+—————————————————
+3. DDL COMMANDS:
+3.1 INSERT
+
+spark.sql(‘INSERT INTO emp VALUES(‘james’, 16, ‘Operations’, 40000)’)
+spark.sql(’SELECT * FROM emp’).show()
+
+data = [‘james’, 16, ‘Operations’, ‘40000’]
+cols = [‘Name’, ‘ID’, ‘Department’, Salary]
+newdf = spark.createDataFrame(data, cols)
+newdf.show()
+
+3.2 UPDATE
+
+spark.sql(‘UPDATE emp SET Salary= 50000 WHERE Department = “Research”’)
+spark.sql(‘SELECT * FROM emp’).show()
+
+newdf = df.withColumn(‘Salary’ when (df[department] == ‘Research’, df[Salary] * 1.1).
+						otherwise(df[‘Salary’]))
+newdf.show()
+
+3.3 DELETE
+
+spark.sql(‘DELETE FROM emp WHERE Department = “IT”’)
+spark.sql(‘SELECT * FROM emp’).show()
+
+—————————————————
+
+STRING MANIPULATION:
+
+concat, substring, length(), upper(), lower(), trim(), lpad, rpad, replace, regexp_replace, split, concat_ws
+
+—————————————————
+
+DATE FUNCTIONS:
+
+current_date, current_timestamp, date_add, date_sub, datediff, month, year, date_format
+—————————————————————————————————————————

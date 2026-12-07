@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>The Element Object</h1>
+<h2>The innerHTML Property</h2>
+
+<p id="myP">PES University </p>
+
+<p>Below replaced by the content of "myP":</p>
+<p id="demo">Actual Content</p>
+
+<script>
+
+let html = document.getElementById("myP").innerHTML;
+document.getElementById("demo").innerHTML = html;
+</script>
+
+</body>
+</html>

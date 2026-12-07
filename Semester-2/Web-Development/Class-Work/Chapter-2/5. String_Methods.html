@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>String Methods Example</title>
+</head>
+<body>
+    <script>
+        // String Declaration
+        let str = "Hello, World!";
+
+        console.log("Length: " + str.length);
+
+        // Accessing Characters
+        console.log("First Character: " + str.charAt(0));
+        console.log("Character at Index 7: " + str[7]);
+
+        // String Methods
+
+        console.log("Uppercase: " + str.toUpperCase());
+
+        console.log("Lowercase: " + str.toLowerCase());
+
+        console.log("Substring (1, 4): " + str.substring(1, 4));
+
+        console.log("Slice (7, 12): " + str.slice(7, 12));
+
+        console.log("Replace 'World' with 'JavaScript': " + str.replace("World", "JavaScript"));
+
+        // split
+        let words = str.split(", ");
+        console.log("Split: " + words);
+
+        // indexOf
+        console.log("Index of 'World': " + str.indexOf("World"));
+
+        // lastIndexOf
+        console.log("Last Index of 'o': " + str.lastIndexOf("o"));
+
+        // trim
+        let trimmedStr = "   Hello, World!   ";
+        console.log("Trimmed: '" + trimmedStr.trim() + "'");
+
+        // includes
+        console.log("Includes 'Hello': " + str.includes("Hello"));
+
+        // startsWith
+        console.log("Starts with 'Hello': " + str.startsWith("Hello"));
+
+        // endsWith
+        console.log("Ends with '!': " + str.endsWith("!"));
+    </script>
+</body>
+</html>

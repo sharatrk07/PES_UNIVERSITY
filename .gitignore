@@ -1,0 +1,66 @@
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+env/
+venv/
+.venv/
+beam_env/
+*_env/
+*.pkl
+*.pickle
+instance/
+*.db
+*.sqlite3
+
+# --- Node / Angular / React ---
+node_modules/
+dist/
+build/
+.angular/
+*.tsbuildinfo
+.env
+.env.local
+
+# --- Java / NetBeans ---
+*.class
+nbproject/private/
+target/
+
+# --- C ---
+a.out
+*.o
+
+# --- Rasa ---
+models/
+.rasa/
+
+# --- Secrets ---
+serviceAccountKey.json
+*.pem
+*credentials*.json
+
+# --- Large / binary course material (kept out of the repo) ---
+*.pdf
+*.pptx
+*.ppt
+*.docx
+*.doc
+*.pages
+*.numbers
+*.key
+*.mov
+*.mp4
+*.zip
+*.xlsx
+
+# --- Third-party installs and large datasets ---
+apache-cassandra*/
+athlete_events.csv

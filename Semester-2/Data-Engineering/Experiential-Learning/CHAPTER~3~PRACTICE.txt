@@ -1,0 +1,98 @@
+Pig -version
+Local mode:	Pig -x local
+Hadoop mode:	pig
+
+
+Student = LOAD ’student.csv’ USING Pigstorage(‘|’) AS (son: int, name: char array, marks:int, sub:chararray);
+
+DUMP relation;
+DUMP student;
+
+STORE student INTO ‘output/student’;
+
+EXPLAIN student;
+
+DESCRIBE student;
+
+ILLUSTRATE student;
+
+student_names = FOREACH student GENERATE name, marks;
+
+
+positional_student = FOREACH student GENERATE $0 AS son, $2 AS marks;
+
+new_student = FOREACH student GENERATE son, name, marks, marks * 1.1. AS new_marks;
+
+group_data = GROUP student BY sub;
+
+cogrouped_data = COGROUP student BY sub, DEPARTMENT BY subject;
+
+order_data = ORDER student by marks DESC;
+
+high_scores = FILTER student BY marks > 80;
+
+inner_join = JOIN student BY sub, departments BY subject;
+
+full_outer_join = JOIN student BY sub FULL OUTER, departments BY  subject;
+
+left_outer_join = JOIN student BY sub LEFT OUTER, department BY subject;
+
+right_outer_join = JOIN student BY sub RIGHT OUTER, department BY subject;
+
+AGGREGATE FUNCTIONS:
+
+avg_data = FOREACH grp_data GENERATE avg(student.marks);
+
+count_student = FOREACH grp_data GENERATE COUNT(student);
+
+count_all = fFOREACH grp_data GENERATE COUNT_STAR();
+
+max_marks = FOREACH grp_data GENERATE MAX(student.marks);
+
+min_marks = FOREACH grp_data GENERATE MIN(student.marks);
+
+total_marks = FOREACH grp_data GENERATE SUM(student.marks);
+
+is_empty = FOREACH grp_data GENERATE IsEmpty(student);
+
+concat_data = FOREACH grp_data GENERATE CONCAT(student1, student2);
+
+
+UDF’S:
+
+@outputSchema(average:double)
+
+@outputSchema(‘squared_marks: int’)
+Def square_marks(marks):
+	return marks* marks
+
+
+REGISTER ‘my_udf.py’ USING python AS myfuncs;
+
+student_squared_data = FOREACH student_data GENERATE son, name, myfuncs.square_marks(marks) AS squared_marks, sub;
+
+DUMP student_squared_data;
+
+
+@outputSchema(‘passed:chararray’);
+
+Def check_pass(marks):
+	return ‘Pass’ if marks >= 35 else ‘Fail’
+
+REGISTER ‘my_udf.py’ USING python as result;
+
+student_pass = FOREACH student_data GENERATE son, name, marks, result.check_pass(marks) AS status, sub;
+
+DUMP student_pass;
+
+
+@ouputShema(‘name_upper: chararray’)
+Def ToUpper(name):
+	return name.upper()
+
+REGISTER ‘a.py’ using jyton as to_upper;
+
+name_upper = FOREACH student_data GENERATE son, name, marks, to_upper.ToUpper(name) as upper_name, sub;
+
+DUMP name_upper;
+

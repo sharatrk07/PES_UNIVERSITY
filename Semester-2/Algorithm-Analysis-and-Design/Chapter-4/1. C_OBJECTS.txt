@@ -1,0 +1,89 @@
+Here are the 24 permutations of "1234" generated using the Johnson-Trotter algorithm:
+
+1234
+1243
+1423
+4123
+4132
+1432
+1342
+1324
+3124
+3142
+3412
+4312
+4321
+3421
+3241
+3214
+2314
+2341
+2431
+4231
+4213
+2413
+2143
+2134
+
+
+
+Here are the 24 permutations of "1234" using Lexicographic order:
+
+1234
+1243
+1324
+1342
+1423
+1432
+
+2134
+2143
+2314
+2341
+2413
+2431
+
+3124
+3142
+3214
+3241
+3412
+3421
+
+4123
+4132
+4213
+4231
+4312
+4321
+
+
+
+1] 0/1 Knapsack: Here's a sample question for the 0/1 Knapsack problem:
+
+Question:
+
+You have a knapsack with a maximum weight capacity of 50 units. You have the following items:
+
+Item	Weight	Value
+1	10	60
+2	20	100
+3	30	120
+Determine the maximum value you can achieve with the knapsack without exceeding the weight capacity.
+
+
+
+2] Memory Function Knapsack: Sure! Let’s use an example to illustrate the 0/1 Knapsack Problem with dynamic programming.
+
+Example:
+Items:
+
+Item 1: Weight = 10, Value = 60
+Item 2: Weight = 20, Value = 100
+Item 3: Weight = 30, Value = 120
+Knapsack Capacity: 50
+
+ANSWER: 220
+
+3] Its in youtube
+

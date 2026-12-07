@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style type="text/css">
+	h2{
+		color: #ffffff;
+		margin-left:25px;
+		padding-block: 10px;
+		border: 2px dashed #bc12ff;
+		background: radial-gradient(#008080, #800080);
+		text-align: center;
+		}
+</style>
+</head>
+<body>
+<h1>JavaScript Object.entries() Method</h2>
+<h4>Object.entries() makes it simple to use objects in loops</h4>
+<p>Object.entries() makes it simple to convert an Object to a Map:</p>
+
+<h2 id="demo"></h2>
+
+<script>
+const fruits = {Bananas:300, Oranges:200, Apples:500}; 
+
+const keys= Object.keys(fruits);
+//const myMap = new Map(Object.entries(fruits));
+document.getElementById("demo").innerHTML = keys;
+</script>
+
+</body>
+</html>

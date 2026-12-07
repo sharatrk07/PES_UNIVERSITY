@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM and Event Handling</title>
+    <style>
+        .event-box {
+            margin: 10px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            width: 200px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Event Handling Example</h2>
+
+<!-- Event Tag Attribute -->
+<div class="event-box" id="blurExample" tabindex="0">
+    <input type="text" id="blurInput" placeholder="Click to focus and blur" />
+    <p id="blurMessage">Focus and then blur the input.</p>
+</div>
+
+<div class="event-box" id="changeExample">
+    <select id="changeSelect">
+        <option value="1">Option 1</option>
+        <option value="2">Option 2</option>
+    </select>
+    <p id="changeMessage">Change the selected option.</p>
+</div>
+
+<div class="event-box" id="clickExample">
+    <button id="clickButton">Click Me</button>
+    <p id="clickMessage">Click the button.</p>
+</div>
+
+<div class="event-box" id="dblclickExample">
+    <button id="dblclickButton">Double Click Me</button>
+    <p id="dblclickMessage">Double click the button.</p>
+</div>
+
+<div class="event-box" id="focusExample">
+    <input type="text" id="focusInput" placeholder="Focus on me" />
+    <p id="focusMessage">Focus on the input.</p>
+</div>
+
+<div class="event-box" id="keydownExample">
+    <input type="text" id="keydownInput" placeholder="Type something" />
+    <p id="keydownMessage">Press any key.</p>
+</div>
+
+<div class="event-box" id="keypressExample">
+    <input type="text" id="keypressInput" placeholder="Type something" />
+    <p id="keypressMessage">Press any key.</p>
+</div>
+
+<div class="event-box" id="keyupExample">
+    <input type="text" id="keyupInput" placeholder="Type something" />
+    <p id="keyupMessage">Release any key.</p>
+</div>
+
+<div class="event-box" id="loadExample">
+    <p id="loadMessage">This message appears when the page is loaded.</p>
+</div>
+
+<div class="event-box" id="unloadExample">
+    <p id="unloadMessage">This message appears when the page is unloaded.</p>
+</div>
+
+<div class="event-box" id="mousedownExample">
+    <button id="mousedownButton">Mouse Down</button>
+    <p id="mousedownMessage">Mouse down on the button.</p>
+</div>
+
+<div class="event-box" id="mouseoutExample">
+    <button id="mouseoutButton">Mouse Out</button>
+    <p id="mouseoutMessage">Mouse out of the button.</p>
+</div>
+
+<div class="event-box" id="mouseoverExample">
+    <button id="mouseoverButton">Mouse Over</button>
+    <p id="mouseoverMessage">Mouse over the button.</p>
+</div>
+
+<div class="event-box" id="mouseupExample">
+    <button id="mouseupButton">Mouse Up</button>
+    <p id="mouseupMessage">Mouse up on the button.</p>
+</div>
+
+<div class="event-box" id="resetExample">
+    <form id="resetForm">
+        <input type="text" id="resetInput" placeholder="Type something" />
+        <button type="reset">Reset</button>
+    </form>
+    <p id="resetMessage">Reset the form.</p>
+</div>
+
+<div class="event-box" id="selectExample">
+    <input type="text" id="selectInput" placeholder="Select text" />
+    <p id="selectMessage">Select some text.</p>
+</div>
+
+<div class="event-box" id="submitExample">
+    <form id="submitForm">
+        <input type="text" id="submitInput" placeholder="Type something" />
+        <button type="submit">Submit</button>
+    </form>
+    <p id="submitMessage">Submit the form.</p>
+</div>
+
+<script>
+    // blur
+    document.getElementById('blurInput').addEventListener('blur', function() {
+        document.getElementById('blurMessage').textContent = 'Input blurred!';
+    });
+
+    // change
+    document.getElementById('changeSelect').addEventListener('change', function() {
+        document.getElementById('changeMessage').textContent = 'Option changed!';
+    });
+
+    // click
+    document.getElementById('clickButton').addEventListener('click', function() {
+        document.getElementById('clickMessage').textContent = 'Button clicked!';
+    });
+
+    // dblclick
+    document.getElementById('dblclickButton').addEventListener('dblclick', function() {
+        document.getElementById('dblclickMessage').textContent = 'Button double clicked!';
+    });
+
+    // focus
+    document.getElementById('focusInput').addEventListener('focus', function() {
+        document.getElementById('focusMessage').textContent = 'Input focused!';
+    });
+
+    // keydown
+    document.getElementById('keydownInput').addEventListener('keydown', function() {
+        document.getElementById('keydownMessage').textContent = 'Key down!';
+    });
+
+    // keypress
+    document.getElementById('keypressInput').addEventListener('keypress', function() {
+        document.getElementById('keypressMessage').textContent = 'Key pressed!';
+    });
+
+    // keyup
+    document.getElementById('keyupInput').addEventListener('keyup', function() {
+        document.getElementById('keyupMessage').textContent = 'Key released!';
+    });
+
+    // load
+    window.addEventListener('load', function() {
+        document.getElementById('loadMessage').textContent = 'Page loaded!';
+    });
+
+    // unload
+    window.addEventListener('beforeunload', function() {
+        document.getElementById('unloadMessage').textContent = 'Page unloaded!';
+    });
+
+    // mousedown
+    document.getElementById('mousedownButton').addEventListener('mousedown', function() {
+        document.getElementById('mousedownMessage').textContent = 'Mouse down!';
+    });
+
+    // mouseout
+    document.getElementById('mouseoutButton').addEventListener('mouseout', function() {
+        document.getElementById('mouseoutMessage').textContent = 'Mouse out!';
+    });
+
+    // mouseover
+    document.getElementById('mouseoverButton').addEventListener('mouseover', function() {
+        document.getElementById('mouseoverMessage').textContent = 'Mouse over!';
+    });
+
+    // mouseup
+    document.getElementById('mouseupButton').addEventListener('mouseup', function() {
+        document.getElementById('mouseupMessage').textContent = 'Mouse up!';
+    });
+
+    // reset
+    document.getElementById('resetForm').addEventListener('reset', function() {
+        document.getElementById('resetMessage').textContent = 'Form reset!';
+    });
+
+    // select
+    document.getElementById('selectInput').addEventListener('select', function() {
+        document.getElementById('selectMessage').textContent = 'Text selected!';
+    });
+
+    // submit
+    document.getElementById('submitForm').addEventListener('submit', function(event) {
+        event.preventDefault(); // Prevent actual form submission
+        document.getElementById('submitMessage').textContent = 'Form submitted!';
+    });
+
+</script>
+
+</body>
+</html>
+
+
+
+
+<!-- Handling Events from Textbox and Password Elements
+
+document.getElementById("phone").focus();-->

@@ -1,0 +1,109 @@
+Partition Strategies: (RR~KHO)
+Deploying Flink Apps: 	(SYLK)
+Apache Hadoop: (3HP ~ ZYM)
+FS Config for Flink: 		(LAABAGH)
+
+—————————————————————————————————————————————————————————————
+			CHAPTER ~ 1
+—————————————————————————————————————————————————————————————
+
+Introduction
+Terminologies
+	Source -> Producer -> IOT
+	Sink -> results are stored.
+	watermark -> Handle late event
+
+————————————————————————
+
+Traditional Data Infra
+Streaming Processing
+Stream vs Realtime vs Batch Processing
+
+————————————————————————
+
+Stateful Stream Processing: retains intermediate data
+
+Open Stream
+
+Data Flow Programming: Nodes and Edges
+
+Parallel Stream Processing: Task and Data Parallelism
+
+Partition Strategies: (RR~KHO)
+	Round Robin, Hash-Based, Range, Key-Based, Operator
+	Advantages: Scalability, High Throughput, Low latency, Fault Tolerance
+
+————————————————————————
+
+Time Semantics: Event, Process and Ingestion time 
+Late event(Watermark): Buffering, Dropping Late Events, Reordering
+
+Windowing in Time Semantics: Tumbling, Sliding and Session window
+
+————————————————————————
+
+State Types : Keyed, Operator
+State Backends (RocksDB)
+
+Consistency Models: At-most once, Atleast once and exact once
+
+————————————————————————
+
+Apache Flink Architecture
+	Core components: Job manager, Task manager, Dispatcher, State Backends, Flink Runtime
+
+	Working(PyFlink): (WITOS)
+		Data Ingestion, Transformation, Windowing and Aggregation, State Management and Data Output
+
+
+————————————————————————
+
+Data Transfer on Flink: Credit Based Flow Control (Consumer - Producer), Task Chining
+
+Event Time Processing
+
+State Management
+	Operator Types:
+		Stateless: map, filter, flatMap
+		Stateful: process, KeyedProcessFunction
+		Window: reduce, aggregate
+
+	Keyed State
+
+————————————————————————
+
+Reading Input Stream
+DataStream Class (Lazy Evaluation)
+
+————————————————————————
+
+Transformations
+	Basic: map(), filter(), flatMap(), union(), connect()
+	Keyed: KeyBy(), reduce() 
+	Aggregate: max(), min(), max_by(), min_by(), aggregate()
+
+Datatypes
+
+—————————————————————————————————————————————————————————————
+			CHAPTER ~ 2
+—————————————————————————————————————————————————————————————
+
+Time and Window based Operators
+
+Process Functions 
+	Types: ProcessFunction, KeyedProcessFunction, CoProcessFunction, BroadcastProcessFunction
+
+Window Operators: Tumbling, Sliding and Session Windows
+
+Late Data
+
+————————————————————————
+
+Stateful Operators
+	Keyed State: ValueState, ListState, MapState
+	Operator State: ListState, UnionListState
+
+Failure Recovery
+
+Maintainability
+—————————————————————————————————————————————————————————————

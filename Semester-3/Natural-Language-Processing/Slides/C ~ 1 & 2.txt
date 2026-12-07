@@ -1,0 +1,124 @@
+
+NLP Techniques:							(2TS~PBN)
+Computer Vision Steps:					(2-I/O, PDF)
+Image Manipulation						(2R-CF)
+Image Filtering							(BSE)
+Feature Matching						(DDM)             (2KB)
+Object Tracking Methods:				(PKO)
+
+
+
+CODES 	(4, 3, 7, 2)
+
+Syntax & Semantics
+Builtin Corpus, Nltk & Spacy
+Custom Corpus
+All in one BBC and InShorts
+
+Text Classification Spam 
+Text Classification Email
+K Means Clustering
+
+Image Segmentation K- Means
+Image Processing
+Image Segmentation Threshold
+Image Transformation
+Image Manipulation
+Object Classification
+Face Detection - Haar Cascade
+
+Template Matching
+Image Captioning
+
+
+——————————————————————————————————————————————————————————————————
+			CHAPTER ~ 1
+——————————————————————————————————————————————————————————————————
+Introduction
+
+Components of NLP: 
+	NLU: Phonology, Pragmatics, Morphology, Syntax, Semantics      (2~MPS)
+	NLG: Text Planning, Sentence Planning, Text Realisation              (2~TS)
+
+Language Syntax and Structure
+Language Semantics
+
+————————————————————————————————————————
+
+Text Corpora (large collection of text data)
+
+Corpora Annotations: NER, POS, Sentiment Annotation
+
+Corpora Classifications based on..,
+	Content: 		Text, Speech, Image, Video
+	Size:			Small, Large
+	Structure:		Monolingual, Bilingual and Multilingual 
+
+————————————————————————————————————————
+
+Text Processing and Analytics Work:
+	Data Collection
+	Text Preprocessing
+	Feature Extraction (BOW, TF-IDF)
+	Modelling and Analysis
+	Interpretation and Visualisation
+	
+Stages of NLP Processing (9)
+
+————————————————————————————————————————
+
+Text Preprocessing
+
+NLP Techniques:	(2TS~PBN)
+	Tokenization
+	POS Tagging
+	Stemming and Lemmatization
+	Stopwords
+	Bag of Words
+	TF-IDF
+	N-grams
+
+————————————————————————————————————————
+
+Tokenization
+POS:									Noun, Pronoun, Verb, Adjectives, Interjection, Conjunction
+Stemming and Lemmatization	 	(Stemming types:  Porter, Snowball, Lancaster)
+Stopwords 							Types : Common, Numerical, Single-Character, Contextual
+Bag of Words	 						Steps: Text Preprocessing, Creating a vocabulary, Vectorize the text
+TF-IDF	
+N-grams								A1-gram, A2-gram, A3-gram
+
+——————————————————————————————————————————————————————————————————
+			CHAPTER ~ 2
+——————————————————————————————————————————————————————————————————
+
+Introduction
+Types of ML: Supervised, Unsupervised and Reinforcement Learning
+
+Text Classification, 		Ex: Topic Categorisation, Spam Detection, Language Detection
+	Types: Binary, Multi Class, Multi Label
+
+————————————————————————————————————————
+
+Classification Algorithm: Data Collection, Preprocessing, Vectorization, Classification
+SVM: Hard and Soft Margin
+Naive Bayes
+Performance Matrix: Accuracy, Precision, Recall, F1 Score,      AUC ROC
+
+Sentiment Analysis Techniques: Lexicon based and ML based approach
+
+Clustering, K-means Clustering
+
+————————————————————————————————————————
+
+Text Similarity: (evaluating how similar 2 text sentences)
+	Cosine and Jaccard Similarity
+
+Topic Modelling: LDA
+
+Semantic Analysis
+	Types: Lexical and Compositional
+	Approach: Dictionary based, ML based
+
+Intent Recognition
+——————————————————————————————————————————————————————————————————

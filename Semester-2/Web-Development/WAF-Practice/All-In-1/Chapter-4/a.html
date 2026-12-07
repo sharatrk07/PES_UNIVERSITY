@@ -1,0 +1,125 @@
+<!-- CONTENT-PROJECTION -->
+
+<div>  {{ message }} </div>
+  
+  <h1>NgIf Example</h1>
+  <button (click)="toggleMessage()">Toggle Message</button>
+  <p *ngIf="isVisible">This message is conditionally visible!</p>
+
+
+
+
+<!-- 1. NgClass -->
+<div *ngFor="let car of cars" [ngClass]="car.color">
+    {{ car.name }}
+</div>
+
+
+
+<h1>NgFor Example</h1>
+<ul>
+  <li *ngFor="let item of items">{{ item }}</li>
+</ul>
+
+
+<h1>NgSwitch Example</h1>
+<select [(ngModel)]="selectedColor">
+  <option value="red">Red</option>
+  <option value="green">Green</option>
+  <option value="blue">Blue</option>
+</select>
+
+<div [ngSwitch]="selectedColor">
+  <p *ngSwitchCase="'red'">You selected Red!</p>
+  <p *ngSwitchCase="'green'">You selected Green!</p>
+  <p *ngSwitchCase="'blue'">You selected Blue!</p>
+  <p *ngSwitchDefault>Select a color!</p>
+</div>
+
+
+<!-- PIPES -->
+
+<h2>Lowercase Pipe</h2>
+<p>{{ text | lowercase }}</p>
+
+<h2>Uppercase Pipe</h2>
+<p>{{ text | uppercase }}</p>
+
+<h2>Date Pipe</h2>
+<p>Default: {{ currentDate | date }}</p>
+<p>Short Date: {{ currentDate | date:'shortDate' }}</p>
+<p>Full Date: {{ currentDate | date:'fullDate' }}</p>
+<p>Custom Date Format: {{ currentDate | date:'MMMM dd, yyyy HH:mm:ss' }}</p>
+
+<h2>Currency Pipe</h2>
+<p>Default (USD): {{ price | currency }}</p>
+<p>Custom (INR): {{ price | currency:'INR' }}</p>
+<p>Custom with Code: {{ price | currency:'INR':'code' }}</p>
+<p>Custom Format: {{ price | currency:'EUR':'symbol':'4.2-2' }}</p>
+
+<h2>JSON Pipe</h2>
+<pre>{{ jsonObject | json }}</pre>
+
+<h2>Percent Pipe</h2>
+<p>Default: {{ percentage | percent }}</p>
+<p>With Fraction: {{ percentage | percent:'2.1-3' }}</p>
+
+<h2>Decimal Pipe</h2>
+<p>Default: {{ decimalValue | number }}</p>
+<p>With Precision: {{ decimalValue | number:'3.2-2' }}</p>
+<p>Custom Format: {{ decimalValue | number:'1.4-4' }}</p>
+
+<h2>Slice Pipe</h2>
+<p>Full List: {{ items }}</p>
+<p>Sliced (0-3): {{ items | slice:0:3 }}</p>
+
+
+<!-- CUSTOM PIPES -->
+
+
+
+
+
+
+<!-- BUILDING OUR LOGIN FORM TEMPLATE DRIVEN FORM -->
+
+<div class="login-container">
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+      <div>
+        <label for="username">Username:</label>
+        <input id="username" formControlName="username">
+      </div>
+      <div>
+        <label for="password">Password:</label>
+        <input type="password" id="password" formControlName="password">
+      </div>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+  
+
+<!-- MODEL DRIVEN FORM -->
+
+<div class="container">
+    <h2>Login Form</h2>
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+      <div>
+        <label for="username">Username:</label>
+        <input id="username" formControlName="username" />
+        <div *ngIf="loginForm.get('username')?.invalid && loginForm.get('username')?.touched">
+          <small class="error">Username is required</small>
+        </div>
+      </div>
+  
+      <div>
+        <label for="password">Password:</label>
+        <input type="password" id="password" formControlName="password" />
+        <div *ngIf="loginForm.get('password')?.invalid && loginForm.get('password')?.touched">
+          <small class="error">Password is required</small>
+        </div>
+      </div>
+  
+      <button type="submit" [disabled]="loginForm.invalid">Login</button>
+    </form>
+  </div>
+  

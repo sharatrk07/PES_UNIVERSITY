@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            background-color: antiquewhite;
+        }
+
+        .layer {
+            border: solid thick;
+            padding: 1em;
+            width: 400px;
+            position: absolute;
+        }
+
+        #layer1 {
+            background-color: #ff9933;
+            top: 200px;
+            left: 400px;
+            z-index: 1;
+        }
+
+        #layer2 {
+            background-color: white;
+            top: 220px;
+            left: 420px;
+            z-index: 2;
+        }
+
+        #layer3 {
+            background-color: rgb(20, 170, 20);
+            top: 240px;
+            left: 440px;
+            z-index: 3;
+        }
+
+        .wordText {
+            transition: all 0.3s;
+        }
+    </style>
+    <script>
+        let origZIndex;
+
+        function mover(id) {
+            const element = document.getElementById(id);
+            origZIndex = element.style.zIndex;
+            element.style.zIndex = "10";
+        }
+
+        function moveBack(id) {
+            document.getElementById(id).style.zIndex = origZIndex;
+        }
+    </script>
+</head>
+
+<body>
+    <center>
+        <p class="regText">
+            The college
+            <span class="wordText" id="state" onmouseover="this.style.color='red'; this.style.fontStyle='italic'; this.style.fontSize='24pt';" 
+                onmouseout="this.style.color='blue'; this.style.fontStyle='normal'; this.style.fontSize='20pt';">
+                PES University
+            </span>
+            Located in Bangalore
+        </p>
+        <div id="layer1" class="layer" onmouseover="mover('layer1')" onmouseout="moveBack('layer1')">PESU RR Campus</div>
+        <div id="layer2" class="layer" onmouseover="mover('layer2')" onmouseout="moveBack('layer2')">PESU RR Campus</div>
+        <div id="layer3" class="layer" onmouseover="mover('layer3')" onmouseout="moveBack('layer3')">PESU RR Campus</div>
+    </center>
+</body>
+</html>

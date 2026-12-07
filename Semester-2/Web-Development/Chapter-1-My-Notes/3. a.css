@@ -1,0 +1,123 @@
+/* General styling */
+body {
+    font-family: Arial, sans-serif;
+}
+
+.square, .circle, .triangle {
+    width: 50px;
+    height: 50px;
+    display: inline-block;
+    margin: 10px;
+}
+
+.square {
+    background-color: red;
+}
+
+.circle {
+    background-color: blue;
+    border-radius: 50%;
+}
+
+.triangle {
+    width: 0;
+    height: 0;
+    border-left: 25px solid transparent;
+    border-right: 25px solid transparent;
+    border-bottom: 50px solid green;
+}
+
+/* ::before and ::after with larger container */
+.before-after {
+    display: inline-block;
+    width: 500px;
+    height: 300px;  /* Larger container height */
+    position: relative;
+    margin-bottom: 20px;
+    padding: 20px; /* Padding to space out text */
+    border: 2px solid black;
+    text-align: center;
+    background-color: lightgray; /* Background to simulate an image */
+    box-sizing: border-box; /* Ensures padding is included in width/height */
+}
+
+/* ::before pseudo-element */
+.before-after::before {
+    content: "Before: ";
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: yellow;
+    padding: 5px;
+}
+
+/* ::after pseudo-element */
+.before-after::after {
+    content: "After.";
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background-color: yellow;
+    padding: 5px;
+}
+
+/* :last-child */
+.nav .nav-link:last-child {
+    background-color: orange;
+    padding: 5px;
+    color: white;
+}
+
+/* nth-child, nth-last-child */
+.nth-child-example .box {
+    width: 50px;
+    height: 50px;
+    background-color: lightgray;
+    margin: 5px;
+    display: inline-block;
+    text-align: center;
+    line-height: 50px;
+}
+
+.nth-child-example .box:nth-child(2n) {
+    background-color: lightblue;
+}
+
+.nth-child-example .box:nth-last-child(1) {
+    background-color: pink;
+}
+
+/* Child combinator */
+.parent > .child {
+    background-color: yellow;
+    padding: 10px;
+}
+
+/* Next sibling */
+.sibling-example .square + .circle {
+    border: 5px solid black;
+}
+
+/* :not selector */
+.not-example div:not(.triangle) {
+    border: 3px solid green;
+}
+
+/* :is(), :where(), :has() */
+.is-where-has .is-example:is(.square) {
+    border: 3px dashed black;
+}
+
+.is-where-has .where-example:where(.circle) {
+    border: 3px solid orange;
+}
+
+.is-where-has .parent:has(.child) {
+    background-color: lightgreen;
+}
+
+/* @font-face */
+@font-face {
+    font-family: 'CustomFont';
+    src: url('customfont.woff') format('woff');
+}

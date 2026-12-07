@@ -1,0 +1,24 @@
+R1 = sc.textFile(example.txt)
+R1 = sc.parallelize(range(1, 101))
+
+Fetches the list if contains ‘a’ in it
+R2 = r1.map(lambda x: ‘a’ in x)
+R2.collect
+
+Fetches the list which contains ‘a’ in its first position
+R3 = r1.map(lambda x: x[0] == ‘a’)
+r3.collect
+
+R4 = r1.flatMap(lambda x: x.split(‘ ’))
+R4.collect()
+
+R5 = r1.sample(false, 0.1, 1)
+R5.collect()
+
+union(): it simply adds the elements from both rdd’s without union.
+
+getNumpart: gives the default partition number,
+If we have to change change as below…,
+R6 = rdd.repartition(100)
+rdd.collect()
+rdd.count()

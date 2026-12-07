@@ -1,0 +1,49 @@
+Case=1
+input=8
+101
+output=65
+
+Case=2
+input=5
+432
+output=117
+
+Case=3
+input=12
+121
+output="Invalid input"
+
+Case=4
+input=10
+100
+output="Invalid input"
+
+# Case=5
+# input=ABC
+# 11
+# output=Invalid input
+
+# Case=6
+# input=5
+# ABC
+# output="Invalid input"
+
+Case=7
+input=-1
+100
+output="Invalid input"
+
+Case=8
+input=2
+-100
+output="Invalid input"
+
+Case=9
+input=3
+444
+output="Invalid input"
+
+Case=10
+input=1
+000
+output="Invalid input"

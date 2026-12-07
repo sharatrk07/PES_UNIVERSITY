@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dialog Example</title>
+</head>
+
+<body>
+    <button id="openDialog">Open Dialog</button>
+
+    <dialog id="myDialog">
+        <p>This is a dialog box.</p>
+        <button id="closeButton">Close</button>
+    </dialog>
+
+    <script>
+        // Open the dialog
+        document.getElementById('openDialog').addEventListener('click', () => {
+            document.getElementById('myDialog').showModal();
+        });
+
+        // Close the dialog
+        document.getElementById('closeButton').addEventListener('click', () => {
+            document.getElementById('myDialog').close();
+        });
+    </script>
+</body>
+
+</html>

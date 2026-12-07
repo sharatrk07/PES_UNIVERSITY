@@ -1,0 +1,21 @@
+CREATE TABLE student (
+    code INT,
+    Name VARCHAR(15),
+    Age INT,
+    Marks INT
+);
+
+INSERT INTO student VALUES (1, 'zio', 14, 95);
+INSERT INTO student VALUES (7, 'mark', 15, 94);
+INSERT INTO student VALUES (3, 'robert', 14, 100);
+
+DECLARE
+    st student%ROWTYPE;
+BEGIN
+    SELECT * INTO st FROM student WHERE name = 'zio';
+
+    DBMS_OUTPUT.PUT_LINE('Student code: ' || st.code);
+    DBMS_OUTPUT.PUT_LINE('Student marks: ' || st.marks);
+    DBMS_OUTPUT.PUT_LINE('Student age: ' || st.age);
+END;
+/

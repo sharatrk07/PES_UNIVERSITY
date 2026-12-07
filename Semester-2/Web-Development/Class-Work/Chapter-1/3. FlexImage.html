@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Flexible Image Example</title>
+    <style>
+        /* Percentage-based width */
+        img {
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+            /* Max-width property */
+        }
+
+        /* Media Query */
+        @media (max-width: 600px) {
+            img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Responsive Image Example</h1>
+    <div style="max-width: 800px;">
+        <img src="https://via.placeholder.com/800x400" alt="Sample Image">
+    </div>
+
+</body>
+
+</html>

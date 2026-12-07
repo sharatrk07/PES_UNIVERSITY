@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Date Example</title>
+</head>
+<body>
+    <script>
+        // Current Date
+        let currentDate = new Date();
+        console.log("Current Date: " + currentDate);
+
+        // Get Date Components
+        console.log("Year: " + currentDate.getFullYear());
+        console.log("Month: " + (currentDate.getMonth() + 1)); // Months are 0-indexed
+        console.log("Date: " + currentDate.getDate());
+        console.log("Day: " + currentDate.getDay()); // 0 is Sunday
+
+        // Set Date Components
+        currentDate.setFullYear(2025);
+        currentDate.setMonth(0); // January
+        currentDate.setDate(1);
+        console.log("Updated Date: " + currentDate);
+
+        // Date Formatting
+        let formattedDate = currentDate.toLocaleDateString();
+        console.log("Formatted Date: " + formattedDate);
+
+        // Time Components
+        console.log("Hours: " + currentDate.getHours());
+        console.log("Minutes: " + currentDate.getMinutes());
+        console.log("Seconds: " + currentDate.getSeconds());
+
+        // Timestamp
+        let timestamp = currentDate.getTime();
+        console.log("Timestamp: " + timestamp);
+
+        // Date Comparison
+        let anotherDate = new Date("2023-01-01");
+        console.log("Is Current Date after Another Date? " + (currentDate > anotherDate));
+    </script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+————————————————————————————————————————————————————
+					CHAPTER ~ 3
+————————————————————————————————————————————————————
+
+DBMS
+Persistence Logic
+Database Types: SQL(Relational), NOSQL(Non-Relational)
+ 
+SQL: 
+	DDL: CREATE, ALTER, DROP, TRUNCATE
+	DML: SELECT, INSERT, UPDATE, DELETE
+	DCL: GRANT, REVOKE
+	TCL: COMMIT, ROLLBACK, SAVEPOINT
+
+
+	Key Features: Structured data, Schema, ACID Properties, Joins
+
+NOSQL: Key Features: Flexible Schema, Scalability, Diverse Data Models
+
+Driver Types: 
+	Type 1: Bridge Driver						                            ODBC
+	Type 2: Native Driver						                            remove ODBC
+	Type 3: Java Net Protocol / Network Protocol Driver               Middleware
+	Type 4: Pure Java / Thin Driver				                            Thin Driver
+	
+Class.forName()
+Driver Manager
+
+JDBC Connection Interface:
+	1. Creating Statements: createStatement(), prepareStatement(), prepareCall()
+
+	2. Transaction Management: void setAutoCommit(), void commit(), void rollback()
+
+	3. Connection State: void close(), boolean isClosed(), boolean isValid()
+
+	4. Metadata Access: getMetaData()
+
+	5. Advanced Features:
+		void setReadOnly(), void setTransactionIsolation(), Savepoint(), SetSavepoint()
+
+————————————————————————
+
+JDBC Statement Interface Types: 
+	Statement: 				execute simple queries without parameters
+	Prepared Statement: 		execute precompiled SQL queries with input parameters
+	Callable Statement: 		execute stored (and precompiled) procedure in the database
+
+JDBC ResultsSet Interface
+	Navigate: next(), previous(), first(), last()
+			  absolute(), relative(), beforeFirst(), afterLast()
+
+	Accessing: It access all the data in column format 
+		getInt(), getString(), getDouble(), getObject()
+
+————————————————————————
+
+Queries: execute(), executeQuery(), executeUpdate()
+Statement, PrepareStatement and Batch Updates
+
+————————————————————————
+
+Brief Introduction to Metadata
+	1. Database Metadata: 		Provides information about the database as a whole
+	2. ResultSet Metadata: 		Provides the information about the data returned by a query
+	3. Parameter Metadata: 		Provides parameters(input, output….,) related information
+
+Stored Procedure / Callable Statements
+Key Features: Precompiled, Reusability, Modularity, Security
+
+Statement VS PreparedStatement VS CallableStatement
+
+————————————————————————
+
+Web Server, Java Sever Page(JSP)
+
+JSP Life Cycle		(CTRL + D)
+	1. Translation Phase: JSP file is translated into a servlet source file by the JSP engine.
+	2. Compilation Phase: converts servlet source file into servlet class file
+	3. Loading and Initialisation Phase(jspInit)
+	4. Request Handling Phase: Request Processing and Response Generation
+	5. Destroy Process(jspDestroy)
+
+JSP Scripting Elements: Declarative, Scriptlet, Expression tags
+
+MongoDB:
+	MongoDB Server (mongod), MongoDB Client (mongo)
+	Database and collections (table)
+	Documents (row), Sharding
+	Mongo DB Compass
+
+Java - MongoDB Connectivity
+	pom.xml(all dependencies)
+
+
+————————————————————————————————————————————————————
+					CHAPTER ~ 4
+————————————————————————————————————————————————————
+
+Java Beans
+	Conventions	(CDSNG)
+		Class Definition
+		Serialisability				*
+		No-argument Constructor 	*
+		Data Encapsulation
+		Getter and Setter Method 	*
+		
+	Characteristics: Simple, Reusable, Encapsulation, Persistence, Security
+	Creating and using JavaBeans
+
+	Life-Cycle-JavaBean: 		(2IC-SARPD)
+		1. Instantiation
+		2. Customisation (Optional): Design time, Runtime
+		3. Setting Property Values
+		4. Connection with Other Beans
+		5. Activation (Optional): restoring bean from Serialisable state
+		6. Introspection
+		7. Running
+		8. Passivation (Optional)
+		9. Destruction
+
+	POJO Class
+
+—————————————————————————————————————
+
+Bean Introspection: Reflection, BeanInfo Class
+Reflection API: Key Features
+
+—————————————————————————————————————
+
+JavaBean: Design Patterns
+	Singleton and Observer Bean
+
+	Factory Pattern 
+	Decorator Pattern (Component, ConcreteComponent , Decorator, ConcreteDecorator)
+	Adapter Pattern (Target Interface, Adaptee, Adapter)
+	Strategy Pattern (It enables selecting an algorithms behaviour at runtime)
+	
+	Simple Properties, Indexed Properties
+	BeanInfo: Bean, Property, Method, EventSet Descriptor
+
+—————————————————————————————————————
+
+Bean: 	Persistence 3 Steps	
+JavaBean API: ComponentsProperties, Events and Persistence
+
+—————————————————————————————————————
+
+Hibernate Framework 
+	Key Features		(LAST-COQA)
+		1.Object-Relational Mapping (ORM)
+		2. Session and SessionFactory
+		3. Transaction Management
+		4. Query Language (HQL)
+		5. Caching: First-Level, Second Level Caching
+		6. Automatic Table Generation
+		7. Lazy and Eager Loading
+		8. Annotations and XML Configuration
+
+	Architecture:           (2J-PH)
+		Java Application: start by connecting java application to database
+		Persistence Object: inserting a row in database
+		Hibernate Framework: Configuration, Session Factory, Session, Transaction, Query, Criteria.          (2CS-TQ)
+		JDBC, JNDI, JTA
+
+—————————————————————————————————————
+
+Hibernate ORM Tool: (instead of queries, use class and objects for querying)
+	Key Concepts: 1. Entities and Tables, 2. Attributes and Columns, 3. Relationships, 4. Queries
+
+Hibernate 
+	Entities and Annotations: @Entity, @Table
+
+	Configuration: hibernate.cfg.xml, persistence.xml, Requirement of POM file, Using JAR Files
+
+	Inheritance Mapping: Single Table, Table Per Class, Joined Table
+——————————————————————————————————————————————————————————————————————

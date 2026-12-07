@@ -1,0 +1,35 @@
+/* CSS FLEXBOX */
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Two equal columns */
+  grid-template-rows: repeat(2, 100px); /* Two rows of 100px each */
+  gap: 10px; /* Space between grid items */
+  height: 100vh; /* Full viewport height */
+}
+
+.grid-item {
+  background-color: #2196f3;
+  color: white;
+  display: flex;
+  align-items: center; /* Center text vertically */
+  justify-content: center; /* Center text horizontally */
+}
+
+/* CSS GRID-BOX */
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Two equal columns */
+  grid-template-rows: repeat(2, 100px); /* Two rows of 100px each */
+  gap: 10px; /* Space between grid items */
+  height: 100vh; /* Full viewport height */
+}
+
+.grid-item {
+  background-color: #2196f3;
+  color: white;
+  display: flex;
+  align-items: center; /* Center text vertically */
+  justify-content: center; /* Center text horizontally */
+}

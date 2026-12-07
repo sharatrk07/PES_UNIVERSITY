@@ -1,0 +1,7 @@
+.style{
+    text-align: center;
+    font-style: oblique;
+    border: 2px dotted darkblue;
+    background: hsl(200, 100%, 50%, 1.0);
+}
+

@@ -1,0 +1,144 @@
+————————————————————————————————————————————————————————
+			CHAPTER ~ 3
+————————————————————————————————————————————————————————
+Introduction
+Working of Computer Vision
+	Steps:							(2-I/O, PDF)
+		1. Image Acquisition
+		2. Preprocessing
+		3. Feature Extraction
+		4. Image Segmentation
+		5. Object Detection
+		6. Object Classification
+		7. Decision making or analysis
+		8. Output or Visualisation
+
+Applications: Self Driving Cars, Face Recognition, Healthcare
+
+———————————————————————————————
+
+Image Processing Techniques: Resizing, Grayscaling, Noise Reduction, Normalisation, Contrast enhancement
+		
+Image Manipulation		(2R-CF)
+	Common Techniques: Cropping (Example), Resizing, Rotation (Example), Flipping
+
+———————————————————————————————
+
+Image Transformation Types:
+		1. Geometric Transformations Types: Translation, Scaling, Shearing				
+		2. Affine Transformations: Matrix, Advantages
+
+———————————————————————————————
+
+Image Filtering		(BSE)
+	1. Blurring/ Smoothing
+		a. Linear Filters: Box or Average Filters and Gaussian Filter blurs
+		b. Non-Linear Filters (Median Filters)
+	
+	2. Sharpening Filters Types:
+			1. Laplacian Filter (uses 2nd Derivative)
+			2. Gradient Based Filters: (uses 1st derivative): Horizontal and Vertical Filters
+
+	3. Edge Detection
+
+———————————————————————————————
+
+Image Segmentation 
+	Approaches: Similarity and Discontinuity Approach (focuses on detecting abrupt changes in colour to identify boundaries between different regions)
+
+	Techniques:
+		Threshold Based Segmentation 
+			1. Global Thresholding		(1 -  white, 0 - black)
+			2. Adaptive Thresholding Types: 
+				Mean Thresholding			(Average of neighbourhood)
+				Gaussian Thresholding		(Weighted average)
+
+		Contours:		(specific object in a segmented image)
+
+		K-Means Clustering Steps: Reshaping the Image (3D to 2D), Clustering (apply cluster), Reconstruction (assign each cluster with new colour)
+
+———————————————————————————————
+
+Object Detection		(Identifying and localising the object in the image)
+Classification			(assigning labels to image)
+Object Detection Vs Classification
+
+Bounding Boxes, Sliding Window Approach
+
+Haar Cascades
+	Types of Features: Edge features, Line features and Four rectangle features
+
+———————————————————————————————
+
+Feature Matching		(DDM)
+
+	1. Feature Detection 					               (detecting Key-points)
+	2. Feature Description: SIFT, SURF, ORB        (numbering for each key points (descriptor))
+
+	3. Feature Matching Techniques: 		(identifying the common key points in more than 2 images)					(2KB)
+			a. Key-point Matching			(select key point from each descriptor and compare them)
+			b. Brute Force Matcher			(compares each descriptor from one image with all other descriptor from another image)
+			c. KNN Matching				(finds the k closest descriptors for each key point based on a distance metric)
+
+———————————————————————————————
+
+Object Classification 
+	Types: Single Class, Multi Class, Multi Label
+
+	CNN Core Components:		(CPFF)
+		a. Convolution Layers
+		b. Pooling Layers: Max and Average Pooling
+		c. Flattening the Feature Maps
+		d. Fully Connected Layers 
+
+———————————————————————————————
+
+Object Tracking Methods:			(PKO)
+		1. Point Based Tracking
+		2. Kernel Based Tracking			(Mean Shift Algorithm)
+		3. Optical Flow-Based Tracking 	(Lucas Kanade Method)
+
+
+————————————————————————————————————————————————————————
+			CHAPTER ~ 4
+————————————————————————————————————————————————————————
+
+Introduction to Deep Learning, Applications: Robot, Language Translation
+
+Image Segmentation Types: Semantic, Instance, Panoptic Segmentation
+
+———————————————————————————————
+
+U-Net Architecture		(BOSED)
+	Encoder, Bottleneck, Decoder, Skip Connection, Output Layer
+	
+———————————————————————————————
+
+Similarity Learning Methods:		(2CNS)
+	Cross Correlation, Squared Differences, Normalised Cross Correlation, Correlation Coefficient
+	Example	(IMP)
+	
+———————————————————————————————
+
+Image Captioning 
+	Steps:				(PPBT)
+		Preprocessing the Image: 		Extract features from the images
+		Preprocessing the text: 		Convert them to sequence of words
+		Build the Model: 					Use RNN to generate the caption
+		Training the Model: 				Train on image and captions
+				
+	Pre-Trained Models:
+		1. BLIP (Bootstrapped Language Image Pre-training)
+		2. OFA (One For All)
+		3. ViT GPT2
+	
+———————————————————————————————
+
+GAN (Generative Adversarial Networks):
+		Generator: 			Generates the fake data but, looks like original 
+		Discriminator: 		Used to detect fake data
+	
+	MinMax Loss: 
+		Generator:			Minimise the loss 
+		Discriminator: 		Maximise the accuracy
+————————————————————————————————————————————————————————

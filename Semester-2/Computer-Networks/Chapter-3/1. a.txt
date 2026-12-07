@@ -1,0 +1,24 @@
+Dual Stack:
+
+Definition: A network configuration where devices run both IPv4 and IPv6 protocols simultaneously, allowing them to communicate using either protocol.
+
+Tunneling:
+
+Definition: A method of encapsulating IPv6 packets within IPv4 packets (or vice versa) to enable communication across networks that only support one of the protocols.
+
+Header Translation:
+
+Definition: The process of modifying packet headers to translate between different network protocols or address formats, such as converting IPv4 addresses to IPv6 addresses and vice versa.
+
+
+NAT:
+
+which acts as the mediator between private and public network
+it converts the private ip address into public knownable address whenever the request is being sent by the private user
+
+it just translates the address and give the reply by using their own private address
+
+
+
+
+

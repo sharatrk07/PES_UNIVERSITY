@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Handling from Button and Textbox Elements</title>
+</head>
+<body>
+    <h1>Event Handling from Button and Textbox Elements</h1>
+
+    <!-- Button Element -->
+    <button onclick="handleButtonClick()">Click Me</button>
+
+    <!-- Textbox and Password Elements -->
+    <h2>Textbox and Password Elements</h2>
+    <input type="text" id="textInput" placeholder="Type something here" onfocus="handleFocus()" onblur="handleBlur()" onkeypress="handleKeyPress(event)">
+    <input type="password" id="passwordInput" placeholder="Enter your password" onfocus="handleFocus()" onblur="handleBlur()" onkeypress="handleKeyPress(event)">
+
+    <script>
+        // Handling Button Click Event
+        function handleButtonClick() {
+            alert("Button was clicked!");
+            console.log("Button Clicked!");
+        }
+
+        // Handling Focus and Blur Events
+        function handleFocus() {
+            console.log("Input focused");
+        }
+
+        function handleBlur() {
+            console.log("Input lost focus");
+        }
+
+        // Handling Key Press Event
+        function handleKeyPress(event) {
+            console.log("Key pressed: " + event.key);
+        }
+    </script>
+</body>
+</html>

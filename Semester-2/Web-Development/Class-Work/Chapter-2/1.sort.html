@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <input type="text" id="values" placeholder="Enter numbers separated by commas">
+    <button onclick="sortValues()">Sort</button>
+    <p id="result"></p>
+    <script>
+        function sortValues() {
+            let values = document.getElementById('values').value.split(',').map(Number);
+            values.sort((a, b) => a - b);
+            document.getElementById('result').innerText = "Sorted Values: " + values.join(', ');
+        }
+    </script>
+</body>
+
+</html>

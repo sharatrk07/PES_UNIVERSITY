@@ -1,0 +1,157 @@
+<!-- 15-16-17-18 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form controls in HTML5</title>
+    <style type="text/css">
+        /* Input styles */
+        input {
+            caret-color: #f90; /* Caret color */
+            color: blueviolet; /* Text color */
+        }
+        input::placeholder {
+            color: rgb(140, 134, 134); /* Placeholder color for input */
+        }
+        textarea::placeholder {
+            color: #f90; /* Placeholder color for textarea */
+        }
+    </style>
+</head>
+<body>
+    <h3>Form Input from client</h3>
+    <fieldset>
+        <legend><h2>The General Form</h2></legend>
+        <form action="" method="get">
+            <table border="1" cellpadding="10" cellspacing="2">
+                <!-- Readonly Text Input -->
+                <tr>
+                    <td><label>Course:</label></td>
+                    <td><input type="text" size="5" maxlength="7" readonly value="MCA"></td>
+                </tr>
+                <!-- Text Input -->
+                <tr>
+                    <td><label>Name:</label></td>
+                    <td><input type="text" size="50"></td>
+                </tr>
+                <!-- Password Input -->
+                <tr>
+                    <td><label>Password:</label></td>
+                    <td><input type="password" name="password" placeholder="password" autofocus></td>
+                </tr>
+                <!-- Checkbox Inputs -->
+                <tr>
+                    <td>Hobbies</td>
+                    <td>
+                        <input type="checkbox" name="Hobbies" value="Music Listening">Music listening
+                        <input type="checkbox" name="Hobbies" value="Singing">Singing
+                        <input type="checkbox" name="Hobbies" value="Dancing">Dancing
+                        <input type="checkbox" name="Hobbies" value="Indoor Gaming">Indoor Gaming
+                        <input type="checkbox" name="Hobbies" value="Outdoor Gaming">Outdoor Gaming
+                    </td>
+                </tr>
+                <!-- Radio Buttons -->
+                <tr>
+                    <td><label>Gender</label></td>
+                    <td>
+                        <input type="radio" name="gender" value="Male" checked="checked">Male
+                        <input type="radio" name="gender" value="Female">Female
+                        <input type="radio" name="gender" value="Trans">Trans
+                    </td>
+                </tr>
+                <!-- Number Input -->
+                <tr>
+                    <td>Age:</td>
+                    <td><input type="number" min="18" max="30" step="5"></td> <!-- step will skip 5 years -->
+                </tr>
+                <!-- Multiple Select -->
+                <tr>
+                    <td>Job Role:</td>
+                    <td>
+                        <select name="" size="2" multiple>
+                            <option value="de">Software Developer</option>
+                            <option value="te">Tester</option>
+                            <option value="ad">Network Administrator</option>
+                            <option value="da">Data Analyst</option>
+                            <option value="wd">Web Developer</option>
+                        </select>
+                    </td>
+                </tr>
+                <!-- URL Input -->
+                <tr>
+                    <td><label>My Website</label></td>
+                    <td><input type="url" placeholder="https://www.Website.com" name="url"></td>
+                </tr>
+                <!-- Textarea -->
+                <tr>
+                    <td>Tell about yourself</td>
+                    <td><textarea name="tay" placeholder="(Write about yourself)"></textarea></td>
+                </tr>
+                <!-- Date Input -->
+                <tr>
+                    <td>Date:</td>
+                    <td><input type="date"></td>
+                </tr>
+                <!-- Time Input -->
+                <tr>
+                    <td>Time:</td>
+                    <td><input type="time"></td>
+                </tr>
+                <!-- Telephone Input -->
+                <tr>
+                    <td>Telephone:</td>
+                    <td><input type="tel"></td>
+                </tr>
+                <!-- Email Input -->
+                <tr>
+                    <td><label>Email:</label></td>
+                    <td><input type="email" size="50" placeholder="abc@gmail.com"></td>
+                </tr>
+                <!-- Search Input with Datalist -->
+                <tr>
+                    <td><label>Search a job</label></td>
+                    <td>
+                        <input type="search" placeholder="search a job" id="search" autocomplete="off" list="roles">
+                        <datalist id="roles">
+                            <option value="de">Developer</option>
+                            <option value="te">Tester</option>
+                            <option value="an">Analyst</option>
+                            <option value="Ne">Network engineer</option>
+                        </datalist>
+                    </td>
+                </tr>
+                <!-- Color Input -->
+                <tr>
+                    <td>Choose color</td>
+                    <td><input type="color" value="#ff0000"></td>
+                </tr>
+                <!-- Country Code Input with Pattern -->
+                <tr>
+                    <td>Country code:</td>
+                    <td><input type="text" name="country_code" pattern="[A-Za-z]{3}" placeholder="Three letter code" oninvalid="this.setCustomValidity('invalid')"></td>
+                </tr>
+                <!-- Week Input -->
+                <tr>
+                    <td>Week</td>
+                    <td><input type="week"></td>
+                </tr>
+                <!-- DateTime Local Input -->
+                <tr>
+                    <td>Date-Time:</td>
+                    <td><input type="datetime-local"></td>
+                </tr>
+                <!-- Submit and Reset Buttons -->
+                <tr>
+                    <td></td>
+                    <td>
+                        <input type="submit" value="Submit"/>
+                        <input type="reset" value="Reset" />
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </fieldset>
+</body>
+</html>

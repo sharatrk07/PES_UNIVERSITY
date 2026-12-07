@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Shadow Example</title>
+    <style>
+        /* Basic Syntax for Applying a Box Shadow */
+        .box {
+            width: 200px;
+            height: 200px;
+            background-color: #3498db;
+            box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5); /* offset-x, offset-y, blur-radius, color */
+            margin: 20px;
+        }
+
+        /* Using the inset Keyword with Box Shadow */
+        .inset-box {
+            width: 200px;
+            height: 200px;
+            background-color: #e74c3c;
+            box-shadow: inset 5px 5px 10px rgba(0, 0, 0, 0.5); /* inset keyword included */
+            margin: 20px;
+        }
+
+        /* Demonstrating Blur Radius and Spread Radius */
+        .spread-box {
+            width: 200px;
+            height: 200px;
+            background-color: #f1c40f;
+            box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.5); /* offset-x, offset-y, blur-radius, spread-radius */
+            margin: 20px;
+        }
+
+        /* Custom Shape Example */
+        .custom-shape {
+            width: 200px;
+            height: 200px;
+            background-color: #9b59b6;
+            border-radius: 50%; /* Creates a circular shape */
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5); /* Custom shadow effect */
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Box Shadow Examples</h1>
+    <div class="box">Basic Box Shadow</div>
+    <div class="inset-box">Inset Box Shadow</div>
+    <div class="spread-box">Spread Radius Box Shadow</div>
+    <div class="custom-shape">Custom Shape with Shadow</div>
+    <p>Can you use box-shadow to create custom shapes or effects? Yes.</p>
+</body>
+</html>

@@ -1,0 +1,23 @@
+Rdd = sc.parallelize([(1,2), (3,4)])
+rdd.reduceByKey(lambda x,y: x+y)
+
+
+rdd.groupByKey().mapValues(list).collect()
+
+rdd.mapValues(lambda x: x * 2).collect()
+
+rdd.flatMapValues(lambda x: range(x)).collect()
+
+rdd.keys().collect()
+
+rdd.values().collect()
+
+Rdd1 = sc.parallelize([(“a”, 1), (“b”, 2)])
+Rdd2 = sc.parallelize([(“a”, 3), (“”b), 4])
+
+Rdd1.join(rdd2).collect()
+
+
+Rdd1.cogroup(rdd2).mapValues(lambda x: (list(x[0]), list(x[1])))
+
+Rdd1.subtractByKey(rdd2).collect()

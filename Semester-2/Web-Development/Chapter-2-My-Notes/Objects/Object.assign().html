@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style type="text/css">
+  h2{
+    color:rgb(6, 64,43);
+    margin-left:25px;
+    padding-block: 10px;
+    border: 2px dashed #bc12ff;
+    background: linear-gradient(to bottom right, #00f8f8, #80ff80);
+    text-align: center;
+    }
+</style>
+</head>
+<body>
+<h1>JavaScript Object.assign() Method</h1>
+
+<h2 id="demo"></h2>
+
+<script>
+// Create Target Object
+const person1 = {
+  firstName: "Abraham",
+  lastName: "Lincoln",
+  age: 56,
+  eyeColor: "Grey"
+};
+
+// Create Source Object
+const person2 = {firstName: "John",lastName: "Smith"};
+
+// Assign Source to Target
+Object.assign(person1, person2);
+
+// Display Target
+let text = Object.entries(person1);
+document.getElementById("demo").innerHTML = text;
+</script>
+
+</body>
+</html>

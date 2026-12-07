@@ -1,0 +1,16 @@
+<div class="grid-container">
+    <div class="grid-item">Dashboard</div>
+    <div class="grid-item">Reports</div>
+    <div class="grid-item">
+        <ag-grid-angular 
+            class="ag-theme-quartz" 
+            style="height:300px; width:100%;" 
+            [rowData]="rowData" 
+            [columnDefs]="colDefs">
+        </ag-grid-angular>
+    </div>
+    <div class="grid-item">Analytics</div>
+    <div class="grid-item">Settings</div>
+    <div class="grid-item">Help</div>
+</div>
+<router-outlet></router-outlet>

@@ -1,0 +1,576 @@
+Last login: Mon Jul 29 10:55:17 on console 
+(base) ➜  ~ hdfs dfs -ls / 
+2024-07-29 15:36:16,357 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+Found 18 items 
+----------   1 root admin          0 2024-05-07 12:31 /.file 
+drwxr-xr-x   - root wheel         64 2024-05-07 12:31 /.vol 
+drwxrwxr-x   - root admin        672 2024-07-29 11:58 /Applications 
+drwxr-xr-x   - root wheel       2208 2024-07-17 00:06 /Library 
+drwxr-xr-x   - root wheel        320 2024-05-07 12:31 /System 
+drwxr-xr-x   - root admin        160 2024-06-14 00:28 /Users 
+drwxr-xr-x   - root wheel         96 2024-07-29 10:55 /Volumes 
+drwxr-xr-x   - root wheel       1248 2024-05-07 12:31 /bin 
+drwxrwxr-t   - root admin         64 2023-12-05 13:07 /cores 
+dr-xr-xr-x   - root wheel       4606 2024-07-29 10:55 /dev 
+drwxr-xr-x   - root wheel       2592 2024-07-29 01:17 /etc 
+dr-xr-xr-x   - root wheel          1 2024-07-29 10:55 /home 
+drwxr-xr-x   - root wheel        160 2024-07-15 22:45 /opt 
+drwxr-xr-x   - root wheel        192 2024-07-29 10:55 /private 
+drwxr-xr-x   - root wheel       2048 2024-05-07 12:31 /sbin 
+drwxrwxrwt   - root wheel        160 2024-07-29 15:30 /tmp 
+drwxr-xr-x   - root wheel        352 2024-05-07 12:31 /usr 
+drwxr-xr-x   - root wheel       1088 2024-06-14 00:28 /var 
+(base) ➜  ~ hdfs -mkdir /new/dir 
+ERROR: -mkdir is not COMMAND nor fully qualified CLASSNAME. 
+Usage: hdfs [OPTIONS] SUBCOMMAND [SUBCOMMAND OPTIONS] 
+ 
+  OPTIONS is none or any of: 
+ 
+--buildpaths                       attempt to add class files from build tree 
+--config dir                       Hadoop config directory 
+--daemon (start|status|stop)       operate on a daemon 
+--debug                            turn on shell script debug mode 
+--help                             usage information 
+--hostnames list[,of,host,names]   hosts to use in worker mode 
+--hosts filename                   list of hosts to use in worker mode 
+--loglevel level                   set the log4j level for this command 
+--workers                          turn on worker mode 
+ 
+  SUBCOMMAND is one of: 
+ 
+ 
+    Admin Commands: 
+ 
+cacheadmin           configure the HDFS cache 
+crypto               configure HDFS encryption zones 
+debug                run a Debug Admin to execute HDFS debug commands 
+dfsadmin             run a DFS admin client 
+dfsrouteradmin       manage Router-based federation 
+ec                   run a HDFS ErasureCoding CLI 
+fsImageValidation    run FsImageValidation to check an fsimage 
+fsck                 run a DFS filesystem checking utility 
+haadmin              run a DFS HA admin client 
+jmxget               get JMX exported values from NameNode or DataNode. 
+oev                  apply the offline edits viewer to an edits file 
+oiv                  apply the offline fsimage viewer to an fsimage 
+oiv_legacy           apply the offline fsimage viewer to a legacy fsimage 
+storagepolicies      list/get/set/satisfyStoragePolicy block storage policies 
+ 
+    Client Commands: 
+ 
+classpath            prints the class path needed to get the hadoop jar and the required libraries 
+dfs                  run a filesystem command on the file system 
+envvars              display computed Hadoop environment variables 
+fetchdt              fetch a delegation token from the NameNode 
+getconf              get config values from configuration 
+groups               get the groups which users belong to 
+lsSnapshot           list all snapshots for a snapshottable directory 
+lsSnapshottableDir   list all snapshottable dirs owned by the current user 
+snapshotDiff         diff two snapshots of a directory or diff the current directory contents with a snapshot 
+version              print the version 
+ 
+    Daemon Commands: 
+ 
+balancer             run a cluster balancing utility 
+datanode             run a DFS datanode 
+dfsrouter            run the DFS router 
+diskbalancer         Distributes data evenly among disks on a given node 
+httpfs               run HttpFS server, the HDFS HTTP Gateway 
+journalnode          run the DFS journalnode 
+mover                run a utility to move block replicas across storage types 
+namenode             run the DFS namenode 
+nfs3                 run an NFS version 3 gateway 
+portmap              run a portmap service 
+secondarynamenode    run the DFS secondary namenode 
+sps                  run external storagepolicysatisfier 
+zkfc                 run the ZK Failover Controller daemon 
+ 
+SUBCOMMAND may print help when invoked w/o parameters or with -h. 
+(base) ➜  ~ hdfs dfs -touchz /a.txt 
+2024-07-29 15:37:27,819 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+touchz: /a.txt (Read-only file system) 
+(base) ➜  ~ hdfs dfs -rmdir 
+2024-07-29 15:37:54,675 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+-rmdir: Not enough arguments: expected 1 but got 0 
+Usage: hadoop fs [generic options] 
+	[-appendToFile [-n] <localsrc> ... <dst>] 
+	[-cat [-ignoreCrc] <src> ...] 
+	[-checksum [-v] <src> ...] 
+	[-chgrp [-R] GROUP PATH...] 
+	[-chmod [-R] <MODE[,MODE]... | OCTALMODE> PATH...] 
+	[-chown [-R] [OWNER][:[GROUP]] PATH...] 
+	[-concat <target path> <src path> <src path> ...] 
+	[-copyFromLocal [-f] [-p] [-l] [-d] [-t <thread count>] [-q <thread pool queue size>] <localsrc> ... <dst>] 
+	[-copyToLocal [-f] [-p] [-crc] [-ignoreCrc] [-t <thread count>] [-q <thread pool queue size>] <src> ... <localdst>] 
+	[-count [-q] [-h] [-v] [-t [<storage type>]] [-u] [-x] [-e] [-s] <path> ...] 
+	[-cp [-f] [-p | -p[topax]] [-d] [-t <thread count>] [-q <thread pool queue size>] <src> ... <dst>] 
+	[-createSnapshot <snapshotDir> [<snapshotName>]] 
+	[-deleteSnapshot <snapshotDir> <snapshotName>] 
+	[-df [-h] [<path> ...]] 
+	[-du [-s] [-h] [-v] [-x] <path> ...] 
+	[-expunge [-immediate] [-fs <path>]] 
+	[-find <path> ... <expression> ...] 
+	[-get [-f] [-p] [-crc] [-ignoreCrc] [-t <thread count>] [-q <thread pool queue size>] <src> ... <localdst>] 
+	[-getfacl [-R] <path>] 
+	[-getfattr [-R] {-n name | -d} [-e en] <path>] 
+	[-getmerge [-nl] [-skip-empty-file] <src> <localdst>] 
+	[-head <file>] 
+	[-help [cmd ...]] 
+	[-ls [-C] [-d] [-h] [-q] [-R] [-t] [-S] [-r] [-u] [-e] [<path> ...]] 
+	[-mkdir [-p] <path> ...] 
+	[-moveFromLocal [-f] [-p] [-l] [-d] <localsrc> ... <dst>] 
+	[-moveToLocal <src> <localdst>] 
+	[-mv <src> ... <dst>] 
+	[-put [-f] [-p] [-l] [-d] [-t <thread count>] [-q <thread pool queue size>] <localsrc> ... <dst>] 
+	[-renameSnapshot <snapshotDir> <oldName> <newName>] 
+	[-rm [-f] [-r|-R] [-skipTrash] [-safely] <src> ...] 
+	[-rmdir [--ignore-fail-on-non-empty] <dir> ...] 
+	[-setfacl [-R] [{-b|-k} {-m|-x <acl_spec>} <path>]|[--set <acl_spec> <path>]] 
+	[-setfattr {-n name [-v value] | -x name} <path>] 
+	[-setrep [-R] [-w] <rep> <path> ...] 
+	[-stat [format] <path> ...] 
+	[-tail [-f] [-s <sleep interval>] <file>] 
+	[-test -[defswrz] <path>] 
+	[-text [-ignoreCrc] <src> ...] 
+	[-touch [-a] [-m] [-t TIMESTAMP (yyyyMMdd:HHmmss) ] [-c] <path> ...] 
+	[-touchz <path> ...] 
+	[-truncate [-w] <length> <path> ...] 
+	[-usage [cmd ...]] 
+ 
+Generic options supported are: 
+-conf <configuration file>        specify an application configuration file 
+-D <property=value>               define a value for a given property 
+-fs <file:///|hdfs://namenode:port> specify default filesystem URL to use, overrides 'fs.defaultFS' property from configurations. 
+-jt <local|resourcemanager:port>  specify a ResourceManager 
+-files <file1,...>                specify a comma-separated list of files to be copied to the map reduce cluster 
+-libjars <jar1,...>               specify a comma-separated list of jar files to be included in the classpath 
+-archives <archive1,...>          specify a comma-separated list of archives to be unarchived on the compute machines 
+ 
+The general command line syntax is: 
+command [genericOptions] [commandOptions] 
+ 
+Usage: hadoop fs [generic options] -rmdir [--ignore-fail-on-non-empty] <dir> ... 
+(base) ➜  ~ hdfs dfs -rm -r 
+2024-07-29 15:38:06,617 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+-rm: Not enough arguments: expected 1 but got 0 
+Usage: hadoop fs [generic options] 
+	[-appendToFile [-n] <localsrc> ... <dst>] 
+	[-cat [-ignoreCrc] <src> ...] 
+	[-checksum [-v] <src> ...] 
+	[-chgrp [-R] GROUP PATH...] 
+	[-chmod [-R] <MODE[,MODE]... | OCTALMODE> PATH...] 
+	[-chown [-R] [OWNER][:[GROUP]] PATH...] 
+	[-concat <target path> <src path> <src path> ...] 
+	[-copyFromLocal [-f] [-p] [-l] [-d] [-t <thread count>] [-q <thread pool queue size>] <localsrc> ... <dst>] 
+	[-copyToLocal [-f] [-p] [-crc] [-ignoreCrc] [-t <thread count>] [-q <thread pool queue size>] <src> ... <localdst>] 
+	[-count [-q] [-h] [-v] [-t [<storage type>]] [-u] [-x] [-e] [-s] <path> ...] 
+	[-cp [-f] [-p | -p[topax]] [-d] [-t <thread count>] [-q <thread pool queue size>] <src> ... <dst>] 
+	[-createSnapshot <snapshotDir> [<snapshotName>]] 
+	[-deleteSnapshot <snapshotDir> <snapshotName>] 
+	[-df [-h] [<path> ...]] 
+	[-du [-s] [-h] [-v] [-x] <path> ...] 
+	[-expunge [-immediate] [-fs <path>]] 
+	[-find <path> ... <expression> ...] 
+	[-get [-f] [-p] [-crc] [-ignoreCrc] [-t <thread count>] [-q <thread pool queue size>] <src> ... <localdst>] 
+	[-getfacl [-R] <path>] 
+	[-getfattr [-R] {-n name | -d} [-e en] <path>] 
+	[-getmerge [-nl] [-skip-empty-file] <src> <localdst>] 
+	[-head <file>] 
+	[-help [cmd ...]] 
+	[-ls [-C] [-d] [-h] [-q] [-R] [-t] [-S] [-r] [-u] [-e] [<path> ...]] 
+	[-mkdir [-p] <path> ...] 
+	[-moveFromLocal [-f] [-p] [-l] [-d] <localsrc> ... <dst>] 
+	[-moveToLocal <src> <localdst>] 
+	[-mv <src> ... <dst>] 
+	[-put [-f] [-p] [-l] [-d] [-t <thread count>] [-q <thread pool queue size>] <localsrc> ... <dst>] 
+	[-renameSnapshot <snapshotDir> <oldName> <newName>] 
+	[-rm [-f] [-r|-R] [-skipTrash] [-safely] <src> ...] 
+	[-rmdir [--ignore-fail-on-non-empty] <dir> ...] 
+	[-setfacl [-R] [{-b|-k} {-m|-x <acl_spec>} <path>]|[--set <acl_spec> <path>]] 
+	[-setfattr {-n name [-v value] | -x name} <path>] 
+	[-setrep [-R] [-w] <rep> <path> ...] 
+	[-stat [format] <path> ...] 
+	[-tail [-f] [-s <sleep interval>] <file>] 
+	[-test -[defswrz] <path>] 
+	[-text [-ignoreCrc] <src> ...] 
+	[-touch [-a] [-m] [-t TIMESTAMP (yyyyMMdd:HHmmss) ] [-c] <path> ...] 
+	[-touchz <path> ...] 
+	[-truncate [-w] <length> <path> ...] 
+	[-usage [cmd ...]] 
+ 
+Generic options supported are: 
+-conf <configuration file>        specify an application configuration file 
+-D <property=value>               define a value for a given property 
+-fs <file:///|hdfs://namenode:port> specify default filesystem URL to use, overrides 'fs.defaultFS' property from configurations. 
+-jt <local|resourcemanager:port>  specify a ResourceManager 
+-files <file1,...>                specify a comma-separated list of files to be copied to the map reduce cluster 
+-libjars <jar1,...>               specify a comma-separated list of jar files to be included in the classpath 
+-archives <archive1,...>          specify a comma-separated list of archives to be unarchived on the compute machines 
+ 
+The general command line syntax is: 
+command [genericOptions] [commandOptions] 
+ 
+Usage: hadoop fs [generic options] -rm [-f] [-r|-R] [-skipTrash] [-safely] <src> ... 
+(base) ➜  ~ hdfs dfs -mv /src/file /dir 
+2024-07-29 15:38:33,094 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+mv: `/src/file': No such file or directory 
+(base) ➜  ~ hdfs dfs -cp                
+2024-07-29 15:38:45,476 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+-cp: Not enough arguments: expected 2 but got 0 
+Usage: hadoop fs [generic options] 
+	[-appendToFile [-n] <localsrc> ... <dst>] 
+	[-cat [-ignoreCrc] <src> ...] 
+	[-checksum [-v] <src> ...] 
+	[-chgrp [-R] GROUP PATH...] 
+	[-chmod [-R] <MODE[,MODE]... | OCTALMODE> PATH...] 
+	[-chown [-R] [OWNER][:[GROUP]] PATH...] 
+	[-concat <target path> <src path> <src path> ...] 
+	[-copyFromLocal [-f] [-p] [-l] [-d] [-t <thread count>] [-q <thread pool queue size>] <localsrc> ... <dst>] 
+	[-copyToLocal [-f] [-p] [-crc] [-ignoreCrc] [-t <thread count>] [-q <thread pool queue size>] <src> ... <localdst>] 
+	[-count [-q] [-h] [-v] [-t [<storage type>]] [-u] [-x] [-e] [-s] <path> ...] 
+	[-cp [-f] [-p | -p[topax]] [-d] [-t <thread count>] [-q <thread pool queue size>] <src> ... <dst>] 
+	[-createSnapshot <snapshotDir> [<snapshotName>]] 
+	[-deleteSnapshot <snapshotDir> <snapshotName>] 
+	[-df [-h] [<path> ...]] 
+	[-du [-s] [-h] [-v] [-x] <path> ...] 
+	[-expunge [-immediate] [-fs <path>]] 
+	[-find <path> ... <expression> ...] 
+	[-get [-f] [-p] [-crc] [-ignoreCrc] [-t <thread count>] [-q <thread pool queue size>] <src> ... <localdst>] 
+	[-getfacl [-R] <path>] 
+	[-getfattr [-R] {-n name | -d} [-e en] <path>] 
+	[-getmerge [-nl] [-skip-empty-file] <src> <localdst>] 
+	[-head <file>] 
+	[-help [cmd ...]] 
+	[-ls [-C] [-d] [-h] [-q] [-R] [-t] [-S] [-r] [-u] [-e] [<path> ...]] 
+	[-mkdir [-p] <path> ...] 
+	[-moveFromLocal [-f] [-p] [-l] [-d] <localsrc> ... <dst>] 
+	[-moveToLocal <src> <localdst>] 
+	[-mv <src> ... <dst>] 
+	[-put [-f] [-p] [-l] [-d] [-t <thread count>] [-q <thread pool queue size>] <localsrc> ... <dst>] 
+	[-renameSnapshot <snapshotDir> <oldName> <newName>] 
+	[-rm [-f] [-r|-R] [-skipTrash] [-safely] <src> ...] 
+	[-rmdir [--ignore-fail-on-non-empty] <dir> ...] 
+	[-setfacl [-R] [{-b|-k} {-m|-x <acl_spec>} <path>]|[--set <acl_spec> <path>]] 
+	[-setfattr {-n name [-v value] | -x name} <path>] 
+	[-setrep [-R] [-w] <rep> <path> ...] 
+	[-stat [format] <path> ...] 
+	[-tail [-f] [-s <sleep interval>] <file>] 
+	[-test -[defswrz] <path>] 
+	[-text [-ignoreCrc] <src> ...] 
+	[-touch [-a] [-m] [-t TIMESTAMP (yyyyMMdd:HHmmss) ] [-c] <path> ...] 
+	[-touchz <path> ...] 
+	[-truncate [-w] <length> <path> ...] 
+	[-usage [cmd ...]] 
+ 
+Generic options supported are: 
+-conf <configuration file>        specify an application configuration file 
+-D <property=value>               define a value for a given property 
+-fs <file:///|hdfs://namenode:port> specify default filesystem URL to use, overrides 'fs.defaultFS' property from configurations. 
+-jt <local|resourcemanager:port>  specify a ResourceManager 
+-files <file1,...>                specify a comma-separated list of files to be copied to the map reduce cluster 
+-libjars <jar1,...>               specify a comma-separated list of jar files to be included in the classpath 
+-archives <archive1,...>          specify a comma-separated list of archives to be unarchived on the compute machines 
+ 
+The general command line syntax is: 
+command [genericOptions] [commandOptions] 
+ 
+Usage: hadoop fs [generic options] -cp [-f] [-p | -p[topax]] [-d] [-t <thread count>] [-q <thread pool queue size>] <src> ... <dst> 
+(base) ➜  ~ touch ~/test.txt 
+(base) ➜  ~ hdfs dfs -ls / 
+2024-07-29 15:42:42,740 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+Found 18 items 
+----------   1 root admin          0 2024-05-07 12:31 /.file 
+drwxr-xr-x   - root wheel         64 2024-05-07 12:31 /.vol 
+drwxrwxr-x   - root admin        672 2024-07-29 11:58 /Applications 
+drwxr-xr-x   - root wheel       2208 2024-07-17 00:06 /Library 
+drwxr-xr-x   - root wheel        320 2024-05-07 12:31 /System 
+drwxr-xr-x   - root admin        160 2024-06-14 00:28 /Users 
+drwxr-xr-x   - root wheel         96 2024-07-29 10:55 /Volumes 
+drwxr-xr-x   - root wheel       1248 2024-05-07 12:31 /bin 
+drwxrwxr-t   - root admin         64 2023-12-05 13:07 /cores 
+dr-xr-xr-x   - root wheel       4606 2024-07-29 10:55 /dev 
+drwxr-xr-x   - root wheel       2592 2024-07-29 01:17 /etc 
+dr-xr-xr-x   - root wheel          1 2024-07-29 10:55 /home 
+drwxr-xr-x   - root wheel        160 2024-07-15 22:45 /opt 
+drwxr-xr-x   - root wheel        192 2024-07-29 10:55 /private 
+drwxr-xr-x   - root wheel       2048 2024-05-07 12:31 /sbin 
+drwxrwxrwt   - root wheel        160 2024-07-29 15:30 /tmp 
+drwxr-xr-x   - root wheel        352 2024-05-07 12:31 /usr 
+drwxr-xr-x   - root wheel       1088 2024-06-14 00:28 /var 
+(base) ➜  ~ hdfs dfs -copyFromLocal ~/test.txt /t1.txt 
+2024-07-29 15:44:39,330 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+copyFromLocal: /t1.txt._COPYING_ (Read-only file system) 
+(base) ➜  ~ hdfs dfs -ls /                             
+2024-07-29 15:44:58,557 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+Found 18 items 
+----------   1 root admin          0 2024-05-07 12:31 /.file 
+drwxr-xr-x   - root wheel         64 2024-05-07 12:31 /.vol 
+drwxrwxr-x   - root admin        672 2024-07-29 11:58 /Applications 
+drwxr-xr-x   - root wheel       2208 2024-07-17 00:06 /Library 
+drwxr-xr-x   - root wheel        320 2024-05-07 12:31 /System 
+drwxr-xr-x   - root admin        160 2024-06-14 00:28 /Users 
+drwxr-xr-x   - root wheel         96 2024-07-29 10:55 /Volumes 
+drwxr-xr-x   - root wheel       1248 2024-05-07 12:31 /bin 
+drwxrwxr-t   - root admin         64 2023-12-05 13:07 /cores 
+dr-xr-xr-x   - root wheel       4606 2024-07-29 10:55 /dev 
+drwxr-xr-x   - root wheel       2592 2024-07-29 01:17 /etc 
+dr-xr-xr-x   - root wheel          1 2024-07-29 10:55 /home 
+drwxr-xr-x   - root wheel        160 2024-07-15 22:45 /opt 
+drwxr-xr-x   - root wheel        192 2024-07-29 10:55 /private 
+drwxr-xr-x   - root wheel       2048 2024-05-07 12:31 /sbin 
+drwxrwxrwt   - root wheel        160 2024-07-29 15:30 /tmp 
+drwxr-xr-x   - root wheel        352 2024-05-07 12:31 /usr 
+drwxr-xr-x   - root wheel       1088 2024-06-14 00:28 /var 
+(base) ➜  ~ hdfs dfs -touchz /a.txt 
+2024-07-29 15:50:13,191 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+touchz: /a.txt (Read-only file system) 
+(base) ➜  ~ hdfs dfs -ls /          
+2024-07-29 15:50:17,003 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+Found 18 items 
+----------   1 root admin          0 2024-05-07 12:31 /.file 
+drwxr-xr-x   - root wheel         64 2024-05-07 12:31 /.vol 
+drwxrwxr-x   - root admin        672 2024-07-29 11:58 /Applications 
+drwxr-xr-x   - root wheel       2208 2024-07-17 00:06 /Library 
+drwxr-xr-x   - root wheel        320 2024-05-07 12:31 /System 
+drwxr-xr-x   - root admin        160 2024-06-14 00:28 /Users 
+drwxr-xr-x   - root wheel         96 2024-07-29 10:55 /Volumes 
+drwxr-xr-x   - root wheel       1248 2024-05-07 12:31 /bin 
+drwxrwxr-t   - root admin         64 2023-12-05 13:07 /cores 
+dr-xr-xr-x   - root wheel       4606 2024-07-29 10:55 /dev 
+drwxr-xr-x   - root wheel       2592 2024-07-29 01:17 /etc 
+dr-xr-xr-x   - root wheel          1 2024-07-29 10:55 /home 
+drwxr-xr-x   - root wheel        160 2024-07-15 22:45 /opt 
+drwxr-xr-x   - root wheel        192 2024-07-29 10:55 /private 
+drwxr-xr-x   - root wheel       2048 2024-05-07 12:31 /sbin 
+drwxrwxrwt   - root wheel        160 2024-07-29 15:30 /tmp 
+drwxr-xr-x   - root wheel        352 2024-05-07 12:31 /usr 
+drwxr-xr-x   - root wheel       1088 2024-06-14 00:28 /var 
+(base) ➜  ~ hdfs dfs -copyToLocal /a.txt ~  
+2024-07-29 15:52:50,200 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+copyToLocal: `/a.txt': No such file or directory 
+(base) ➜  ~ hdfs dfs -du / 
+2024-07-29 15:56:03,819 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+du: /usr/sbin/authserver: Permission denied 
+du: /etc/cups/certs: Permission denied 
+du: /var/networkd/Library: Permission denied 
+du: /Library/Application Support/Apple/ParentalControls/Users: Permission denied 
+du: /System/Library/DirectoryServices/DefaultLocalDB/Default: Permission denied 
+du: /private/etc/cups/certs: Permission denied 
+du: Invalid directory or I/O error occurred for dir: /Users/sharatrk/Pictures/Photos Library.photoslibrary 
+du: /Volumes/Macintosh HD/usr/sbin/authserver: Permission denied 
+0            0            /home 
+11893504     11893504     /bin 
+15417198     15417198     /sbin 
+0            0            /.file 
+0            0            /.vol 
+10592151880  10592151880  /Applications 
+65122952670  65122952670  /opt 
+290664794    290664794    /dev 
+0            0            /tmp 
+0            0            /cores 
+(base) ➜  ~ hdfs dfs -cat /a.txt 
+2024-07-29 15:58:11,752 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+cat: `/a.txt': No such file or directory 
+(base) ➜  ~ hdfs dfs -df /                 
+2024-07-29 16:01:40,853 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable 
+Filesystem          Size         Used     Available  Use% 
+file:///    245107195904  90823348224  154283847680   37% 
+(base) ➜  ~ hdfs -setrep     
+ERROR: -setrep is not COMMAND nor fully qualified CLASSNAME. 
+Usage: hdfs [OPTIONS] SUBCOMMAND [SUBCOMMAND OPTIONS] 
+ 
+  OPTIONS is none or any of: 
+ 
+--buildpaths                       attempt to add class files from build tree 
+--config dir                       Hadoop config directory 
+--daemon (start|status|stop)       operate on a daemon 
+--debug                            turn on shell script debug mode 
+--help                             usage information 
+--hostnames list[,of,host,names]   hosts to use in worker mode 
+--hosts filename                   list of hosts to use in worker mode 
+--loglevel level                   set the log4j level for this command 
+--workers                          turn on worker mode 
+ 
+  SUBCOMMAND is one of: 
+ 
+ 
+    Admin Commands: 
+ 
+cacheadmin           configure the HDFS cache 
+crypto               configure HDFS encryption zones 
+debug                run a Debug Admin to execute HDFS debug commands 
+dfsadmin             run a DFS admin client 
+dfsrouteradmin       manage Router-based federation 
+ec                   run a HDFS ErasureCoding CLI 
+fsImageValidation    run FsImageValidation to check an fsimage 
+fsck                 run a DFS filesystem checking utility 
+haadmin              run a DFS HA admin client 
+jmxget               get JMX exported values from NameNode or DataNode. 
+oev                  apply the offline edits viewer to an edits file 
+oiv                  apply the offline fsimage viewer to an fsimage 
+oiv_legacy           apply the offline fsimage viewer to a legacy fsimage 
+storagepolicies      list/get/set/satisfyStoragePolicy block storage policies 
+ 
+    Client Commands: 
+ 
+classpath            prints the class path needed to get the hadoop jar and the required libraries 
+dfs                  run a filesystem command on the file system 
+envvars              display computed Hadoop environment variables 
+fetchdt              fetch a delegation token from the NameNode 
+getconf              get config values from configuration 
+groups               get the groups which users belong to 
+lsSnapshot           list all snapshots for a snapshottable directory 
+lsSnapshottableDir   list all snapshottable dirs owned by the current user 
+snapshotDiff         diff two snapshots of a directory or diff the current directory contents with a snapshot 
+version              print the version 
+ 
+    Daemon Commands: 
+ 
+balancer             run a cluster balancing utility 
+datanode             run a DFS datanode 
+dfsrouter            run the DFS router 
+diskbalancer         Distributes data evenly among disks on a given node 
+httpfs               run HttpFS server, the HDFS HTTP Gateway 
+journalnode          run the DFS journalnode 
+mover                run a utility to move block replicas across storage types 
+namenode             run the DFS namenode 
+nfs3                 run an NFS version 3 gateway 
+portmap              run a portmap service 
+secondarynamenode    run the DFS secondary namenode 
+sps                  run external storagepolicysatisfier 
+zkfc                 run the ZK Failover Controller daemon 
+ 
+SUBCOMMAND may print help when invoked w/o parameters or with -h. 
+(base) ➜  ~ hdfs -setrep 10 /a.txt 
+ERROR: -setrep is not COMMAND nor fully qualified CLASSNAME. 
+Usage: hdfs [OPTIONS] SUBCOMMAND [SUBCOMMAND OPTIONS] 
+ 
+  OPTIONS is none or any of: 
+ 
+--buildpaths                       attempt to add class files from build tree 
+--config dir                       Hadoop config directory 
+--daemon (start|status|stop)       operate on a daemon 
+--debug                            turn on shell script debug mode 
+--help                             usage information 
+--hostnames list[,of,host,names]   hosts to use in worker mode 
+--hosts filename                   list of hosts to use in worker mode 
+--loglevel level                   set the log4j level for this command 
+--workers                          turn on worker mode 
+ 
+  SUBCOMMAND is one of: 
+ 
+ 
+    Admin Commands: 
+ 
+cacheadmin           configure the HDFS cache 
+crypto               configure HDFS encryption zones 
+debug                run a Debug Admin to execute HDFS debug commands 
+dfsadmin             run a DFS admin client 
+dfsrouteradmin       manage Router-based federation 
+ec                   run a HDFS ErasureCoding CLI 
+fsImageValidation    run FsImageValidation to check an fsimage 
+fsck                 run a DFS filesystem checking utility 
+haadmin              run a DFS HA admin client 
+jmxget               get JMX exported values from NameNode or DataNode. 
+oev                  apply the offline edits viewer to an edits file 
+oiv                  apply the offline fsimage viewer to an fsimage 
+oiv_legacy           apply the offline fsimage viewer to a legacy fsimage 
+storagepolicies      list/get/set/satisfyStoragePolicy block storage policies 
+ 
+    Client Commands: 
+ 
+classpath            prints the class path needed to get the hadoop jar and the required libraries 
+dfs                  run a filesystem command on the file system 
+envvars              display computed Hadoop environment variables 
+fetchdt              fetch a delegation token from the NameNode 
+getconf              get config values from configuration 
+groups               get the groups which users belong to 
+lsSnapshot           list all snapshots for a snapshottable directory 
+lsSnapshottableDir   list all snapshottable dirs owned by the current user 
+snapshotDiff         diff two snapshots of a directory or diff the current directory contents with a snapshot 
+version              print the version 
+ 
+    Daemon Commands: 
+ 
+balancer             run a cluster balancing utility 
+datanode             run a DFS datanode 
+dfsrouter            run the DFS router 
+diskbalancer         Distributes data evenly among disks on a given node 
+httpfs               run HttpFS server, the HDFS HTTP Gateway 
+journalnode          run the DFS journalnode 
+mover                run a utility to move block replicas across storage types 
+namenode             run the DFS namenode 
+nfs3                 run an NFS version 3 gateway 
+portmap              run a portmap service 
+secondarynamenode    run the DFS secondary namenode 
+sps                  run external storagepolicysatisfier 
+zkfc                 run the ZK Failover Controller daemon 
+ 
+SUBCOMMAND may print help when invoked w/o parameters or with -h. 
+(base) ➜  ~ hdfs -setrep 5 /a.txt  
+ERROR: -setrep is not COMMAND nor fully qualified CLASSNAME. 
+Usage: hdfs [OPTIONS] SUBCOMMAND [SUBCOMMAND OPTIONS] 
+ 
+  OPTIONS is none or any of: 
+ 
+--buildpaths                       attempt to add class files from build tree 
+--config dir                       Hadoop config directory 
+--daemon (start|status|stop)       operate on a daemon 
+--debug                            turn on shell script debug mode 
+--help                             usage information 
+--hostnames list[,of,host,names]   hosts to use in worker mode 
+--hosts filename                   list of hosts to use in worker mode 
+--loglevel level                   set the log4j level for this command 
+--workers                          turn on worker mode 
+ 
+  SUBCOMMAND is one of: 
+ 
+ 
+    Admin Commands: 
+ 
+cacheadmin           configure the HDFS cache 
+crypto               configure HDFS encryption zones 
+debug                run a Debug Admin to execute HDFS debug commands 
+dfsadmin             run a DFS admin client 
+dfsrouteradmin       manage Router-based federation 
+ec                   run a HDFS ErasureCoding CLI 
+fsImageValidation    run FsImageValidation to check an fsimage 
+fsck                 run a DFS filesystem checking utility 
+haadmin              run a DFS HA admin client 
+jmxget               get JMX exported values from NameNode or DataNode. 
+oev                  apply the offline edits viewer to an edits file 
+oiv                  apply the offline fsimage viewer to an fsimage 
+oiv_legacy           apply the offline fsimage viewer to a legacy fsimage 
+storagepolicies      list/get/set/satisfyStoragePolicy block storage policies 
+ 
+    Client Commands: 
+ 
+classpath            prints the class path needed to get the hadoop jar and the required libraries 
+dfs                  run a filesystem command on the file system 
+envvars              display computed Hadoop environment variables 
+fetchdt              fetch a delegation token from the NameNode 
+getconf              get config values from configuration 
+groups               get the groups which users belong to 
+lsSnapshot           list all snapshots for a snapshottable directory 
+lsSnapshottableDir   list all snapshottable dirs owned by the current user 
+snapshotDiff         diff two snapshots of a directory or diff the current directory contents with a snapshot 
+version              print the version 
+ 
+    Daemon Commands: 
+ 
+balancer             run a cluster balancing utility 
+datanode             run a DFS datanode 
+dfsrouter            run the DFS router 
+diskbalancer         Distributes data evenly among disks on a given node 
+httpfs               run HttpFS server, the HDFS HTTP Gateway 
+journalnode          run the DFS journalnode 
+mover                run a utility to move block replicas across storage types 
+namenode             run the DFS namenode 
+nfs3                 run an NFS version 3 gateway 
+portmap              run a portmap service 
+secondarynamenode    run the DFS secondary namenode 
+sps                  run external storagepolicysatisfier 
+zkfc                 run the ZK Failover Controller daemon 
+ 
+SUBCOMMAND may print help when invoked w/o parameters or with -h. 
+(base) ➜  ~  

@@ -1,0 +1,122 @@
+
+119 + 127 + 108 + 116 = 470
+————————————————————
+CHAPTER ~ 1
+————————————————————
+HCI						(DEI)
+Goals of HCI: 			(UAE-SEE)
+Components of HCI		(HCI)
+Peoples in HCI Business: 	IA, ID, UE, UED, UID, UIDE, WD
+
+Usability Engineering (UE)
+Definition of Usability 	(SEE)
+	- Satisfaction, Effectiveness, Efficiency
+	- Appearance, Interaction, Technology
+
+UE LifeCycle
+Goals of UE (5E’s)
+
+User Centred Design (UCD) Process	(RIPE)    (CRED)
+	1. Specify the context of use
+	2. Specify Requirements
+	3. Create Design solution & development
+	4. Evaluate Product by Testing & Deployment
+
+HCI and SE
+Waterfall and Interactive System design
+Interactive System Design Life Cycle	(ISLC)       3D~PIE
+Prototyping: 	(LMH)
+
+————————————————————
+CHAPTER ~ 2
+————————————————————
+Model Based Design
+Types of Models (2):		(DP)
+	1. Descriptive or Prescriptive Models
+	2. Predictive Engineering Models (3):	(FCS)
+		a. Formal (System) Model (External Aspect)
+		b. Cognitive(User) Model (Internal Aspect)
+		c. Syndetic(Hybrid) Model
+
+The Idea of Operators				(MBKR~PHD)
+	1. Physical operator				(KBPHD)
+	2. Mental operator				(M)
+	3. System response operator	(R)
+
+Keystroke Level Model: An Example
+KLM Limitations & CMN(GOMS)
+
+Individual Models of Human Factors ~ I
+	a. The Fitts law:		(2 Factors: D & W)
+		Example:	ID = log2(D/W+1)	 & TP = ID/MT
+	b. The Hick-Hyman law
+
+————————————————————
+CHAPTER ~ 3
+————————————————————
+Schneiderman's eight golden rules:     (DEAR~FUCC)
+	1. Strive for Consistency
+	2. Cater to Universal Usability
+	3. Offer Informative feedback
+	4. Design Dialogs to yield closure
+	5. Prevent Errors
+	6. Permit easy reversal of actions
+	7. Support internal locus of control
+	8. Reduce short term memory load
+
+Norman’s seven principles:		         (SEM~K~MC’S)
+	1. Use both knowledge in world & head
+	2. Simplify task structures.
+	3. Make things visible
+	4. Get the mapping right
+	5. Convert constrains into advantages
+	6. Design for Error
+	7. When all else fails –Standardise.
+
+Norman’s model of interaction: Introduction
+terms: Domain, Task, Goal, Intention, Task Analysis
+
+different interaction models in HCI:
+Heuristic evaluation: 	Gulf of Evaluation & Execution
+
+Nielsen’s 10 heuristics:		(CUM~FEAR~HHV)
+	1. Visibility of system status
+	2. Match between system and the real world
+	3. User control and freedom
+	4. Consistency and standards
+	5. Error prevention
+	6. Recognition rather than recall
+	7. Flexibility and efficiency of use
+	8. Aesthetic and minimalist design
+	9. Help users recognise, diagnose & recover from errors
+	10. Help and documentation
+
+————————————————————
+CHAPTER ~ 4
+————————————————————
+1. Basics of Hierarchical Task Analysis (HTA)
+
+2. Engineering Task Models and CTT
+	CTT ~ Task Categories		(AAUI)
+		Abstract, Application, User, Interaction
+
+3. CTT 
+		1. 	Temporal Operators (2C~DEC~SET)
+				1. Enabling (>>)
+				2. Choice ([])
+				3. Enabling with info passing ([]>>)
+				4. Concurrent (|||)
+				5. Concurrent Communicating (|[]|)
+				6. Task Independence (|=|)
+				7. Disabling Operator ([>)
+				8. Suspend-Resume (|>)
+		2. 	Case Study
+
+4. Dialog Design (LSS)
+		4.1 State Transition Network:   (Circles, Arcs)
+				Modelling Complex Dialogs
+		4.2 State Charts: Active, Basic, Super
+		4.3 Petri nets Elements:
+				Roles of T~TAP
+				Enabled, Firing, Remarks
+————————————————————

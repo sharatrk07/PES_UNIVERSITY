@@ -1,0 +1,32 @@
+CREATE TABLE student (
+    code INT,
+    Name VARCHAR(15),
+    Age INT,
+    Marks INT
+);
+
+INSERT INTO student VALUES (1, 'zio', 14, 95);
+INSERT INTO student VALUES (7, 'mark', 15, 94);
+INSERT INTO student VALUES (3, 'robert', 14, 100);
+
+DECLARE
+    TYPE student_record_type IS RECORD (
+        code INT,
+        name VARCHAR(15),
+        age INT,
+        marks INT
+    );
+    student_r student_record_type;
+
+BEGIN
+    SELECT code, name, age, marks 
+    INTO student_r 
+    FROM student 
+    WHERE name = 'zio';
+
+    DBMS_OUTPUT.PUT_LINE('Student code: ' || student_r.code);
+    DBMS_OUTPUT.PUT_LINE('Student name: ' || student_r.name);
+    DBMS_OUTPUT.PUT_LINE('Student age: ' || student_r.age);
+    DBMS_OUTPUT.PUT_LINE('Student marks: ' || student_r.marks);
+END;
+/

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Responsive web design</title>
+		<style>
+			
+		</style>
+	</head>
+	<body>
+		<header>
+			<h1>Welcome to Responsive Web Design</h1>
+			<nav>
+				<ul>
+					
+				</ul>
+			</nav>
+		</header>
+		<aside></aside>
+		<article></article>
+	</body>
+</html>

@@ -1,0 +1,89 @@
+:root {
+    --gap: 0.3rem;
+    --bg-color: #f1f1f1;
+    --nav-bg: aquamarine;
+    --main-bg: beige;
+    --sidebar-bg: lightblue;
+    --box-bg: lightcoral;
+    --footer-bg: lightgrey;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    margin: 5px;
+    padding: 5px;
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+        "navbar navbar navbar navbar"
+        "sidebar main main main"
+        "sidebar box1 box2 box3"
+        "sidebar footer";
+    grid-template-rows: 0.4fr 1.5fr 1.3fr 0.8fr;
+    gap: var(--gap);
+    text-align: center;
+    background-color: var(--bg-color);
+}
+
+nav {
+    background-color: var(--nav-bg);
+    border: solid 0.5px green;
+    text-align: center;
+}
+
+main {
+    background-color: var(--main-bg);
+    border: solid 0.5px rgb(22, 23, 22);
+    text-align: center;
+}
+
+.sidebar {
+    background-color: var(--sidebar-bg);
+    border: solid 0.5px blue;
+    text-align: center;
+}
+
+.box1, .box2, .box3 {
+    background-color: var(--box-bg);
+    border: solid 0.5px red;
+    text-align: center;
+}
+
+footer {
+    background-color: var(--footer-bg);
+    border: solid 0.5px black;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 800px) {
+    .container {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+            "navbar navbar"
+            "main main"
+            "sidebar sidebar"
+            "box1 box2"
+            "box3 footer";
+    }
+}
+
+@media (max-width: 500px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "navbar"
+            "main"
+            "sidebar"
+            "box1"
+            "box2"
+            "box3"
+            "footer";
+    }
+}

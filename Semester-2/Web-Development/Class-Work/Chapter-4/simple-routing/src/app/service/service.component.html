@@ -1,0 +1,24 @@
+<div class="service-container"><br>
+  <h1>Request a Service</h1>
+
+  <form (ngSubmit)="onSubmit(serviceForm)" #serviceForm="ngForm">
+    <div class="form-group">
+      <label for="serviceType">Service Type</label>
+      <select id="serviceType" required [(ngModel)]="serviceRequest.serviceType" name="serviceType" #serviceType="ngModel">
+        <option value="" disabled>Select a service</option>
+        <option *ngFor="let service of services" [value]="service">{{ service }}</option>
+      </select>
+      <div *ngIf="serviceType.invalid && serviceType.touched" class="error">Please select a service type</div>
+    </div>
+
+    <div class="form-group">
+      <label for="description">Description</label>
+      <textarea id="description" required [(ngModel)]="serviceRequest.description" name="description" #description="ngModel"></textarea>
+      <div *ngIf="description.invalid && description.touched" class="error">Description is required</div>
+    </div>
+
+    <button type="submit" [disabled]="serviceForm.invalid">Submit Request</button>
+  </form>
+
+  <p *ngIf="submitted" class="success-message">Your service request has been submitted. We'll get back to you shortly.</p>
+</div>

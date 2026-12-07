@@ -1,0 +1,94 @@
+Date Object
+
+String Methods
+
+Arrays:
+	- Basic Array Methods
+		- push()
+		- pop()
+		- shift()
+		- unshift()
+		- slice()
+		- splice()
+
+	- Sort Methods
+		- sort()
+		- reverse()
+
+	- Search Methods
+		- indexOf()
+		- lastIndexOf()
+		- includes()
+
+	- Iteration Methods
+		- forEach()
+		- filter()
+		- reduce()
+
+Math Functions on Numbers
+
+JavaScript Browser Objects Examples:
+	- Window Object
+	- Screen Object
+	- Location Object
+	- History Object
+	- Navigator Object
+	- Popup Boxes
+	- Timing and Cookies
+
+Event Handling:
+	- onClick
+	- onMouseDown
+	- onMouseUp
+	- onFocus
+	- onBlur
+	- onKeyPress
+	- onLoad
+	- onUnload
+	- onSubmit
+
+Event:
+	- blur
+	- change
+	- click
+	- dblclick
+	- focus
+	- keydown
+	- keypress
+	- keyup
+	- load
+	- unload
+
+Tag Attributes:
+	- onblur
+	- onchange
+	- onclick
+	- ondblclick
+	- onfocus
+	- onkeydown
+	- onkeypress
+	- onkeyup
+	- onload
+	- onunload
+
+Event:
+	- mousedown
+	- mouseout
+	- mouseover
+	- mouseup
+	- reset
+	- select
+	- submit
+
+Tag Attributes:
+	- onmousedown
+	- onmouseout
+	- onmouseover
+	- onmouseup
+	- onreset
+	- onselect
+	- onsubmit
+
+Handling Events from:
+	- Button Elements
+	- Textbox and Password Elements

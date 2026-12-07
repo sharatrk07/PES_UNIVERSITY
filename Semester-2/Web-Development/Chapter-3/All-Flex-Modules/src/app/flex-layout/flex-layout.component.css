@@ -1,0 +1,47 @@
+/* Container using flexbox layout */
+.flex-container {
+  display: flex;
+  flex-wrap: wrap; /* Items wrap to the next line if needed */
+  justify-content: space-around; /* Spaces out items evenly */
+  gap: 15px; /* Space between items */
+  padding: 20px;
+  background-color: #a75d5d;
+}
+
+/* Styling for individual items */
+.flex-item {
+  background-color: #ffe4e1;
+  border: 2px solid #ff4500;
+  border-radius: 10px;
+  padding: 30px;
+  text-align: center;
+  font-size: 20px;
+  font-family: "Arial", sans-serif;
+  color: #333;
+  transition: background-color 0.3s, transform 0.3s; /* Smooth hover effect */
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  flex: 1 1 30%; /* Flex item takes up 30% of the width */
+}
+
+/* Styling for odd-numbered items */
+.flex-item:nth-child(odd) {
+  background-color: #add8e6;
+  border-color: #1e90ff;
+}
+
+
+/* Hover effects for all items */
+.flex-item:hover {
+  background-color: #ffa07a;
+  transform: scale(1.05); /* Slight enlargement on hover */
+  cursor: pointer;
+  box-shadow: 4px 4px 20px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+}
+
+/* Adjust font size and padding for mobile screens */
+@media (max-width: 600px) {
+  .flex-item {
+    font-size: 16px;
+    padding: 20px;
+  }
+}

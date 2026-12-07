@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style type="text/css">
+  h2{
+    color:rgb(255,253,254,0.9);
+    margin-left:25px;
+    padding-block: 10px;
+    border: 2px dashed #bc12ff;
+    background: linear-gradient(to right, #008080, #800080);
+    text-align: center;
+    }
+</style>
+</head>
+<body>
+<h3>JavaScript Object Constructors</h3>
+
+<h2 id="demo"></p>
+
+<script>
+// Constructor Function for Person objects
+function freedomFighter(first, last, age, place) {
+  this.firstName = first;
+  this.lastName = last;
+  this.age = age;
+  this.place = place;
+}
+
+// Create a Fighter object
+const fighter = new freedomFighter("Rani", "Laxmibai", 29, "Jashi");
+
+// Display new objects
+document.getElementById("demo").innerHTML =
+ fighter.firstName + " " + fighter.lastName +" was the Queen of " + fighter.place +"."; 
+</script>
+
+</body>
+</html>

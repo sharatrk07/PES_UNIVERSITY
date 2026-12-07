@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PES University</title>
+    <style>
+        .stacked-container {
+            position: relative;
+            width: 300px;
+            height: 200px;
+            border: 1px solid #ccc;
+        }
+
+        .stacked-element {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 16px;
+            color: black;
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+
+<div class="stacked-container">
+    <div class="stacked-element"
+        onmouseover="this.style.color='red'; this.style.fontSize='24px';"
+        onmouseout="this.style.color='black'; this.style.fontSize='16px';">
+        PES University
+    </div>
+</div>
+
+</body>
+</html>

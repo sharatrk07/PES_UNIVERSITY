@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        a {
+            text-decoration: none;
+            color: blue;
+            font-size: 25px;
+        }
+
+        a:hover {
+            color: green;
+            text-decoration: underline;
+        }
+
+        a::before {
+            content: "->";
+            font-size: 1.5em;
+            color: black;
+        }
+
+        a:hover::before {
+            color: red;
+        }
+
+        a::after {
+            content: "(Click here)";
+            font-size: 0.8em;
+            color: grey;
+        }
+
+        a:focus {
+            outline: none;
+            color: orange;
+        }
+
+        a:active {
+            background-color: yellow;
+        }
+
+        p::first-letter {
+            font-size: 2em;
+            color: gold;
+        }
+
+        p::first-line {
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        p:hover {
+            color: darkred;
+        }
+
+        /* IMP */
+        ul li:nth-child(odd) {
+            background-color: lightblue;
+        }
+
+        ul li:nth-child(even) {
+            background-color: #e2e2;
+        }
+
+        input:focus {
+            border: 0.2pc solid rgb(24, 228, 218);
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);">Combined Pseudo-class and Pseudo-Element</h1>s
+    <p>This is an example of how to combine pseudo-classes and pseudo-elements in CSS. Notice how the first letter and
+        first line of this paragraph have different styles.</p>
+
+    <a href="#">Hover over this link to see the effect</a>
+
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+        <li>Item 4</li>
+    </ul>
+
+    <form action="#">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" style="box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);">
+
+    </form>
+</body>
+
+</html>
+
+
+<!-- 5 Answer -->
+<!-- 
+    Named Colors: Predefined color names like red, blue.
+    Hexadecimal Colors: Colors defined using hex codes like #ff5733.
+    RGB Colors: Colors using rgb() with values from 0 to 255.
+    RGBA Colors: Adds transparency with rgba().
+    HSL Colors: Colors defined by hue, saturation, and lightness.
+    HSLA Colors: Adds transparency to HSL with hsla().
+    CurrentColor Keyword: Uses the current text color for other properties.
+-->
+
+<!-- 6 Answer -->
+
+<!-- 
+    <h1 style="text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);">
+    <input type="text" id="name" name="name" style="box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);">
+-->

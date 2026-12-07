@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <form>
+        <input type="text" id="regnum" placeholder="Register Number"><br>
+        <input type="text" id="subcode" placeholder="Subcode"><br>
+        <input type="number" id="marks1" placeholder="Marks 1"><br>
+        <input type="number" id="marks2" placeholder="Marks 2"><br>
+        <input type="number" id="marks3" placeholder="Marks 3"><br>
+        <button type="button" onclick="computeAvg()">Compute Average</button>
+    </form>
+    <p id="avgResult"></p>
+    <script>
+        function computeAvg() {
+            let marks = [
+                Number(document.getElementById('marks1').value),
+                Number(document.getElementById('marks2').value),
+                Number(document.getElementById('marks3').value)
+            ];
+            marks.sort((a, b) => b - a);
+            let avg = (marks[0] + marks[1]) / 2;
+            document.getElementById('avgResult').innerText = "Average Marks: " + avg;
+        }
+    </script>
+</body>
+
+</html>

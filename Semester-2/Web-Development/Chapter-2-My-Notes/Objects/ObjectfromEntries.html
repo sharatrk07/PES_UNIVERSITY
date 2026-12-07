@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style type="text/css">
+  h4{
+    color:rgb(6,64,43);
+    margin-left:25px;
+    padding-block: 10px;
+    border: 2px dashed #bc12ff;
+    background: linear-gradient(to left top, #f800f8, #8080ff);
+    text-align: center;
+    }
+</style>
+</head>
+<body>
+<h1>JavaScript Object.fromEntries() Method</h2>
+
+<h3>The number of pears are:</h3>
+<h4 id="demo"></h4>
+
+<script>
+const fruits = [
+["apples", 300],
+["pears", 900],
+["bananas", 500]
+];
+
+const myObj = Object.fromEntries(fruits);
+document.getElementById("demo").innerHTML = myObj.pears;
+</script>
+
+</body>
+</html>

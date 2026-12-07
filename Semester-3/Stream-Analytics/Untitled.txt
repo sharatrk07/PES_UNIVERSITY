@@ -1,0 +1,99 @@
+CHAPTER ~ 1
+
+Stateful Stream Processing:	Working
+Open Stream	Working
+Data Flow Programming	Working
+Parallel Stream 	Processing:	Working
+	Task Parallelism and Data Parallelism
+
+	Partioning Stratergies:				RRKHO
+		Round Robin Partioning
+		Operator Parallelism
+		Range Partioning
+		Key Based Processing
+		Hash Based Partioning
+
+Time and Order Events					PIE
+	Time Semantics: Processing, Ingestion and Event Time
+	Late Events: Buffering, Dropping Late Events, Reordering
+	
+State:									KOS
+	Keyed State, Operator State, State Backend
+
+Consistency Models:
+	At-Most-Once Processing
+	At-Least-Once Processing
+	Exactly-Once Processing
+
+Apache Flink
+Apache Flink Architecture: 
+
+
+
+Data Transfer on Flink					CT
+	Credit Based Flow Control
+	Task Chaining
+
+Event Time Processing
+
+Flink 
+	State Management					KOS
+		Operator State
+		State Backends		MRF
+		Keyed State
+
+	Reading Input Stream
+		Input Stream: 
+			using Text Files
+			using Collections
+
+Transformations:
+	Basic Transformations:
+		map(), filter(), flatmap(), union(), connect()
+
+	Keyed Transformations:
+		keyby(), reduce(), group_reduce(), process()
+
+	Aggregate Functions:
+		max(), min(), max_by(), min_by(), aggregate()
+
+—————————————————————————
+
+CHAPTER ~ 2
+
+Time Characterstics:					PIE
+	Processing, Ingestion and Event Time
+
+Windows:								TSS
+	Tumbling, Sliding, Session, Global Windows
+
+Process Functions:
+	ProcessFunction,
+	KeyedProcessFunction,
+	CoProcessFunction,
+	BroadcastProcessFunction,
+
+Window Operators:
+	TumblingEventTimeWindows.of(),
+	TumblingProcessingTimeWindows.of()
+	SlidingEventTimeWindows.of()
+	SlidingProcessingTimeWindows.of()
+	SessionWindows.withGap()
+
+Handling Late Data:
+	Watermarks
+	Allowed Lateness
+	Side Outputs
+
+Stateful Operators:
+	Keyed State: ValueState, ListState, MapState
+	Operator State: ListState, UnionListState
+
+Failure Recovery:
+	checkpointnig
+	State Backends
+	
+Mentainability:
+Performance of Stateful Applications
+
+—————————————————————————

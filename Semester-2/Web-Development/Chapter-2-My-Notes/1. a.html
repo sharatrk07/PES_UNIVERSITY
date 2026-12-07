@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Concepts</title>
+</head>
+<body>
+
+<h2>Basic JavaScript Array Methods</h2>
+
+<script>
+    // --- Basic Array Methods ---
+    // Array length
+    const fruits = ['Apple', 'Banana', 'Cherry'];
+    console.log('Array length:', fruits.length);
+
+    // Array toString()
+    console.log('Array toString:', fruits.toString());
+
+    // Array at()
+    console.log('Array at(1):', fruits.at(1));
+
+    // Array join()
+    console.log('Array join with "-":', fruits.join('-'));
+
+    // Array pop()
+    console.log('Popped element:', fruits.pop());
+    console.log('Array after pop:', fruits);
+
+    // Array push()
+    fruits.push('Mango');
+    console.log('Array after push:', fruits);
+
+    // Array shift()
+    console.log('Shifted element:', fruits.shift());
+    console.log('Array after shift:', fruits);
+
+    // Array unshift()
+    fruits.unshift('Strawberry');
+    console.log('Array after unshift:', fruits);
+
+    // Array concat()
+    const veggies = ['Carrot', 'Broccoli'];
+    const food = fruits.concat(veggies);
+    console.log('Array after concat:', food);
+
+    // Array slice()
+    console.log('Array slice(1, 3):', food.slice(1, 3));
+
+    // Array sort()
+    const numbers = [42, 23, 16, 15, 8];
+    console.log('Sorted numbers:', numbers.sort());
+
+    // Array reverse()
+    console.log('Reversed numbers:', numbers.reverse());
+
+    // --- Search Methods ---
+    // Math.min()
+    console.log('Minimum number:', Math.min(...numbers));
+
+    // Math.max()
+    console.log('Maximum number:', Math.max(...numbers));
+
+    // Array find()
+    const people = [{ name: 'John', age: 30 }, { name: 'Jane', age: 25 }];
+    console.log('Person found with age 25:', people.find(person => person.age === 25));
+
+    // Array findIndex()
+    console.log('Index of person with age 30:', people.findIndex(person => person.age === 30));
+
+    // Array findLast()
+    console.log('Last person found with age < 30:', people.findLast(person => person.age < 30));
+
+    // Array findLastIndex()
+    console.log('Last index of person with age < 30:', people.findLastIndex(person => person.age < 30));
+
+    // --- Iteration Methods ---
+    // Array forEach
+    food.forEach(item => console.log('Food item:', item));
+
+    // Array map()
+    console.log('Upper case fruits:', fruits.map(fruit => fruit.toUpperCase()));
+
+    // Array filter()
+    console.log('Filtered long words:', food.filter(item => item.length > 6));
+
+    // Array reduce()
+    console.log('Sum of numbers:', numbers.reduce((acc, curr) => acc + curr, 0));
+
+</script>
+
+<h2>JavaScript Browser Objects</h2>
+
+<script>
+    // --- JavaScript Browser Objects ---
+    // Window Object
+    console.log('Window height:', window.innerHeight);
+    console.log('Window width:', window.innerWidth);
+
+    // Screen Object
+    console.log('Screen width:', screen.width);
+    console.log('Screen height:', screen.height);
+
+    // Location Object
+    console.log('Current URL:', window.location.href);
+    // window.location.href = "https://example.com";  // Uncomment to navigate
+
+    // History Object
+    console.log('History length:', window.history.length);
+    // window.history.back();  // Uncomment to go back
+    // window.history.forward();  // Uncomment to go forward
+
+    // Navigator Object
+    console.log('Browser language:', navigator.language);
+    console.log('Browser platform:', navigator.platform);
+
+    // Popup Boxes
+    // alert('This is an alert box!');  // Uncomment to display alert box
+    // const userResponse = confirm('Are you sure?');  // Uncomment to display confirm box
+    // const userName = prompt('Enter your name:');  // Uncomment to display prompt box
+
+    // Timing Functions
+    setTimeout(() => {
+        console.log('This message appears after 2 seconds');
+    }, 2000);
+
+    const intervalId = setInterval(() => {
+        console.log('This message appears every 3 seconds');
+    }, 3000);
+
+    setTimeout(() => {
+        clearInterval(intervalId);  // Stop the interval after 9 seconds
+        console.log('Interval stopped');
+    }, 9000);
+
+    // Cookies
+    document.cookie = "username=JohnDoe; expires=Fri, 31 Dec 2024 12:00:00 UTC; path=/";
+    console.log('Cookies:', document.cookie);
+
+</script>
+
+<h2>JavaScript Form Example</h2>
+
+<form name="myForm" action="#">
+    <input type="button" name="turnItOn" value="Click Me" onclick="alert('Button Clicked!')" />
+</form>
+
+<script>
+    // Access form element by name attribute
+    const button = document.myForm.turnItOn;
+    console.log('Button value:', button.value);
+
+    // Change button value on click
+    button.onclick = () => {
+        button.value = "Clicked!";
+        console.log('Button clicked, value changed.');
+    };
+</script>
+
+</body>
+</html>

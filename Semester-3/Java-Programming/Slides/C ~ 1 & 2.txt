@@ -1,0 +1,226 @@
+JVM Architecture: 			(HI-MENS-JPG)
+Inner Class:		(SLAM)
+Threads Life Cycle: 		(NARRW-BTW)
+commonly used implementations: 	             (2SVM-ALTQ)
+
+JSP Life Cycle		(CTRL + D)
+Conventions	(CDSNG)
+Life-Cycle-JavaBean: 		(2IC-SARPD)
+Key Features		(LAST-COQA)
+Architecture:           (2J-PH)
+
+————————————————————————————————————————————————————
+					CHAPTER ~ 1
+————————————————————————————————————————————————————
+
+Features of JAVA: object, simple, secure, reliable, portable, dynamic, interpreted, high performance
+
+JDK Architecture: JVM, Java Class Libraries, Java Compiler
+
+JVM Architecture: 			(HI-MENS-JPG)
+	Method Area, Heap, 
+	Stack (Local Variables), 
+	Program Counter (PC) Stack
+	Native Method Stacks
+	Execution engine: Interpreter, JIT Compiler, Garbage Collector
+	JNI, Native Method Libraries
+
+Basic Concepts of Java:
+	Objects and Classes, Inheritance, Encapsulation, Polymorphism, Abstraction
+	
+———————————————————————————————————
+
+Java Coding Conventions, Datatypes 
+Java Input Statements (byte, short, int, float, char, boolean, double, long)
+
+Conditional Statements: if, if-else, switch
+Iterative Statements: for, while, do-while
+Transfer Statements: break, continue, go to, return, try
+
+Java Arrays: (1D, 2D), Java Class
+
+Java Strings: 
+	+, .length(), .charAt(), .substring()
+	.equals(), .equalsIgnoreClass()
+	.compareTo(), .contains(), .replace(‘l’,’p’), .split(“ ”)
+
+Command Line Arguments
+Java Methods: 
+	Access Methods: Public, Private, Protected, default(private)
+
+Java Constructors (used to initialise the object, same name as class name and no return type)
+	Types: Default, Zero Parameter, Parameterised Constructor
+
+Constructor Overloading
+Constructor calling another constructor
+
+Java Static and Instance blocks
+Java Objects: Nameless / Anonymous Object
+	
+———————————————————————————————————
+
+Special for loop, VarArgs Method
+Inheritance: Single, Multilevel, Hierarchical Inheritance, Interfaces (Multiple)
+
+Abstract class and Interface
+Polymorphism
+	Types: Runtime Polymorphism (Dynamic Binding) or Method Overriding
+
+Wrapper class: 
+	Autoboxing	(primitive types to wrapper class objects)
+	unboxing 		(wrapper class objects to primitive types)
+
+————————————————————————————————————————————————————
+					CHAPTER ~ 2
+————————————————————————————————————————————————————
+
+Encapsulation
+	Inner Class:		(SLAM)
+		Member Inner Class
+		Static Nested Class
+		Local Inner Class
+		Anonymous Inner Class
+
+———————————————————————————————————
+
+Java Packages
+	Step 1: Define a package
+	Step 2: Compile
+	Step 3: Import
+	Step 4: Execute
+
+Exception: Try, catch, Finally, Throw, Throws
+Types:
+	Checked Exception		(Compile time Error)
+	Unchecked Exception		(Runtime Error)
+	Errors
+
+———————————————————————————————————
+
+Threads: 
+	Creation: Thread Class, Runnable Interface
+				Key Methods: start(), run(), sleep(), join(), interrupt(), isAlive()
+								getName() and setName(), getPriority() and setPriority()
+
+Synchronised Threads
+
+
+Threads Life Cycle: 		(NARRW-BTW)
+	New, Active, Runnable, Running, Waiting, Blocking, Timed Waiting
+
+Java Collection Framework: Core Interfaces
+
+	List Interface: 	.add(), .remove, .get(0), .contains(‘a’), 
+					.indexOf(‘a’), .lastIndexOf(‘a’), .subList(1, 3), .size()
+	
+		commonly used implementations: 	             (2SVM-ALTQ)
+			Array List, Linked List, Vector, Stack, 
+			Map:		HashMap, LinkedHashMap, TreeMap			Set:		HashSet, LinkedHashSet, TreeSet
+			Queue:	LinkedList, PriorityQueue, ArrayDeque
+			TreeSet
+
+Garbage Collection: 
+	Phases: Marking, Deletion, Compaction, System.gc
+
+Introduction to JShell: 
+	Why?: 
+		1. Interactive Learning and Experimentation
+		2. Rapid Prototyping
+		3. Educational Tool
+		4. API Exploration
+		5. Improved Workflow
+
+Basic Commands:
+	/help, /vars, /methods, /typess
+	/list, /open, /save, /exit
+
+
+———————————————————————————————————
+		CODES
+———————————————————————————————————
+
+
+Member Inner Class
+
+class A{
+	private int x = 10;
+	class B{
+		void display(){
+			SOP(x);
+		}
+	}
+}
+
+public class Main{
+	public static void main(String[] args){
+		A g = new A();
+		A.B h = g.new B();
+		h.disp();
+	}
+}
+
+————————————————————
+
+Static Nested Class
+
+class A{
+	static int x = 10;
+	class B{
+		void display(){
+			SOP(x);
+		}
+	}
+}
+
+public class Main{
+	public static void main(String[] args){
+		A.B g = new A.B();
+		g.display();
+	}
+}
+
+————————————————————
+
+Local Inner Class
+
+class A{
+	void outer{
+		int x = 10;
+		class B{
+			void display(){
+				SOP(x);
+			}
+		}
+		B c = new B();
+		c.display();
+	}
+}
+
+public class Main{
+	public static void main(String[] args){
+		A g = new A();
+		g.outer();
+	}
+}
+
+————————————————————
+
+Anonymous Inner Class
+
+interface A{
+	void display();
+}
+
+public class Main{
+	public static void main(String[] args){
+		A b = new A() {
+			public void display(){
+				SOP(“Inner Class”);
+			}
+		};
+		b.display();
+	}
+}
+
+————————————————————————————————————————————————————
+

@@ -1,0 +1,38 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+struct Node{
+    int data;
+    struct Node* next;
+};
+
+void Traversal(struct Node* ptr)
+{
+    while(ptr != NULL)
+    {
+        printf("Element  is: %d\n", ptr->data);
+        ptr=ptr->next;
+    }
+}
+
+struct Node* insert_at_end(struct Node* head,int data){
+    struct Node* ptr=head;
+    struct Node* temp=malloc (sizeof(struct Node));
+    temp->data = data;
+    temp->next= NULL;
+
+    while(ptr->next != NULL){
+        ptr=ptr->next;
+    }
+    ptr->next=temp;
+    return head;
+}
+
+int main()
+{
+    struct Node* head=malloc(sizeof(struct Node));
+    insert_at_end(head, 67);
+    insert_at_end(head, 30);
+    Traversal(head);
+    return 0;
+}

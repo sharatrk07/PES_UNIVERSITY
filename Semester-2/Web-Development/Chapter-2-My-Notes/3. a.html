@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic HTML Example</title>
+    <style>
+        /* Positioning Elements: relative and static */
+        .relative-box {
+            position: relative;
+            width: 150px;
+            height: 150px;
+            background-color: lightblue;
+            border: 1px solid #000;
+        }
+
+        .relative-box .inner-box {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 100px;
+            height: 100px;
+            background-color: lightcoral;
+        }
+
+        .static-box {
+            position: static;
+            width: 150px;
+            height: 150px;
+            background-color: lightgreen;
+            border: 1px solid #000;
+        }
+
+        /* Moving Elements */
+        .moving-box {
+            width: 100px;
+            height: 100px;
+            background-color: lightgoldenrodyellow;
+            border: 1px solid #000;
+            transition: transform 0.5s;
+        }
+
+        .moving-box.move {
+            transform: translateX(200px);
+        }
+
+        /* Element Visibility */
+        .hidden {
+            display: none;
+        }
+
+        /* Changing Colors and Fonts */
+        .color-change {
+            color: black;
+            font-size: 16px;
+            transition: color 0.3s, font-size 0.3s;
+        }
+
+        .color-change:hover {
+            color: red;
+            font-size: 24px;
+        }
+
+        /* Dynamic Contents */
+        .dynamic-content {
+            padding: 10px;
+            border: 1px solid #000;
+        }
+
+        /* Stacking Elements */
+        .stack-box {
+            width: 100px;
+            height: 100px;
+            background-color: lightpink;
+            position: absolute;
+            top: 50px;
+            left: 50px;
+            z-index: 1;
+        }
+
+        .stack-box.secondary {
+            background-color: lightyellow;
+            z-index: 2;
+            top: 70px;
+            left: 70px;
+        }
+
+        /* Locating the Mouse Cursor */
+        .cursor-location {
+            width: 300px;
+            height: 300px;
+            background-color: lightgrey;
+            border: 1px solid #000;
+            position: relative;
+        }
+
+        .cursor-location .indicator {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background-color: red;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        /* Dragging and Dropping Elements */
+        .draggable {
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            border: 1px solid #000;
+            position: absolute;
+            cursor: grab;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Dynamic HTML Example</h2>
+
+<!-- Positioning Elements: relative and static -->
+<div class="relative-box">
+    <div class="inner-box">Inner Box</div>
+</div>
+<div class="static-box">Static Box</div>
+
+<!-- Moving Elements -->
+<button onclick="moveElement()">Move Element</button>
+<div class="moving-box" id="movingBox"></div>
+
+<!-- Element Visibility -->
+<button onclick="toggleVisibility()">Toggle Visibility</button>
+<div class="dynamic-content hidden" id="toggleContent">This content will be toggled.</div>
+
+<!-- Changing Colors and Fonts -->
+<p class="color-change">Hover over me to change color and font size.</p>
+
+<!-- Stacking Elements -->
+<div class="stack-box">Stacked Box 1</div>
+<div class="stack-box secondary">Stacked Box 2</div>
+
+<!-- Locating the Mouse Cursor -->
+<div class="cursor-location" id="cursorArea">
+    <div class="indicator" id="cursorIndicator"></div>
+    <p>Move your mouse over this area to see the cursor location.</p>
+</div>
+
+<!-- Dragging and Dropping Elements -->
+<div class="draggable" id="draggableElement" draggable="true">Drag me!</div>
+
+<script>
+    // Moving Elements
+    function moveElement() {
+        document.getElementById('movingBox').classList.toggle('move');
+    }
+
+    // Element Visibility
+    function toggleVisibility() {
+        const content = document.getElementById('toggleContent');
+        content.classList.toggle('hidden');
+    }
+
+    // Locating the Mouse Cursor
+    document.getElementById('cursorArea').addEventListener('mousemove', function(event) {
+        const rect = this.getBoundingClientRect();
+        const x = event.clientX - rect.left;
+        const y = event.clientY - rect.top;
+        const indicator = document.getElementById('cursorIndicator');
+        indicator.style.left = `${x}px`;
+        indicator.style.top = `${y}px`;
+    });
+
+    // Dragging and Dropping Elements
+    const draggableElement = document.getElementById('draggableElement');
+
+    draggableElement.addEventListener('dragstart', function(event) {
+        event.dataTransfer.setData('text/plain', '');
+    });
+
+    draggableElement.addEventListener('dragend', function(event) {
+        draggableElement.style.left = `${event.pageX - draggableElement.offsetWidth / 2}px`;
+        draggableElement.style.top = `${event.pageY - draggableElement.offsetHeight / 2}px`;
+    });
+
+    // Prevent default dragover behavior
+    document.body.addEventListener('dragover', function(event) {
+        event.preventDefault();
+    });
+</script>
+
+</body>
+</html>

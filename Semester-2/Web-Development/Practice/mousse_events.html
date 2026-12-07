@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .info{
+            position: fixed;
+            bottom: 10px;
+            left: 10px;
+            padding: 10px;
+            background-color: white;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="info">
+        <p><strong>Client X:</strong><span id="clientx">0</span></p>
+        <p><strong>Screen X:</strong><span id="screenx">0</span></p>
+    </div>
+    <script>
+        function updateCoordinates(event){
+            document.getElementById('clientx').textContent = event.clientX;
+            document.getElementById('screenx').textContent = event.screenX;
+        }
+        document.addEventListener('mousemove', updateCoordinates);
+    </script>
+</body>
+</html>

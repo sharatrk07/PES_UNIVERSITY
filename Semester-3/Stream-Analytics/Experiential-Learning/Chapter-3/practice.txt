@@ -1,0 +1,36 @@
+import requests;
+from kafka import KafkaProducer;
+import json;
+import time;
+
+API_KEY = ‘……’
+BASE_URL = ‘http://appi.weather.com/v1/current.json’
+LOCATION = ‘Bangalore’
+producer = Kafkaproducer(bootstrap_servers = ‘localhost:9092’, 	value_serializer = lambda v: json.dumps(v).encode(‘utf-8’))
+
+def fetch_weather():
+	params = {‘key’: API_KEY, ‘q’: LOCATION}
+	response = requests.get(BASE_URL, params = params)
+	if response.status_code == 200: return response.json()
+	else: 
+		print(f’Failed to fetch weather data: {response.status_code}’)
+		return None
+
+while True:
+	weather_data = fetch_weather()
+	if weather_data:
+		print(f’Producing weather data: {weather_data}’)
+		producer.send(‘weather_input’, value = weather_data)
+
+	time.sleep(5)
+
+
+————————————————————————————
+
+
+from pyflink.datastream import StreamExecutionEnvironment as SEE
+from pyfllink.datastream.connectors.kafka import FlinkKafkaConsumer
+from pyflink.common.serialization import SimpleStingSchema
+import json
+
+env = SEE.get_execution_environment()

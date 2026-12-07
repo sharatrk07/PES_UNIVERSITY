@@ -1,0 +1,18 @@
+h1{
+    background-color: aqua;
+    border-color: black;
+}
+
+table{
+    border-collapse: collapse;
+    border-radius: 10cm;
+}
+
+th{
+    border: 1000px;
+    /* background-color: gray; */
+}
+
+td{
+    background-color: blueviolet;
+}

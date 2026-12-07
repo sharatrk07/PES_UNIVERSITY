@@ -1,0 +1,48 @@
+/* Grid container with 3 equal columns */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Creates 3 equal columns */
+  gap: 15px; /* Spacing between grid items */
+  padding: 15px;
+}
+
+/* Styling for individual grid items */
+.grid-item {
+  background-color: #ffe4e1; /* Light pink background */
+  border: 2px solid #ff4500; /* Orange-Red border */
+  border-radius: 10px; /* Rounded corners */
+  padding: 30px; /* Padding inside each grid item */
+  text-align: center; /* Center the text */
+  font-size: 20px; /* Text size */
+  font-family: "Arial", sans-serif; /* Font family */
+  color: #333; /* Text color */
+  transition: background-color 0.3s, transform 0.3s; /* Smooth hover transition */
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1); /* Shadow for grid items */
+}
+
+/* Alternate background and border color for odd-numbered grid items */
+.grid-item:nth-child(odd) {
+  background-color: #add8e6; /* Light blue background for odd items */
+  border-color: #1e90ff; /* Dodger Blue border for odd items */
+}
+
+/* Hover effect for all grid items */
+.grid-item:hover {
+  background-color: #ffa07a; /* Light Salmon background on hover */
+  transform: scale(1.05); /* Slightly enlarge the item on hover */
+  cursor: pointer; /* Pointer cursor on hover */
+}
+
+/* Hover effect for odd-numbered grid items */
+.grid-item:nth-child(odd):hover {
+  background-color: #87ceeb; /* Sky Blue background on hover for odd items */
+}
+
+/* Styling for AG Grid component inside a grid item */
+.ag-theme-quartz {
+  height: 300px; /* Fixed height for the AG Grid */
+  width: 100%; /* Full width inside the grid item */
+  border: 1px solid #ccc; /* Optional: Border for AG Grid */
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1); /* Slight shadow for AG Grid */
+  border-radius: 8px; /* Rounded corners for AG Grid */
+}

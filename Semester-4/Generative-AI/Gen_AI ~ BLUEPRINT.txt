@@ -1,0 +1,27 @@
+CHAPTER ~ 1: Introduction to Gen AI
+—————————————————
+Overview of AI and Machine Learning
+Introduction to Generative AI and its Evolution
+Discriminative vs. Generative Models
+Applications of Generative AI in Text, Image, and Speech
+—————————————————
+CHAPTER ~ 2: Generative Models and Architectures
+—————————————————
+Variational Autoencoders (VAEs) and their Applications
+Generative Adversarial Networks (GANs) and Their Variants
+Transformer-Based Generative Models
+Diffusion Models for Image and Text Generation
+—————————————————
+ CHAPTER ~ 3: Deep Learning Techniques for Generative AI
+—————————————————
+Neural Networks for Generative AI
+Training Deep Generative Models
+Optimization Techniques in Generative AI
+Fine-tuning Pretrained Generative Models
+—————————————————
+CHAPTER ~ 4: Ethical Considerations and Future Trends
+—————————————————
+Bias, Fairness, and Ethical Concerns in Generative AI
+Deepfake Technology and Its Implications
+Generative AI in Healthcare, Art, and Content Creation, Emerging Trends
+Future Research in Generative AI

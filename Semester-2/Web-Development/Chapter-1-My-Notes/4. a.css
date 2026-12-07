@@ -1,0 +1,75 @@
+/* Text Shadows and Multiple Text Shadows */
+.text-shadow-example {
+    font-size: 24px;
+    color: black;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5), 4px 4px 8px rgba(255, 0, 0, 0.7);
+    margin: 20px;
+}
+
+/* Box Shadows, Inset Shadows, and Spread Shadow */
+.box-shadow-example {
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+    margin: 20px;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5), inset 5px 5px 10px rgba(0, 0, 0, 0.3), 0 0 30px 10px rgba(0, 0, 255, 0.5);
+}
+
+/* Background Gradients */
+.background-gradients-example {
+    width: 300px;
+    height: 200px;
+    background: linear-gradient(to right, red, yellow);
+    margin: 20px;
+}
+
+/* Repeating Gradients */
+.repeating-gradients-example {
+    width: 300px;
+    height: 200px;
+    background: repeating-linear-gradient(
+        45deg,
+        blue,
+        blue 10px,
+        white 10px,
+        white 20px
+    );
+    margin: 20px;
+}
+
+/* Combining Gradients */
+.combining-gradients-example {
+    width: 300px;
+    height: 200px;
+    background: radial-gradient(circle, lightblue, darkblue), linear-gradient(to bottom, red, transparent);
+    margin: 20px;
+}
+
+/* Transparency */
+.transparency-example {
+    width: 300px;
+    height: 200px;
+    background-color: rgba(0, 128, 0, 0.5); /* Green with 50% transparency */
+    margin: 20px;
+}
+
+/* Multiple Backgrounds */
+.multiple-backgrounds-example {
+    width: 300px;
+    height: 200px;
+    background: url('background1.jpg') no-repeat center, url('background2.png') no-repeat right;
+    background-size: cover, contain;
+    margin: 20px;
+}
+
+/* CSS Background Gradients to Make Patterns */
+.pattern-background-example {
+    width: 300px;
+    height: 200px;
+    background: linear-gradient(45deg, black 25%, transparent 25%) -50px 0,
+                linear-gradient(45deg, transparent 75%, black 75%) -50px 0,
+                linear-gradient(45deg, black 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, black 75%);
+    background-size: 100px 100px;
+    margin: 20px;
+}

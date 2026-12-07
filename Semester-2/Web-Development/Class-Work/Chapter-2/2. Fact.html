@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <input type="number" id="num" placeholder="Enter a number">
+    <button onclick="computeFactorial()">Compute Factorial</button>
+    <p id="result"></p>
+    <script>
+        function computeFactorial() {
+            let num = parseInt(document.getElementById('num').value);
+            let fact = 1;
+            for (let i = 1; i <= num; i++) {
+                fact *= i;
+            }
+            document.getElementById('result').innerText = "Factorial: " + fact;
+        }
+    </script>
+</body>
+
+</html>

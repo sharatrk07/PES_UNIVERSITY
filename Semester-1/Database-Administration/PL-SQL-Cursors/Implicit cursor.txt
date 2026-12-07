@@ -1,0 +1,24 @@
+/* Create the table and insert initial values */
+CREATE TABLE s1 (
+  sid INTEGER,
+  sname VARCHAR2(30),
+  age INTEGER
+);
+
+INSERT INTO s1 (sid, sname, age) VALUES (1, 'parth', 23);
+INSERT INTO s1 VALUES (2, 'vidit', 24);
+INSERT INTO s1 VALUES (3, 'piyanshu', 23);
+
+-- Select to verify initial values
+SELECT * FROM s1;
+
+BEGIN
+  INSERT INTO s1 VALUES (4, 'varun', 23);
+  
+  -- Check if the row was inserted successfully
+  IF SQL%ROWCOUNT > 0 THEN
+    DBMS_OUTPUT.PUT_LINE('Row inserted successfully');
+  END IF;
+SELECT * FROM s1;
+END;
+/

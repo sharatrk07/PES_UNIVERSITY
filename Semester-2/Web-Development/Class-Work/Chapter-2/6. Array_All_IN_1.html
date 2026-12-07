@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Array Methods Example</title>
+</head>
+<body>
+    <script>
+        // Basic Array Methods
+        let fruits = ["Apple", "Banana", "Cherry"];
+        console.log("Original Array: " + fruits);
+
+        // push
+        fruits.push("Dragonfruit");
+        console.log("After push: " + fruits);
+
+        // pop
+        let lastFruit = fruits.pop();
+        console.log("After pop: " + fruits + ", Removed: " + lastFruit);
+
+        // shift
+        let firstFruit = fruits.shift();
+        console.log("After shift: " + fruits + ", Removed: " + firstFruit);
+
+        // unshift
+        fruits.unshift("Avocado");
+        console.log("After unshift: " + fruits);
+
+        // splice
+        fruits.splice(1, 1, "Blackberry");
+        console.log("After splice: " + fruits);
+
+        // slice
+        let citrusFruits = fruits.slice(1, 3);
+        console.log("Sliced Array: " + citrusFruits);
+
+
+        // SORT METHODS
+        let numbers = [5, 3, 8, 1, 2];
+
+        // sort
+        numbers.sort((a, b) => a - b);
+        console.log("Sorted Array: " + numbers);
+
+        // reverse
+        numbers.reverse();
+        console.log("Reversed Array: " + numbers);
+
+        
+        // SEARCH METHODS
+        let colors = ["Red", "Green", "Blue"];
+
+        // indexOf
+        console.log("Index of 'Green': " + colors.indexOf("Green"));
+
+        // lastIndexOf
+        console.log("Last Index of 'Red': " + colors.lastIndexOf("Red"));
+
+        // includes
+        console.log("Includes 'Blue': " + colors.includes("Blue"));
+
+
+        // ITERATION METHODS
+        let animals = ["Dog", "Cat", "Fish"];
+
+        // forEach
+        animals.forEach((animal, index) => {
+            console.log("Animal at index " + index + ": " + animal);
+        });
+
+        // map
+        let uppercasedAnimals = animals.map(animal => animal.toUpperCase());
+        console.log("Mapped Array: " + uppercasedAnimals);
+
+        // filter
+        let filteredAnimals = animals.filter(animal => animal.length > 3);
+        console.log("Filtered Array (length > 3): " + filteredAnimals);
+
+        // reduce
+        let totalLength = animals.reduce((total, animal) => total + animal.length, 0);
+        console.log("Total Length of Animals: " + totalLength);
+    </script>
+</body>
+</html>

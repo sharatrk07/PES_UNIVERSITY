@@ -1,0 +1,91 @@
+——————————————————————————————————
+				CHAPTER ~ 3
+——————————————————————————————————
+React Router
+	2 ways of connection:
+		1. Hash Based Connection(#)
+		2. Browser History(/)
+	Simple Routing 
+
+——————————————————————————
+
+React
+	Route Parameters
+
+	Route Query String
+		URL Parameters, urlParams
+		Role of Query String
+		UseSearchParams (new Hook in React Router v6)
+
+——————————————————————————
+
+React Route 
+	Programmatic Navigation: onChangeStatus(), withRouter()
+
+	Nested Routes
+
+——————————————————————————
+
+Rest API
+	Resource Based
+	HTTP Methods as Actions (CRUD Operations)
+
+——————————————————————————
+
+Express Routing: ( express.Router() )
+
+——————————————————————————
+
+Handler Function and Middleware
+	Request:
+		req.params 							(:id)
+		req.header, req.get(header)
+		req.path, 								( …..? )
+		req.query 								( ?q=…. )
+		req.url, req.originalURL 				( ….?q=…… )
+		req.body
+
+	Response:
+		res.send(body)
+		res.status(code)
+		res.json(object)
+		res.sendFile(path)
+	
+	Middleware
+
+——————————————————————————
+
+GraphQL and Error Handling
+
+——————————————————————————————————
+				CHAPTER ~ 4
+——————————————————————————————————
+
+MongoDB 
+	Documents (rows)
+	Collections (table)
+	Query Language
+
+	CRUD Operations: drop, insertOne(), insertMany(), find(), findOne(), createIndex()
+
+		Projection: 0 - exclusion, 1 - inclusion
+		Update: updateOne(), updateMany(), replaceOne()
+		Delete: deleteOne(), deleteMany()
+		Aggregate: $group, $sum, $avg, $field_name
+
+——————————————————————————
+
+MongoDB and Node.js driver
+
+Schema Initialisation
+
+——————————————————————————
+
+Promises and Callbacks
+	Promises: Pending, Fulfilled, Rejected, then(Fulfilled, Rejected), Promise Chaining
+
+	Await, Callbacks
+
+	Writing to MongoDB: findOneAndUpdate()
+
+——————————————————————————————————

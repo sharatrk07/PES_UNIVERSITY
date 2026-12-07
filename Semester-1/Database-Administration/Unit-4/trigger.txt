@@ -1,0 +1,43 @@
+TRIGGERS
+
+CREATE TABLE employees (
+    employee_id INT,
+    employee_name VARCHAR2(100),
+    salary INT
+);
+
+CREATE SEQUENCE emp_seq START WITH 1;
+CREATE OR REPLACE TRIGGER set_default_salary
+BEFORE INSERT ON employees
+FOR EACH ROW
+BEGIN
+    :NEW.salary := 5000; -- Set default salary to 5000 for new employees
+END;
+/
+
+INSERT INTO employees (employee_id, employee_name) VALUES (emp_seq.NEXTVAL, 'John Doe');
+SELECT * FROM employees;
+
+
+CURSOR
+cursor c1 is select name, id from student;
+emp_id student.id%type;
+emp_name student.name%type;
+
+begin
+	open c1;
+		loop
+            fetch c1 int emp_id, emp_name;
+            	exit when c1%notfound;
+				dbms_output.put_line(emp_id || emp_name);
+        end loop;
+	close c1;
+end;
+
+
+RECORDS
+
+stu student%rowtype;
+begin
+select * into stu from student where name='sharat';
+

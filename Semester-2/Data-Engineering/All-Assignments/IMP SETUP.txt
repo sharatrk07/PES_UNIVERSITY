@@ -1,0 +1,11 @@
+ssh-keygen -t rsa -P ’ ’ -f ˜/.ssh/id_rsa
+
+
+
+
+cd/usr/local/Cellular/hadoop/3.4.0
+
+which brew
+
+ls
+
