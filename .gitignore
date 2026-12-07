@@ -31,7 +31,7 @@ build/
 
 # --- Java / NetBeans ---
 *.class
-nbproject/private/
+**/nbproject/private/
 target/
 
 # --- C ---
@@ -74,15 +74,27 @@ athlete_events.csv
 .cache/
 .pytest_cache/
 .mypy_cache/
-.ruff_cache/
 coverage/
 .coverage
 htmlcov/
-.next/
-.parcel-cache/
 .eslintcache
 npm-debug.log*
 yarn-error.log*
-.gradle/
-out/
 *.egg-info/
+
+# --- Local-only material (kept on disk, never pushed) ---
+_Local-Only/
+.obsidian/
+*.canvas
+*.rtf
+*.m
+
+# --- Personal files (public repo) ---
+Sharat.jpeg
+SHARAT_RESUME.*
+Nagarathna.jpg
+
+# --- Saved third-party web pages ---
+emp.htm
+emp_files/
+SOURCE.html

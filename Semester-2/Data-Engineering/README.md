@@ -2,8 +2,8 @@
 
 | Path | Contents |
 |---|---|
-| `All-Assignments/IMP SETUP.txt` | Environment setup (Hadoop/Spark) |
-| `All-Assignments/DE COMMANDS*.txt` | HDFS, Hive and Spark command logs from the assignments |
+| `All-Assignments/Imp-Setup.txt` | Environment setup (Hadoop/Spark) |
+| `All-Assignments/DE-Commands*.txt` | HDFS, Hive and Spark command logs from the assignments |
 | `Chapter-4/` | Spark: all commands, RDD `map` and joins, DataFrames |
 | `Experiential-Learning/` | Chapter 3 practice |
 | `IMP.txt`, `P.txt` | Quick-revision notes |

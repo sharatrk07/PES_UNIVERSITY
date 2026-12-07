@@ -18,7 +18,7 @@ Implementations of the core data structures covered in the course, written in C.
 Binary tree, BST, expression tree, adjacency list/matrix, BFS and DFS, Warshall's algorithm, hash table with linear probing.
 
 ## Notes
-`CONVERSIONS IN C.txt`, `Expression Tree .txt`, `warshall algorithm.txt`, and reference links in `References/`.
+`Conversions-In-C.txt`, `Expression-Tree.txt`, `warshall-algorithm.txt`, and reference links in `References/`.
 
 ## Build and run
 ```bash
