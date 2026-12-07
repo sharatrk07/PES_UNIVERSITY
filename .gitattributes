@@ -1,0 +1,7 @@
+# Language statistics: exclude exported notes and third-party templates
+Semester-1/Python-and-Flask/Flask-Notes-HTML/** linguist-documentation
+Semester-4/Projects/CricBot/docs/** linguist-vendored
+*.min.js linguist-vendored
+*.min.css linguist-vendored
+output.css linguist-generated
+package-lock.json linguist-generated
