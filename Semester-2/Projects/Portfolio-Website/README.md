@@ -1,14 +1,6 @@
 # Portfolio Website
 
-A single-page personal portfolio built with **HTML and Tailwind CSS**.
+My personal portfolio built with HTML, Tailwind CSS and JavaScript.
 
-- `index.html`: main page; `test.html` is a draft layout
-- `tailwind.config.js`, `style.css`, then `output.css` (compiled Tailwind)
-
-## Build CSS
-```bash
-npm install
-npx tailwindcss -i ./style.css -o ./output.css --watch
-```
-Based on a template by [dev-sumukha](https://github.com/dev-sumukha). For the public repo, the resume PDF, the profile photo
-and the contact details have been removed or replaced with placeholders.
+**Code:** [github.com/sharatrk07/My_Portfolio](https://github.com/sharatrk07/My_Portfolio)
+**Live site:** [sharatkumar.vercel.app](https://sharatkumar.vercel.app)
